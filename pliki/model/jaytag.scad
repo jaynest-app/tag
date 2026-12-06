@@ -1,4 +1,4 @@
-// JayTag, otwarty standard plakietek QR: model parametryczny v0.3 (wersja robocza)
+// JayTag, otwarty standard plakietek QR: model parametryczny v0.3 (wersja robocza), kwadrat i prostokąt 5:4
 // https://tag.jaynest.app · CC BY 4.0 · autorka: Marta Taszmowicz
 //
 // Działa w OpenSCAD 2021 i w konfiguratorze MakerWorld (Parametric Model Maker).
@@ -6,10 +6,14 @@
 // a wysokości, od których zależy pasowanie, leżą na granicach warstw 0,25 + n × 0,2.
 
 /* [Size] */
-// Insert size: S 40 mm, M 60 mm, L 80 mm. "custom" is not JayTag-compatible.
+// Insert width: S 40 mm, M 60 mm, L 80 mm. "custom" is not JayTag-compatible.
 size = "M"; // [S, M, L, custom]
-// Insert size in mm, used only with size = custom
+// square: insert as tall as wide; rectangle: portrait, 5:4 (S 40 × 50, M 60 × 75, L 80 × 100), room for the code under the QR
+shape = "square"; // [square, rectangle]
+// Insert width in mm, used only with size = custom
 custom_insert = 60; // [30:1:150]
+// Insert height in mm, used only with size = custom and shape = rectangle
+custom_insert_height = 75; // [30:1:200]
 
 /* [Part] */
 // What to export. plate_PLA and plate_PETG line up: load both as one multi-part object and give the PETG part the second material.
@@ -33,7 +37,8 @@ magnets = "open"; // [open, hidden]
 $fn = 64;
 
 // --- standard v0.3 ---
-WKLADKA = size == "S" ? 40 : size == "L" ? 80 : size == "custom" ? custom_insert : 60;
+WKLADKA = size == "S" ? 40 : size == "L" ? 80 : size == "custom" ? custom_insert : 60;   // szerokość (x)
+WKLADKA_Y = shape == "square" ? WKLADKA : size == "custom" ? custom_insert_height : WKLADKA * 5 / 4;  // wysokość (y)
 LUZ = 0.3;              // luz wkładki w kieszeni, na stronę
 SCIANKA = 3.7;
 GRUBOSC = 5;
@@ -41,6 +46,8 @@ R_KORPUS = 4;
 GLEB_KIESZENI = 1.2;
 KIESZEN = WKLADKA + 2 * LUZ;
 KORPUS = KIESZEN + 2 * SCIANKA;
+KIESZEN_Y = WKLADKA_Y + 2 * LUZ;
+KORPUS_Y = KIESZEN_Y + 2 * SCIANKA;
 
 GNIAZDO_D = 8.2;        // magnes 8 × 2
 GNIAZDO_H = 2.1;
@@ -59,7 +66,7 @@ OKNO_SZER = 9.6;
 TASMA_SZER = 20;        // pole na taśmę 19 × 0,5
 TASMA_GLEB = 0.25;
 TASMA_OD_GORY = 2;
-TASMA_DL = KORPUS - 20;
+TASMA_DL = KORPUS_Y - 20;
 
 ZATRZASK_DL = 10;       // rowki ramki w ściankach korpusu
 ZATRZASK_GLEB = 0.6;
@@ -70,7 +77,9 @@ NOGA = 1;               // ramka
 NOGA_LUZ = 0.1;
 RAMKA_GR = 1.6;
 RAMKA_ZEW = KORPUS + 2 * (NOGA + NOGA_LUZ);
+RAMKA_ZEW_Y = KORPUS_Y + 2 * (NOGA + NOGA_LUZ);
 OKNO_RAMKI = WKLADKA - 7;
+OKNO_RAMKI_Y = WKLADKA_Y - 7;
 R_OKNA = 1.5;
 ZACZEP = 0.4;
 ZACZEP_SKOS = 0.35;
@@ -82,36 +91,40 @@ JEZYK_DL = 6.5;
 PODPORA_SZER = 8.4;     // podpora z PETG pod językiem, z = 0–1,25
 
 // --- kształty pomocnicze ---
-module zaokraglony_kwadrat(bok, r, h) {
-    linear_extrude(h) offset(r = r) square(bok - 2 * r, center = true);
+module zaokraglony_prostokat(bx, by, r, h) {
+    linear_extrude(h) offset(r = r) square([bx - 2 * r, by - 2 * r], center = true);
 }
 
 // --- korpus: środek w (0, 0), góra plakietki w +y, tył na z = 0 ---
-module gniazdo_ucha() {  // przy krawędzi +y
-    translate([-TUNEL_S / 2, KORPUS / 2 - OKNO_OD, TUNEL_Z]) cube([TUNEL_S, OKNO_OD + 1, TUNEL_H]);
-    translate([-OKNO_SZER / 2, KORPUS / 2 - TUNEL_GLEB, TUNEL_Z]) cube([OKNO_SZER, TUNEL_GLEB - OKNO_OD, TUNEL_H]);
+module gniazdo_ucha(h) {  // przy krawędzi +y, h = odległość krawędzi od środka
+    translate([-TUNEL_S / 2, h - OKNO_OD, TUNEL_Z]) cube([TUNEL_S, OKNO_OD + 1, TUNEL_H]);
+    translate([-OKNO_SZER / 2, h - TUNEL_GLEB, TUNEL_Z]) cube([OKNO_SZER, TUNEL_GLEB - OKNO_OD, TUNEL_H]);
 }
 
-module rowki_sciany() {  // dwa rowki w ściance +x
+module rowki_sciany(hx, hy) {  // dwa rowki w ściance +x (hx od środka), ścianka ma długość 2 × hy
     z0 = GRUBOSC - ZATRZASK_POD_GORA - ZATRZASK_WYS;
-    for (y0 = [KORPUS / 2 - R_KORPUS - ZATRZASK_DL, -(KORPUS / 2 - R_KORPUS)])
-        translate([KORPUS / 2 - ZATRZASK_GLEB, y0, z0]) cube([ZATRZASK_GLEB + 1, ZATRZASK_DL, ZATRZASK_WYS]);
+    for (y0 = [hy - R_KORPUS - ZATRZASK_DL, -(hy - R_KORPUS)])
+        translate([hx - ZATRZASK_GLEB, y0, z0]) cube([ZATRZASK_GLEB + 1, ZATRZASK_DL, ZATRZASK_WYS]);
 }
+
+// obrót o a i połowy wymiarów korpusu w kierunku, w który wtedy patrzy oś +x
+function strony() = [[0, KORPUS / 2, KORPUS_Y / 2], [90, KORPUS_Y / 2, KORPUS / 2],
+                     [180, KORPUS / 2, KORPUS_Y / 2], [270, KORPUS_Y / 2, KORPUS / 2]];
 
 function magnesy() = [
-    [-(KORPUS / 2 - MAGNES_GORA), KORPUS / 2 - MAGNES_GORA],
-    [KORPUS / 2 - MAGNES_GORA, KORPUS / 2 - MAGNES_GORA],
-    [0, -(KORPUS / 2 - MAGNES_DOL)]
+    [-(KORPUS / 2 - MAGNES_GORA), KORPUS_Y / 2 - MAGNES_GORA],
+    [KORPUS / 2 - MAGNES_GORA, KORPUS_Y / 2 - MAGNES_GORA],
+    [0, -(KORPUS_Y / 2 - MAGNES_DOL)]
 ];
 
 module korpus() {
     difference() {
-        zaokraglony_kwadrat(KORPUS, R_KORPUS, GRUBOSC);
+        zaokraglony_prostokat(KORPUS, KORPUS_Y, R_KORPUS, GRUBOSC);
         // kieszeń na wkładkę i okienko, z otworami odciążającymi w narożach (bez niej przód zostaje płaski pod nadruk UV)
         if (front == "pocket") {
-            translate([0, 0, GRUBOSC - GLEB_KIESZENI]) linear_extrude(GLEB_KIESZENI + 1) square(KIESZEN, center = true);
+            translate([0, 0, GRUBOSC - GLEB_KIESZENI]) linear_extrude(GLEB_KIESZENI + 1) square([KIESZEN, KIESZEN_Y], center = true);
             for (sx = [-1, 1], sy = [-1, 1])
-                translate([sx * KIESZEN / 2, sy * KIESZEN / 2, GRUBOSC - GLEB_KIESZENI]) cylinder(r = 1, h = GLEB_KIESZENI + 1);
+                translate([sx * KIESZEN / 2, sy * KIESZEN_Y / 2, GRUBOSC - GLEB_KIESZENI]) cylinder(r = 1, h = GLEB_KIESZENI + 1);
         }
         // magnesy
         for (p = magnesy())
@@ -121,21 +134,21 @@ module korpus() {
                 translate([p[0], p[1], -1]) cylinder(d = GNIAZDO_D, h = GNIAZDO_H + 1);
         // pole na taśmę (wariant płaski: bez wgłębienia i bez podkładki z PETG)
         if (tape_area == "recessed")
-            translate([-TASMA_SZER / 2, KORPUS / 2 - TASMA_OD_GORY - TASMA_DL, -1]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB + 1]);
+            translate([-TASMA_SZER / 2, KORPUS_Y / 2 - TASMA_OD_GORY - TASMA_DL, -1]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB + 1]);
         // gniazda uszu i rowki ramki na czterech krawędziach
-        for (a = [0, 90, 180, 270]) rotate([0, 0, a]) { gniazdo_ucha(); rowki_sciany(); }
+        for (st = strony()) rotate([0, 0, st[0]]) { gniazdo_ucha(st[2]); rowki_sciany(st[1], st[2]); }
     }
 }
 
 module podkladka() {  // PETG w polu na taśmę
-    translate([-TASMA_SZER / 2, KORPUS / 2 - TASMA_OD_GORY - TASMA_DL, 0]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB]);
+    translate([-TASMA_SZER / 2, KORPUS_Y / 2 - TASMA_OD_GORY - TASMA_DL, 0]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB]);
 }
 
 // --- ramka, w położeniu na korpusie (płyta na z = 5–6,6) ---
-module noga_z_zaczepem(yc) {  // przy ściance +x
+module noga_z_zaczepem(yc, hx) {  // przy ściance +x, hx od środka
     h = RAMKA_GR / 2 + ZATRZASK_POD_GORA + ZATRZASK_WYS - 0.05;
     z0 = GRUBOSC + RAMKA_GR / 2 - h;           // 1,05
-    x0 = KORPUS / 2 + NOGA_LUZ;
+    x0 = hx + NOGA_LUZ;
     translate([x0, yc - ZATRZASK_DL / 2, z0]) cube([NOGA, ZATRZASK_DL, h]);
     zw = ZATRZASK_WYS - 0.1;
     translate([0, yc + ZATRZASK_DL / 2, 0]) rotate([90, 0, 0]) linear_extrude(ZATRZASK_DL)
@@ -145,13 +158,13 @@ module noga_z_zaczepem(yc) {  // przy ściance +x
 
 module ramka_na_korpusie() {
     rr = R_KORPUS + NOGA + NOGA_LUZ;
-    yc = KORPUS / 2 - R_KORPUS - ZATRZASK_DL / 2;
     difference() {
         union() {
-            translate([0, 0, GRUBOSC]) zaokraglony_kwadrat(RAMKA_ZEW, rr, RAMKA_GR);
-            for (a = [0, 90, 180, 270]) rotate([0, 0, a]) for (s = [-1, 1]) noga_z_zaczepem(s * yc);
+            translate([0, 0, GRUBOSC]) zaokraglony_prostokat(RAMKA_ZEW, RAMKA_ZEW_Y, rr, RAMKA_GR);
+            for (st = strony()) rotate([0, 0, st[0]]) for (s = [-1, 1])
+                noga_z_zaczepem(s * (st[2] - R_KORPUS - ZATRZASK_DL / 2), st[1]);
         }
-        translate([0, 0, GRUBOSC - 1]) zaokraglony_kwadrat(OKNO_RAMKI, R_OKNA, RAMKA_GR + 2);
+        translate([0, 0, GRUBOSC - 1]) zaokraglony_prostokat(OKNO_RAMKI, OKNO_RAMKI_Y, R_OKNA, RAMKA_GR + 2);
     }
 }
 
@@ -196,7 +209,7 @@ module podpora_ucha() {  // PETG pod językiem
 
 // --- układ na płycie: PLA i PETG w tych samych miejscach ---
 X_RAMKI = KORPUS / 2 + 8 + RAMKA_ZEW / 2;
-Y_USZU = -(KORPUS / 2 + 8 + JEZYK_DL + 2);
+Y_USZU = -(KORPUS_Y / 2 + 8 + JEZYK_DL + 2);
 USZY = [["screw", -16], ["nail", 0], ["ribbon", 16]];
 
 module plyta_pla() {
@@ -213,7 +226,7 @@ module plyta_petg() {
 module zlozenie() {  // podgląd: plakietka z ramką i uchem w górnym gnieździe
     color("white") korpus();
     color("lightblue") ramka_na_korpusie();
-    color("orange") translate([0, KORPUS / 2, 0]) ucho(ear_type);
+    color("orange") translate([0, KORPUS_Y / 2, 0]) ucho(ear_type);
 }
 
 if (part == "plate_PLA") plyta_pla();
