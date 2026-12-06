@@ -1,0 +1,71 @@
+---
+lang: pl
+ref: druk
+title: Druk
+description: Jak wydrukować JayTag z PLA i PETG, ustawienia slicera, siatka warstw, magnesy i magnes ukryty w wydruku.
+---
+
+# Druk
+
+Ten przepis sprawdziliśmy na drukarce Snapmaker U1 w Snapmaker Orca, z białym PLA i PETG jako drugim materiałem. Na innych drukarkach działa tak samo, jeśli trzymasz się siatki warstw.
+
+## Pliki
+
+W folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) każdy rozmiar ma komplet w osobnym folderze:
+
+| Plik | Materiał | Co to jest |
+|---|---|---|
+| `JayTag-M-1-korpus-PLA.stl` | PLA | korpus |
+| `JayTag-M-1-podkladka-PETG.stl` | PETG | podkładka w polu na taśmę |
+| `JayTag-M-2-ramka-PLA.stl` | PLA | ramka, leży płytą na stole |
+| `JayTag-M-3-uszy-PLA.stl` | PLA | trzy uszy: wkręt, gwoździk, wstążka |
+| `JayTag-M-3-podpory-PETG.stl` | PETG | podpory pod językami uszu |
+
+Pliki z tym samym numerem wczytaj razem jako jeden obiekt z kilku części (w Orca: zaimportuj oba naraz i potwierdź „jeden obiekt”), a potem przypisz części PETG drugi materiał. Wtedy podkładki trafiają dokładnie na swoje miejsce. Uszy są takie same we wszystkich rozmiarach.
+
+## Ustawienia
+
+- Warstwa 0,20, pierwsza warstwa 0,25.
+- Bez podpór i bez brimu. Rolę podpór pełni PETG.
+- PETG jako materiał podpór z odstępem 0: PLA nie klei się do PETG, więc podkładka odchodzi palcem, a powierzchnia nad nią wychodzi gładka. Ostrzeżenie slicera o dwóch materiałach na jednej płycie możesz zignorować.
+- Korpus leży tyłem na stole, ramka płytą na stole, uszy płasko.
+- Płytę z teksturą PEI widać w pomiarach: wydruk wychodzi 0,15–0,2 grubszy, niż jest w modelu.
+
+## Siatka warstw
+
+Każda wysokość, od której zależy pasowanie, musi leżeć na granicy warstwy: 0,25 + n × 0,2, czyli 1,25, 1,45, 1,65 … 2,45, 2,65. Slicer zaokrągla wysokości do warstw, więc tunel zaprojektowany na 1,2–2,4 wyszedł o jedną warstwę za niski i ucho nie weszło. Dlatego gniazdo ucha ma 1,25–2,65, a język ucha 1,25–2,45.
+
+Jeśli drukujesz z inną warstwą, sprawdź gniazda uszu w podglądzie slicera, zanim puścisz druk.
+
+## Co zmierzyliśmy na pierwszych wydrukach
+
+- Otwory wychodzą mniejsze: Ø8,2 → 8,04, Ø3,4 → 3,18, Ø1,8 → ok. 1,0.
+- Cienkie elementy przy stole wychodzą ok. 0,28 szersze.
+- Zewnętrzne obrysy wychodzą ok. 0,15 mniejsze.
+- Szczegóły w płaszczyźnie stołu mniejsze niż ok. 0,4 znikają.
+
+Wymiary w specyfikacji już to uwzględniają.
+
+## Składanie
+
+1. Magnesy: sprawdź biegun drugim magnesem, żeby wszystkie trzy były skierowane tak samo. Wciśnij je z kroplą kleju.
+2. Uszy: wciśnij język w gniazdo do oporu. Żeberka trzymają ucho na tyle mocno, że nie wypada przy potrząsaniu; jeśli plakietka ma wisieć na uchu, dodaj kroplę kleju.
+3. Wkładka: włóż kartkę, na nią okienko z akrylu, jeśli je masz.
+4. Ramka: połóż ją na korpusie i dociśnij naroża, aż zaczepy wskoczą w rowki. Zdejmuje się ją lekkim podważeniem.
+5. Taśma: przyklej pasek taśmy 19 mm w polu z tyłu.
+
+## Magnes ukryty w wydruku {#magnes-ukryty-w-wydruku}
+
+Magnes można zamknąć w korpusie: drukarka staje w połowie druku, wkładasz trzy magnesy i druk idzie dalej. Tył jest gładki, magnesy nie wypadną i nie trzeba kleju. Przykrycie od tyłu ma najwyżej 0,6, czyli przy warstwie 0,2 i pierwszej 0,25 jest to 0,45 (dwie warstwy). Gniazdo kończy się wtedy na 2,65, a pauzę ustawiasz przed pierwszą warstwą, która je zamyka (w podglądzie Orca: warstwa 2,85). Ten wariant nie jest jeszcze przetestowany.
+
+Przeciwwskazania:
+
+- **Słabsze trzymanie.** Plastik między magnesem a blachą zabiera część siły, szacunkowo ok. 1/3. Wariant ukryty musi przejść ten sam test nośności co zwykły.
+- **Odwrócony magnes.** Zamkniętego nie da się poprawić. Przed włożeniem sprawdź biegun drugim magnesem.
+- **Temperatura.** Zwykłe magnesy neodymowe (klasa N) tracą siłę powyżej ok. 80 °C. PLA ze stołem 60 °C jest w porządku, PETG tylko ze stołem do 70 °C albo z magnesami klasy H, ABS i ASA nie.
+- **Dysza.** Magnes nie może wystawać ponad wysokość pauzy, bo dysza o niego zahaczy.
+- **Bez wymiany.** Magnesów nie da się wymienić ani odzyskać, gdy plakietka idzie do kosza.
+
+## Bez drugiego materiału
+
+Na drukarce z jednym materiałem korpus i ramka drukują się dobrze, ale pole na taśmę i języki uszu potrzebują podpór. Wersja plików z podporami z tego samego materiału jest w przygotowaniu.

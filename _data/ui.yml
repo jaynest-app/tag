@@ -1,0 +1,42 @@
+# Teksty wspólne dla wszystkich stron, po jednym bloku na język.
+# Kolejność stron w menu: index, specyfikacja, druk, zgodnosc.
+pl:
+  language: Polski
+  nav: { index: Start, specyfikacja: Specyfikacja, druk: Druk, zgodnosc: Dla twórców }
+  menu: Menu
+  draft: "Wersja robocza 0.3. Wymiary mogą się jeszcze zmienić; wersja 1.0 wyjdzie po testach nośności."
+  translation: ""
+  by: "JayTag to otwarty standard od JayNest, aplikacji, która pamięta, co jest w którym pudle."
+  source: Źródła na GitHubie
+  license: "Specyfikacja, rysunki i modele: CC BY 4.0. Skrypty: MIT."
+  edit: Zaproponuj poprawkę tej strony
+en:
+  language: English
+  nav: { index: Home, specyfikacja: Specification, druk: Printing, zgodnosc: For makers }
+  menu: Menu
+  draft: "Draft 0.3. Dimensions may still change; version 1.0 follows the load tests."
+  translation: "Machine-translated from Polish. If the versions differ, the Polish one applies."
+  by: "JayTag is an open standard from JayNest, the app that remembers what's in which box."
+  source: Source on GitHub
+  license: "Specification, drawings and models: CC BY 4.0. Scripts: MIT."
+  edit: Suggest a change to this page
+ja:
+  language: 日本語
+  nav: { index: ホーム, specyfikacja: 仕様, druk: 印刷, zgodnosc: 制作者向け }
+  menu: メニュー
+  draft: "ドラフト 0.3。寸法はまだ変わる可能性があります。バージョン 1.0 は耐荷重テストの後に公開します。"
+  translation: "ポーランド語から機械翻訳されています。内容が異なる場合はポーランド語版が優先されます。"
+  by: "JayTag は、どの箱に何が入っているかを覚えておくアプリ JayNest のオープン規格です。"
+  source: GitHub のソース
+  license: "仕様・図面・モデル：CC BY 4.0。スクリプト：MIT。"
+  edit: このページの修正を提案
+de:
+  language: Deutsch
+  nav: { index: Start, specyfikacja: Spezifikation, druk: Drucken, zgodnosc: Für Maker }
+  menu: Menü
+  draft: "Entwurf 0.3. Maße können sich noch ändern; Version 1.0 folgt nach den Belastungstests."
+  translation: "Maschinell aus dem Polnischen übersetzt. Bei Abweichungen gilt die polnische Fassung."
+  by: "JayTag ist ein offener Standard von JayNest, der App, die sich merkt, was in welcher Kiste ist."
+  source: Quellen auf GitHub
+  license: "Spezifikation, Zeichnungen und Modelle: CC BY 4.0. Skripte: MIT."
+  edit: Änderung an dieser Seite vorschlagen

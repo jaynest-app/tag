@@ -1,0 +1,21 @@
+# Strona standardu JayTag na GitHub Pages (tag.jaynest.app).
+# GitHub buduje ją sam z plików Markdown; nic nie trzeba uruchamiać przed wypchnięciem.
+title: JayTag
+url: https://tag.jaynest.app
+repository: jaynest-app/tag
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+exclude:
+  - README.md
+  - LICENSE
+  - narzedzia/
+  - pliki/
+plugins:
+  - jekyll-sitemap

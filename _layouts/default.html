@@ -1,0 +1,71 @@
+<!doctype html>
+{%- assign t = site.data.ui[page.lang] -%}
+{%- assign langs = "pl,en,ja,de" | split: "," -%}
+{%- assign refs = "index,specyfikacja,druk,zgodnosc" | split: "," -%}
+{%- assign home = site.pages | where: "ref", "index" | where: "lang", page.lang | first -%}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.ref == "index" %}{{ page.title }}{% else %}{{ page.title }} · JayTag{% endif %}</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="theme-color" content="#0f3647">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/jaytag-m.png">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {%- for l in langs %}
+  {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", l | first %}
+  {%- if alt %}
+  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ alt.url }}">
+  {%- endif %}
+  {%- endfor %}
+  {%- assign xd = site.pages | where: "ref", page.ref | where: "lang", "en" | first %}
+  {%- if xd %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ xd.url }}">
+  {%- endif %}
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{ home.url }}"><img src="/assets/logo.svg" alt="" width="38" height="34">JayTag</a>
+      <nav class="nav" aria-label="{{ t.menu }}">
+        {%- for r in refs %}
+        {%- assign p = site.pages | where: "ref", r | where: "lang", page.lang | first %}
+        {%- if p %}
+        <a href="{{ p.url }}"{% if r == page.ref %} aria-current="page"{% endif %}>{{ t.nav[r] }}</a>
+        {%- endif %}
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+  <p class="draft"><span class="wrap">{{ t.draft }}</span></p>
+  <main class="page">
+    {%- if t.translation != "" %}
+    <p class="note">{{ t.translation }}</p>
+    {%- endif %}
+    {{ content }}
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p><a href="https://jaynest.app/{% if page.lang != 'pl' %}{{ page.lang }}/{% endif %}">{{ t.by }}</a></p>
+      <nav class="langs" aria-label="Language">
+        {%- for l in langs %}
+        {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", l | first %}
+        {%- if alt %}
+        <a href="{{ alt.url }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == page.lang %} aria-current="true"{% endif %}>{{ site.data.ui[l].language }}</a>
+        {%- endif %}
+        {%- endfor %}
+      </nav>
+      <nav class="links">
+        <a href="https://github.com/{{ site.repository }}">{{ t.source }}</a>
+        <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">{{ t.edit }}</a>
+      </nav>
+      <p class="legal">{{ t.license }} © {{ site.time | date: "%Y" }} Bity i bajty uśmiechniętej Marty</p>
+    </div>
+  </footer>
+</body>
+</html>

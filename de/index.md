@@ -1,0 +1,49 @@
+---
+lang: de
+ref: index
+title: JayTag, ein offener Standard für QR-Plaketten an Kisten und Schränken
+description: Eine 3D-gedruckte Plakette mit austauschbarem QR-Einleger, aufrastendem Rahmen und Aufnahmen für Magnete, Laschen und Klebeband. Jedes Teil einer Größe passt zu jedem anderen.
+---
+
+# JayTag
+
+Ein offener Standard für Plaketten an Kisten, Schubladen und Schränken. Die Plakette hat einen austauschbaren Einleger mit QR-Code, einen aufrastenden Rahmen und Aufnahmen für jede Art der Befestigung: Magnete, Laschen für eine Schraube, einen kleinen Nagel oder ein Band und doppelseitiges Klebeband. Jedes Teil einer Größe passt zu jedem anderen, egal wer es entworfen und gedruckt hat.
+{: .lead}
+
+<figure>
+  <img src="/assets/jaytag-m-de.svg" alt="Grundkörper JayTag M von vorn und von hinten: Tasche für den Einleger, drei Magnetaufnahmen, vier Laschenfächer und das Feld für Klebeband" width="844" height="422">
+  <figcaption>Der Grundkörper M von vorn und von hinten. Maße in Millimetern.</figcaption>
+</figure>
+
+## Drei Größen
+
+| | Einleger | Grundkörper | Feld für Code und Name | Einleger pro A4- oder Letter-Bogen |
+|---|---|---|---|---|
+| **S** | 40 × 40 | 48 × 48 × 5 | 32 × 32 | 24 |
+| **M** | 60 × 60 | 68 × 68 × 5 | 52 × 52 | 12 |
+| **L** | 80 × 80 | 88 × 88 × 5 | 72 × 72 | 6 |
+
+Der Einleger hat ein rundes Maß und kommt deshalb auf A4 und Letter gleich heraus. Laschen, Magnete, Rahmen und Klebeband sind in allen Größen gleich.
+
+## So funktioniert es
+
+1. Druck den Grundkörper und den Rahmen in deiner Größe. Die Anleitung steht auf der Seite [Drucken](druk/).
+2. Leg ein Papier mit QR-Code ein und darauf, wenn du willst, ein Acrylfenster von 1 mm. Der Rahmen rastet auf und hält alles zusammen.
+3. Wähl die Befestigung: Magnete 8 × 2 mm, eine Lasche für Schraube, kleinen Nagel oder Band, oder doppelseitiges Klebeband 19 mm. Jeder Grundkörper hat Aufnahmen für alles, du kannst es also später ändern.
+4. Scann den Code mit dem Handy.
+
+Der Einleger ist normales Papier, deshalb funktioniert JayTag mit jedem QR-Code oder auch nur mit einer Beschriftung. In der App [JayNest](https://jaynest.app/de/) öffnet der Code die Kiste und zeigt, was drin ist; Einleger in JayTag-Größen wirst du direkt aus der App drucken können.
+
+## Die Regel: immer alle Aufnahmen
+
+Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du brauchst. Eine leere Aufnahme kostet nichts, und dieselbe Plakette kann später anders befestigt werden. Deshalb passt eine Lasche aus einem Modell an den Grundkörper aus einem anderen. Die Details stehen in der [Spezifikation](specyfikacja/), die Regeln für Designer auf der Seite [Für Maker](zgodnosc/).
+
+## Dateien
+
+- [Spezifikation mit Maßen](specyfikacja/)
+- Druckdateien (STL und 3MF für S, M und L, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) im Repository.
+- Die technische Zeichnung (PDF und DXF) und die Skripte, die sie zeichnen, liegen im Ordner [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia).
+
+## Lizenz
+
+Spezifikation, Zeichnungen und Modelle darfst du unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) nutzen, ändern und Drucke verkaufen. Nenn nur die Quelle, z. B. „JayTag, tag.jaynest.app“. Die Skripte stehen unter der MIT-Lizenz.
