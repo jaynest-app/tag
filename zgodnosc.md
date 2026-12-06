@@ -18,7 +18,7 @@ JayTag jest otwarty, żeby każdy mógł projektować własne ramki, uszy i cał
 
 ## Czego nie możesz zmienić
 
-- Wymiarów i położenia gniazd z listy MUSI w [specyfikacji](../specyfikacja/): kieszeni, gniazd magnesów, gniazd uszu, pola na taśmę i rowków ramki.
+- Wymiarów i położenia gniazd z listy MUSI w [specyfikacji](../specyfikacja/): kieszeni, gniazd magnesów, gniazd uszu i rowków ramki.
 - Rozmiarów S, M i L. Jeśli potrzebujesz innego rozmiaru, to jest osobny projekt, nie JayTag.
 - Nie możesz usunąć gniazda, nawet jeśli Twoja wersja go nie używa. Puste gniazdo nikomu nie przeszkadza, a usunięte psuje zgodność.
 

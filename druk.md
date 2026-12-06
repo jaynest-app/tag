@@ -15,22 +15,22 @@ W folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) każdy 
 
 | Plik | Materiał | Co to jest |
 |---|---|---|
-| `JayTag-M-1-korpus-PLA.stl` | PLA | korpus |
-| `JayTag-M-1-podkladka-PETG.stl` | PETG | podkładka w polu na taśmę |
+| `JayTag-M-1-korpus-PLA.stl` | PLA | korpus, leży tyłem na stole |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | korpus z płaskim przodem pod nadruk UV, bez kieszeni i ramki |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | ramka, leży płytą na stole |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | trzy uszy: wkręt, gwoździk, wstążka |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | podpory pod językami uszu |
 
-Pliki z tym samym numerem wczytaj razem jako jeden obiekt z kilku części (w Orca: zaimportuj oba naraz i potwierdź „jeden obiekt”), a potem przypisz części PETG drugi materiał. Wtedy podkładki trafiają dokładnie na swoje miejsce. Uszy są takie same we wszystkich rozmiarach.
+Pliki z tym samym numerem wczytaj razem jako jeden obiekt z kilku części (w Orca: zaimportuj oba naraz i potwierdź „jeden obiekt”), a potem przypisz części PETG drugi materiał. Wtedy podpory trafiają dokładnie pod języki uszu. Uszy są takie same we wszystkich rozmiarach i kształtach. Pliki prostokąta mają w nazwie `prostokat`, np. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 
 ## Ustawienia
 
 - Warstwa 0,20, pierwsza warstwa 0,25.
 - Bez podpór i bez brimu. Rolę podpór pełni PETG.
-- PETG jako materiał podpór z odstępem 0: PLA nie klei się do PETG, więc podkładka odchodzi palcem, a powierzchnia nad nią wychodzi gładka. Ostrzeżenie slicera o dwóch materiałach na jednej płycie możesz zignorować.
+- PETG jako materiał podpór z odstępem 0: PLA nie klei się do PETG, więc podpora odchodzi palcem, a powierzchnia nad nią wychodzi gładka. Ostrzeżenie slicera o dwóch materiałach na jednej płycie możesz zignorować.
 - Korpus leży tyłem na stole, ramka płytą na stole, uszy płasko.
 - Wieża czyszcząca włączona (szerokość 30 mm, objętość czyszczenia 15 mm³), Z-hop 0,4 mm na każdej głowicy.
-- Zapobieganie wyciekom (obniżanie temperatury czekającej głowicy) najwyżej o 15°C. Przy −40°C głowica PLA po zmianie była za zimna, pierwsza warstwa nad podkładką z PETG się nie trzymała i dysza rozwlekła ją po płycie.
+- Zapobieganie wyciekom (obniżanie temperatury czekającej głowicy) najwyżej o 15°C. Przy −40°C głowica PLA po zmianie była za zimna, pierwsza warstwa PLA nad PETG się nie trzymała i dysza rozwlekła ją po płycie.
 - Płytę z teksturą PEI widać w pomiarach: wydruk wychodzi 0,15–0,2 grubszy, niż jest w modelu.
 
 ## Siatka warstw
@@ -50,7 +50,7 @@ Wymiary w specyfikacji już to uwzględniają.
 
 ## Po druku
 
-Zdejmuj części i odrywaj podkładki oraz podpory z PETG, póki płyta jest jeszcze ciepła. Gdy PLA i PETG całkiem wystygną, schodzą gorzej.
+Zdejmuj części i odrywaj podpory z PETG, póki płyta jest jeszcze ciepła. Gdy PLA i PETG całkiem wystygną, schodzą gorzej.
 
 ## Składanie
 
@@ -58,7 +58,7 @@ Zdejmuj części i odrywaj podkładki oraz podpory z PETG, póki płyta jest jes
 2. Uszy: wciśnij język w gniazdo do oporu. Żeberka trzymają ucho na tyle mocno, że nie wypada przy potrząsaniu; jeśli plakietka ma wisieć na uchu, dodaj kroplę kleju.
 3. Wkładka: włóż kartkę, na nią okienko z akrylu, jeśli je masz.
 4. Ramka: połóż ją na korpusie i dociśnij naroża, aż zaczepy wskoczą w rowki. Zdejmuje się ją lekkim podważeniem.
-5. Taśma: przyklej pasek taśmy 19 mm w polu z tyłu.
+5. Taśma: przyklej pasek taśmy 19 mm na płaskim tyle.
 
 ## Magnes ukryty w wydruku {#magnes-ukryty-w-wydruku}
 
@@ -74,4 +74,4 @@ Przeciwwskazania:
 
 ## Bez drugiego materiału
 
-Na drukarce z jednym materiałem korpus i ramka drukują się dobrze, ale pole na taśmę i języki uszu potrzebują podpór. Wersja plików z podporami z tego samego materiału jest w przygotowaniu.
+Na drukarce z jednym materiałem korpus i ramka drukują się dobrze, ale języki uszu potrzebują podpór. Wersja plików z podporami z tego samego materiału jest w przygotowaniu.

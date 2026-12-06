@@ -18,7 +18,7 @@ JayTag ist offen, damit jeder eigene Rahmen, Laschen und ganze Plaketten entwerf
 
 ## Was du nicht ändern darfst
 
-- Größe und Lage der Aufnahmen von der MUSS-Liste in der [Spezifikation](../specyfikacja/): Tasche, Magnetaufnahmen, Laschenfächer, Klebebandfeld und Rahmennuten.
+- Größe und Lage der Aufnahmen von der MUSS-Liste in der [Spezifikation](../specyfikacja/): Tasche, Magnetaufnahmen, Laschenfächer und Rahmennuten.
 - Die Größen S, M und L. Wer eine andere Größe braucht, macht ein eigenes Projekt, nicht JayTag.
 - Du darfst keine Aufnahme entfernen, auch wenn deine Version sie nicht nutzt. Eine leere Aufnahme stört niemanden, eine entfernte zerstört die Kompatibilität.
 

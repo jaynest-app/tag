@@ -1,4 +1,4 @@
-"""Rysunek techniczny JayTag, standard v0.3. A3 poziomo, skala 1:1 (detale w podanej skali).
+"""Rysunek techniczny JayTag, standard v0.4. A3 poziomo, skala 1:1 (detale w podanej skali).
 
     python3 rysunek.py && python3 dxf.py   (potrzebny matplotlib i numpy)
 """
@@ -81,7 +81,7 @@ def title_block(ax, arkusz, tytul):
     line(ax, rect(x0 + 60, y0 + 17, 120, 34), lw=GRUBA)
     for yy in (y0 + 11, y0 + 22):
         ax.plot([x0, x0 + 120], [yy, yy], lw=CIENKA, color="black")
-    text(ax, x0 + 2, y0 + 25, "JayTag · otwarty standard plakietek · v0.3 (wersja robocza) · tag.jaynest.app", 7.5, weight="bold")
+    text(ax, x0 + 2, y0 + 25, "JayTag · otwarty standard plakietek · v0.4 (wersja robocza) · tag.jaynest.app", 7.5, weight="bold")
     text(ax, x0 + 2, y0 + 14, tytul, 8, weight="bold")
     text(ax, x0 + 2, y0 + 3.5, f"Wymiary w mm · rzutowanie europejskie · {datetime.date.today():%Y-%m-%d} · arkusz {arkusz}/2 · CC BY 4.0", 6.5)
 
@@ -119,7 +119,7 @@ def arkusz1(pdf):
     dim(ax, (cx - kw / 2, cy + kh / 2), (cx + kw / 2, cy + kh / 2), 4.5, f"kieszeń {n(kw)}")
     dim(ax, (cx - ow / 2, cy - oh / 2), (cx - ow / 2, cy + oh / 2), -9, f"{n(oh)}", horizontal=False)
     dim(ax, (cx - kw / 2, cy - kh / 2), (cx - kw / 2, cy + kh / 2), -4, f"{n(kh)}", horizontal=False)
-    text(ax, cx + ow / 2 + 2, cy + oh / 2 - 2, "R4", 6.5)
+    text(ax, cx + ow / 2 + 2, cy + oh / 2 - 2, f"R{n(R_KORPUS)}", 6.5)
     text(ax, cx + kw / 2 - 9, cy - kh / 2 + 3, "4× Ø2 odciążenie", 5.5)
     text(ax, cx + ow / 2 + 3, cy + 12, "8× rowek\nzatrzasku\n(detal Z)", 6)
     text(ax, cx - 4, cy - oh / 2 - 13, "A", 9, weight="bold")
@@ -145,12 +145,7 @@ def arkusz1(pdf):
     dim(ax, (bx - m0[0] - 0, cy + m0[1]), (bx - m1[0], cy + m1[1]), oh / 2 - m1[1] + 12, f"{n(abs(m1[0] - m0[0]))}")
     text(ax, bx - 36, cy - oh / 2 - 7, f"3× Ø{GNIAZDO_MAGNESU_D:.1f} gł. {GNIAZDO_MAGNESU_H:.1f}\n(magnes {MAGNES_D:.0f}×{MAGNES_H:.0f})", 6.2)
     text(ax, bx - 33, cy + oh / 2 - 6, "GÓRA", 6.5, weight="bold")
-    tw, tl, tyc = k["tasma"]
-    line(ax, rect(0, tyc, tw, tl), ox=bx, oy=cy, lw=0.9)
-    fill(ax, rect(0, tyc, tw, tl), ox=bx, oy=cy, hatch="....", fc="none")
-    dim(ax, (bx - tw / 2, cy + tyc - tl / 2), (bx + tw / 2, cy + tyc - tl / 2), -(tyc - tl / 2 + oh / 2) - 13, f"pole taśmy {n(tw)}")
-    dim(ax, (bx - ow / 2, cy + tyc - tl / 2), (bx - ow / 2, cy + tyc + tl / 2), -5, f"{n(tl)}", horizontal=False)
-    note(ax, bx - 33, cy - oh / 2 - 20, [f"Pole taśmy gł. {n(TASMA_GLEB)}, {n(TASMA_OD_GORY)} pod górną krawędzią, długość = korpus − 20:", "taśma 19 × 0,5 (np. tesa Powerbond 55744) wystaje 0,25.", "W druku pole wypełnia podkładka z PETG.", "Magnesy wciskane od tyłu z kroplą kleju; nie leżą w polu taśmy.", "Biegunowość: ustalona w v1.0 (jedna dla wszystkich)."], 6.2)
+    note(ax, bx - 33, cy - oh / 2 - 20, ["Tył płaski (od v0.4 bez wgłębienia na taśmę): taśma 19 × 0,5", "(np. tesa Powerbond 55744) przykleja się w dowolnym miejscu z dala od magnesów.", "Magnesy wciskane od tyłu z kroplą kleju.", "Biegunowość: ustalona w v1.0 (jedna dla wszystkich)."], 6.2)
 
     # --- przekrój A-A (pionowy przez środek), skala 2:1
     s = 2
@@ -158,9 +153,7 @@ def arkusz1(pdf):
     text(ax, px, pz + 30, "Przekrój A–A (skala 2:1), przez środek, w pionie", 8, weight="bold")
     # układ: oś pozioma = y korpusu (od dołu do góry plakietki), oś pionowa = z (tył = 0)
     y0 = -oh / 2
-    tw, tl, tyc = k["tasma"]
-    ta, tb = tyc - tl / 2 - y0, tyc + tl / 2 - y0
-    profil = [(0, 0), (ta, 0), (ta, TASMA_GLEB), (tb, TASMA_GLEB), (tb, 0), (oh, 0), (oh, GRUBOSC), (oh - SCIANKA - LUZ_KIESZENI, GRUBOSC),
+    profil = [(0, 0), (oh, 0), (oh, GRUBOSC), (oh - SCIANKA - LUZ_KIESZENI, GRUBOSC),
               (oh - SCIANKA - LUZ_KIESZENI, GRUBOSC - GLEB_KIESZENI), (SCIANKA + LUZ_KIESZENI, GRUBOSC - GLEB_KIESZENI),
               (SCIANKA + LUZ_KIESZENI, GRUBOSC), (0, GRUBOSC), (0, 0)]
     fill(ax, profil, ox=px, oy=pz, s=s)
@@ -180,8 +173,6 @@ def arkusz1(pdf):
     dim(ax, (px + oh * s, pz + (GRUBOSC - GLEB_KIESZENI) * s), (px + oh * s, pz + GRUBOSC * s), 4, f"{GLEB_KIESZENI:.1f} (akryl 1 + papier)", horizontal=False)
     dim(ax, (px, pz), (px + TUNEL_GLEB * s, pz), -4, f"{n(TUNEL_GLEB)}")
     dim(ax, (px + (yb - GNIAZDO_MAGNESU_D / 2) * s, pz), (px + (yb + GNIAZDO_MAGNESU_D / 2) * s, pz), -4, f"Ø{GNIAZDO_MAGNESU_D:.1f}")
-    dim(ax, (px + ta * s, pz), (px + ta * s, pz + TASMA_GLEB * s), -3, "", horizontal=False) if False else None
-    text(ax, px + (ta + tb) / 2 * s - 20, pz - 9, f"pole taśmy gł. {n(TASMA_GLEB)}", 5.8)
     text(ax, px + 2, pz + GRUBOSC * s + 10, "DÓŁ plakietki", 6.2)
     text(ax, px + oh * s - 22, pz + GRUBOSC * s + 10, "GÓRA plakietki", 6.2)
     text(ax, px + TUNEL_GLEB * s + 2, pz - 15, f"gniazdo ucha {n(TUNEL_S)}×{n(TUNEL_H)}, z = {n(TUNEL_Z)}–{n(TUNEL_Z + TUNEL_H)} (granice warstw)", 5.8)
@@ -216,7 +207,7 @@ def arkusz1(pdf):
     dim(ax, (zx, zz + (gz0 + ZATRZASK_WYS) * s), (zx, zz + GRUBOSC * s), -14, f"{ZATRZASK_POD_GORA:.1f}", horizontal=False)
     dim(ax, (zx, zz + gz0 * s), (zx + ZATRZASK_GLEB * s, zz + gz0 * s), -6, f"gł. {ZATRZASK_GLEB:.1f}")
     dim(ax, (zx - (nl + ng) * s, zz + (GRUBOSC + RAMKA_GRUBOSC) * s), (zx - nl * s, zz + (GRUBOSC + RAMKA_GRUBOSC) * s), 4, f"noga {ng:.1f}")
-    note(ax, zx - 6, zz - 10, [f"Rowek {ZATRZASK_DL:.0f} mm wzdłuż każdej krawędzi, zaczyna się za promieniem R4 naroża (8 rowków).",
+    note(ax, zx - 6, zz - 10, [f"Rowek {ZATRZASK_DL:.0f} mm wzdłuż każdej krawędzi, zaczyna się za promieniem R{n(R_KORPUS)} naroża (8 rowków).",
                                f"Zaczep nogi ramki {ZACZEP:.1f} wchodzi w rowek {ZATRZASK_GLEB:.1f}; luz nogi {NOGA_LUZ:.1f}.",
                                "Ramka dociska okienko na pasie zachodzenia; reszta ramki to strefa artysty.",
                                f"Rowek na z = {n(GRUBOSC - ZATRZASK_POD_GORA - ZATRZASK_WYS)}–{n(GRUBOSC - ZATRZASK_POD_GORA)} od tyłu; zaczep ze skosem {n(ZACZEP_SKOS)} na wejściu."], 6.2)
@@ -249,23 +240,23 @@ def arkusz1(pdf):
 
     # --- tabela rozmiarów
     tx, ty = 16, 66
-    text(ax, tx, ty + 8, "Rozmiary: wkładka kwadratowa 40 / 60 / 80, korpus = wkładka + 8, grubość 5", 8, weight="bold")
-    kol = [tx, tx + 14, tx + 38, tx + 62, tx + 92, tx + 116, tx + 142, tx + 182, tx + 206, tx + 230]
-    nag = ["", "wkładka", "strefa nadruku", "okienko (akryl 1)", "kieszeń", "korpus", "magnesy (od środka)", "okno ramki", "pole taśmy", "na arkusz"]
+    text(ax, tx, ty + 8, "Rozmiary: wkładka 40 / 60 / 80 (kwadrat albo prostokąt 5:4), korpus = wkładka + 5, grubość 5", 8, weight="bold")
+    kol = [tx, tx + 14, tx + 38, tx + 62, tx + 92, tx + 116, tx + 142, tx + 182, tx + 206]
+    nag = ["", "wkładka", "strefa nadruku", "okienko (akryl 1)", "kieszeń", "korpus", "magnesy (od środka)", "okno ramki", "na arkusz"]
     for x, t in zip(kol, nag):
         text(ax, x, ty, t, 6.8, weight="bold")
     for i, sz in enumerate("LMS"):
         kk = korpus(sz)
-        c, kp, z, mg, ok, ta = kk["cell"], kk["kieszen"], kk["zew"], kk["magnesy"], kk["okno"], kk["tasma"]
+        c, kp, z, mg, ok = kk["cell"], kk["kieszen"], kk["zew"], kk["magnesy"], kk["okno"]
         st = kk["strefa"]
         row = [sz, f"{n(c[0])} × {n(c[1])}", f"{n(st)} × {n(st)}", f"{n(c[0])} × {n(c[1])} R1", f"{n(kp[0])} × {n(kp[1])}", f"{n(z[0])} × {n(z[1])} × {n(GRUBOSC)}",
-               f"(±{n(mg[1][0])}; {n(mg[1][1])}), (0; {n(mg[2][1])})", f"{n(ok[0])} × {n(ok[1])}", f"{n(ta[0])} × {n(ta[1])}",
+               f"(±{n(mg[1][0])}; {n(mg[1][1])}), (0; {n(mg[2][1])})", f"{n(ok[0])} × {n(ok[1])}",
                f"{GRIDS[sz][0]}×{GRIDS[sz][1]} = {GRIDS[sz][0] * GRIDS[sz][1]}"]
         for x, t in zip(kol, row):
             text(ax, x, ty - 6 - i * 5, t, 6.8, weight="bold" if x == tx else "normal")
     note(ax, tx, ty - 24, ["Siatka wkładek zajmuje najwyżej 180 × 240 mm (L 160 × 240, M 180 × 240, S 160 × 240), więc ten sam rozmiar drukuje się na A4 i na Letter.",
-                           "Strefa nadruku = wkładka − 8: QR i nazwa muszą się w niej zmieścić, bo ramka zasłania 3,5 mm z każdej strony.",
-                           "Wysokości od których zależy pasowanie leżą na granicach warstw 0,25 + n × 0,2 (pierwsza warstwa 0,25). v0.3 po pierwszych wydrukach na U1; v1 po testach nośności."], 6.4)
+                           f"Strefa nadruku = wkładka − 4: ramka zasłania {n(RAMKA_ZACHODZI)} mm z każdej strony. Prostokąt 5:4: wkładka 40 × 50, 60 × 75, 80 × 100, korpus 45 × 55, 65 × 80, 85 × 105 (na arkusz 16, 9, 4); reszta jak w kwadracie, od krawędzi.",
+                           "Wysokości od których zależy pasowanie leżą na granicach warstw 0,25 + n × 0,2 (pierwsza warstwa 0,25). v0.4 po pierwszych wydrukach na U1; v1 po testach nośności."], 6.4)
     # --- przekrój B-B: wariant z ukrytym magnesem (5:1), przez górny magnes
     s = 5
     bx0, bz0 = 300, 66
@@ -290,7 +281,7 @@ def arkusz1(pdf):
                         "• biegun sprawdzić przed wrzuceniem, odwróconego magnesu nie da się poprawić   • magnes nie może wystawać ponad wysokość pauzy (dysza)",
                         "• magnesy N tracą siłę powyżej ok. 80 °C: PLA (stół 60 °C) tak, PETG tylko ze stołem do 70 °C albo z magnesami klasy H, ABS/ASA nie",
                         "• magnesów nie da się wymienić ani odzyskać przy wyrzucaniu plakietki"], 5.9)
-    title_block(ax, 1, "Korpus: kieszeń, magnesy, gniazda uszu, rowki ramki, pole taśmy")
+    title_block(ax, 1, "Korpus: kieszeń, magnesy, gniazda uszu, rowki ramki")
     pdf.savefig(fig)
     plt.close(fig)
 
@@ -395,7 +386,7 @@ def arkusz2(pdf):
 
 
 if __name__ == "__main__":
-    with PdfPages("JayTag-rysunek-v0.3.pdf") as pdf:
+    with PdfPages("JayTag-rysunek-v0.4.pdf") as pdf:
         arkusz1(pdf)
         arkusz2(pdf)
     print("ok")

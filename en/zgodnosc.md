@@ -18,7 +18,7 @@ JayTag is open so anyone can design their own frames, ears and whole tags, and p
 
 ## What you can't change
 
-- The size and position of the sockets on the MUST list in the [specification](../specyfikacja/): the pocket, the magnet sockets, the ear sockets, the tape area and the frame grooves.
+- The size and position of the sockets on the MUST list in the [specification](../specyfikacja/): the pocket, the magnet sockets, the ear sockets and the frame grooves.
 - The S, M and L sizes. If you need a different size, that's a separate design, not JayTag.
 - You can't remove a socket, even if your version doesn't use it. An empty socket gets in no one's way, and a removed one breaks compatibility.
 

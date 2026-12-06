@@ -2,7 +2,7 @@
 lang: pl
 ref: index
 title: JayTag, otwarty standard plakietek QR do pudeł i szaf
-description: Drukowana plakietka z wymienną wkładką z kodem QR, ramką na zatrzaskach i gniazdami na magnesy, uszy i taśmę. Każda część danego rozmiaru pasuje do każdej innej.
+description: Drukowana plakietka z wymienną wkładką z kodem QR, ramką na zatrzaskach i gniazdami na magnesy i uszy. Każda część danego rozmiaru pasuje do każdej innej.
 ---
 
 # JayTag
@@ -11,7 +11,7 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-pl.svg" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu i pole na taśmę" width="844" height="422">
+  <img src="/assets/jaytag-m-pl.svg" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu oraz płaski tył" width="844" height="422">
   <figcaption>Korpus M od przodu i od tyłu. Wymiary w milimetrach.</figcaption>
 </figure>
 
@@ -19,11 +19,11 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 
 | | Wkładka | Korpus | Pole na kod i nazwę | Wkładek na arkuszu A4 lub Letter |
 |---|---|---|---|---|
-| **S** | 40 × 40 | 48 × 48 × 5 | 32 × 32 | 24 |
-| **M** | 60 × 60 | 68 × 68 × 5 | 52 × 52 | 12 |
-| **L** | 80 × 80 | 88 × 88 × 5 | 72 × 72 | 6 |
+| **S** | 40 × 40 | 45 × 45 × 5 | 36 × 36 | 24 |
+| **M** | 60 × 60 | 65 × 65 × 5 | 56 × 56 | 12 |
+| **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
-Wkładka ma okrągły wymiar, więc wychodzi tak samo na A4 i na Letter. Uszy, magnesy, ramka i taśma są takie same we wszystkich rozmiarach.
+Wkładka ma okrągły wymiar, więc wychodzi tak samo na A4 i na Letter. Każdy rozmiar jest też jako prostokąt 5:4 (np. M 60 × 75) z pasem na kod pod QR. Uszy, magnesy i taśma są takie same we wszystkich rozmiarach i kształtach.
 
 ## Jak to działa
 

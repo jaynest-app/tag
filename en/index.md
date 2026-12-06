@@ -2,7 +2,7 @@
 lang: en
 ref: index
 title: JayTag, an open standard for QR tags on boxes and shelves
-description: A 3D-printed tag with a swappable QR insert, a snap-on frame and sockets for magnets, ears and tape. Every part of a given size fits every other.
+description: A 3D-printed tag with a swappable QR insert, a snap-on frame and sockets for magnets and ears. Every part of a given size fits every other.
 ---
 
 # JayTag
@@ -11,7 +11,7 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-en.svg" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the tape area" width="844" height="422">
+  <img src="/assets/jaytag-m-en.svg" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the flat back" width="844" height="422">
   <figcaption>The M body from the front and the back. Dimensions in millimetres.</figcaption>
 </figure>
 
@@ -19,11 +19,11 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 
 | | Insert | Body | Code and name area | Inserts per A4 or Letter sheet |
 |---|---|---|---|---|
-| **S** | 40 × 40 | 48 × 48 × 5 | 32 × 32 | 24 |
-| **M** | 60 × 60 | 68 × 68 × 5 | 52 × 52 | 12 |
-| **L** | 80 × 80 | 88 × 88 × 5 | 72 × 72 | 6 |
+| **S** | 40 × 40 | 45 × 45 × 5 | 36 × 36 | 24 |
+| **M** | 60 × 60 | 65 × 65 × 5 | 56 × 56 | 12 |
+| **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
-The insert has a round-number size, so it comes out the same on A4 and Letter. Ears, magnets, frame and tape are the same in every size.
+The insert has a round-number size, so it comes out the same on A4 and Letter. Every size also comes as a 5:4 rectangle (e.g. M 60 × 75) with a strip for the code under the QR. Ears, magnets and tape are the same in every size and shape.
 
 ## How it works
 

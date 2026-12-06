@@ -1,4 +1,4 @@
-// JayTag, otwarty standard plakietek QR: model parametryczny v0.3 (wersja robocza), kwadrat i prostokąt 5:4
+// JayTag, otwarty standard plakietek QR: model parametryczny v0.4 (wersja robocza), kwadrat i prostokąt 5:4
 // https://tag.jaynest.app · CC BY 4.0 · autorka: Marta Taszmowicz
 //
 // Działa w OpenSCAD 2021 i w konfiguratorze MakerWorld (Parametric Model Maker).
@@ -16,18 +16,14 @@ custom_insert = 60; // [30:1:150]
 custom_insert_height = 75; // [30:1:200]
 
 /* [Part] */
-// What to export. plate_PLA and plate_PETG line up: load both as one multi-part object and give the PETG part the second material.
-part = "plate_PLA"; // [plate_PLA, plate_PETG, body, body_pad_PETG, frame, ear, ear_support_PETG, assembly]
+// What to export. plate_PLA and plate_PETG line up: load both as one multi-part object and give the PETG part (supports under the ear tongues) the second material.
+part = "plate_PLA"; // [plate_PLA, plate_PETG, body, frame, ear, ear_support_PETG, assembly]
 // Ear type for part = ear (the plates always hold all three)
 ear_type = "screw"; // [screw, nail, ribbon]
 
 /* [Front] */
 // pocket: insert, acrylic window and frame (standard); flat_for_UV: flat front for printing straight on the body with a UV printer, no frame on the plate
 front = "pocket"; // [pocket, flat_for_UV]
-
-/* [Tape area] */
-// recessed: 0.25 mm recess printed over a PETG pad (standard v0.3); flat: flat back, PLA only (test variant)
-tape_area = "recessed"; // [recessed, flat]
 
 /* [Magnets] */
 // open: pressed in from the back with a drop of glue; hidden: enclosed during a print pause (untested)
@@ -36,13 +32,13 @@ magnets = "open"; // [open, hidden]
 /* [Hidden] */
 $fn = 64;
 
-// --- standard v0.3 ---
+// --- standard v0.4 ---
 WKLADKA = size == "S" ? 40 : size == "L" ? 80 : size == "custom" ? custom_insert : 60;   // szerokość (x)
 WKLADKA_Y = shape == "square" ? WKLADKA : size == "custom" ? custom_insert_height : WKLADKA * 5 / 4;  // wysokość (y)
 LUZ = 0.3;              // luz wkładki w kieszeni, na stronę
-SCIANKA = 3.7;
+SCIANKA = 2.2;          // v0.3: 3,7
 GRUBOSC = 5;
-R_KORPUS = 4;
+R_KORPUS = 2.5;         // v0.3: 4
 GLEB_KIESZENI = 1.2;
 KIESZEN = WKLADKA + 2 * LUZ;
 KORPUS = KIESZEN + 2 * SCIANKA;
@@ -63,11 +59,6 @@ TUNEL_GLEB = 6.8;
 OKNO_OD = 3.9;          // od tej głębokości gniazdo jest szersze
 OKNO_SZER = 9.6;
 
-TASMA_SZER = 20;        // pole na taśmę 19 × 0,5
-TASMA_GLEB = 0.25;
-TASMA_OD_GORY = 2;
-TASMA_DL = KORPUS_Y - 20;
-
 ZATRZASK_DL = 10;       // rowki ramki w ściankach korpusu
 ZATRZASK_GLEB = 0.6;
 ZATRZASK_WYS = 1;
@@ -78,8 +69,8 @@ NOGA_LUZ = 0.1;
 RAMKA_GR = 1.6;
 RAMKA_ZEW = KORPUS + 2 * (NOGA + NOGA_LUZ);
 RAMKA_ZEW_Y = KORPUS_Y + 2 * (NOGA + NOGA_LUZ);
-OKNO_RAMKI = WKLADKA - 7;
-OKNO_RAMKI_Y = WKLADKA_Y - 7;
+OKNO_RAMKI = WKLADKA - 3;   // ramka zachodzi 1,5 na wkładkę (v0.3: 3,5)
+OKNO_RAMKI_Y = WKLADKA_Y - 3;
 R_OKNA = 1.5;
 ZACZEP = 0.4;
 ZACZEP_SKOS = 0.35;
@@ -132,16 +123,9 @@ module korpus() {
                 translate([p[0], p[1], UKRYTY_SKORA]) cylinder(d = GNIAZDO_D, h = UKRYTY_GORA - UKRYTY_SKORA);
             else
                 translate([p[0], p[1], -1]) cylinder(d = GNIAZDO_D, h = GNIAZDO_H + 1);
-        // pole na taśmę (wariant płaski: bez wgłębienia i bez podkładki z PETG)
-        if (tape_area == "recessed")
-            translate([-TASMA_SZER / 2, KORPUS_Y / 2 - TASMA_OD_GORY - TASMA_DL, -1]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB + 1]);
         // gniazda uszu i rowki ramki na czterech krawędziach
         for (st = strony()) rotate([0, 0, st[0]]) { gniazdo_ucha(st[2]); rowki_sciany(st[1], st[2]); }
     }
-}
-
-module podkladka() {  // PETG w polu na taśmę
-    translate([-TASMA_SZER / 2, KORPUS_Y / 2 - TASMA_OD_GORY - TASMA_DL, 0]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB]);
 }
 
 // --- ramka, w położeniu na korpusie (płyta na z = 5–6,6) ---
@@ -219,7 +203,6 @@ module plyta_pla() {
 }
 
 module plyta_petg() {
-    if (tape_area == "recessed") podkladka();
     for (u = USZY) translate([u[1], Y_USZU, 0]) podpora_ucha();
 }
 
@@ -232,7 +215,6 @@ module zlozenie() {  // podgląd: plakietka z ramką i uchem w górnym gnieździ
 if (part == "plate_PLA") plyta_pla();
 else if (part == "plate_PETG") plyta_petg();
 else if (part == "body") korpus();
-else if (part == "body_pad_PETG") { if (tape_area == "recessed") podkladka(); }
 else if (part == "frame") ramka();
 else if (part == "ear") ucho(ear_type);
 else if (part == "ear_support_PETG") podpora_ucha();

@@ -2,7 +2,7 @@
 lang: pl
 ref: specyfikacja
 title: Specyfikacja
-description: Wymiary JayTag S, M i L, gniazda magnesów, uszu i taśmy, rowki ramki i zasady zgodności.
+description: Wymiary JayTag S, M i L w kwadracie i prostokącie, gniazda magnesów i uszu, rowki ramki i zasady zgodności.
 ---
 
 # Specyfikacja
@@ -11,7 +11,7 @@ Wszystkie wymiary są w milimetrach. Wysokość _z_ liczy się od tyłu korpusu 
 
 ## Co musi być, a co jest do wyboru
 
-<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu, pole na taśmę i 8 rowków ramki, w wymiarach z tej strony.
+<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4.
 
 <span class="may">MOŻE</span> Użytkownik wybiera, co włoży: magnesy, uszy, taśmę, okienko z akrylu, ramkę, kontrę.
 
@@ -19,24 +19,40 @@ Wszystkie wymiary są w milimetrach. Wysokość _z_ liczy się od tyłu korpusu 
 
 ## Rozmiary
 
+Każdy rozmiar jest w dwóch kształtach: kwadrat i prostokąt pionowy 5:4. Prostokąt ma pod kodem QR pas na krótki kod i nazwę. Wszystko poza długością boków jest liczone od krawędzi tak samo, więc uszy, magnesy i ramki pasują w obu kształtach (ramka do swojego kształtu).
+
+**Kwadrat**
+
 | | S | M | L |
 |---|---|---|---|
 | Wkładka (papier) | 40 × 40 | 60 × 60 | 80 × 80 |
-| Pole na kod i nazwę (wkładka − 8) | 32 × 32 | 52 × 52 | 72 × 72 |
+| Pole na kod i nazwę (wkładka − 4) | 36 × 36 | 56 × 56 | 76 × 76 |
 | Kieszeń (wkładka + 2 × 0,3) | 40,6 × 40,6 | 60,6 × 60,6 | 80,6 × 80,6 |
-| Korpus (kieszeń + 2 × 3,7) | 48 × 48 × 5 | 68 × 68 × 5 | 88 × 88 × 5 |
-| Okno ramki (wkładka − 7) | 33 × 33 | 53 × 53 | 73 × 73 |
-| Ramka z zewnątrz (korpus + 2 × 1,1) | 50,2 × 50,2 | 70,2 × 70,2 | 90,2 × 90,2 |
-| Pole na taśmę | 20 × 28 | 20 × 48 | 20 × 68 |
+| Korpus (kieszeń + 2 × 2,2) | 45 × 45 × 5 | 65 × 65 × 5 | 85 × 85 × 5 |
+| Okno ramki (wkładka − 3) | 37 × 37 | 57 × 57 | 77 × 77 |
+| Ramka z zewnątrz (korpus + 2 × 1,1) | 47,2 × 47,2 | 67,2 × 67,2 | 87,2 × 87,2 |
 | Wkładek na arkuszu | 4 × 6 = 24 | 3 × 4 = 12 | 2 × 3 = 6 |
 
-Siatka wkładek zajmuje najwyżej 180 × 240 mm, więc ten sam rozmiar drukuje się na A4 i Letter z marginesem co najmniej 15 mm.
+**Prostokąt 5:4**
+
+| | S | M | L |
+|---|---|---|---|
+| Wkładka (papier) | 40 × 50 | 60 × 75 | 80 × 100 |
+| Pole na kod i nazwę (wkładka − 4) | 36 × 46 | 56 × 71 | 76 × 96 |
+| Kieszeń | 40,6 × 50,6 | 60,6 × 75,6 | 80,6 × 100,6 |
+| Korpus | 45 × 55 × 5 | 65 × 80 × 5 | 85 × 105 × 5 |
+| Okno ramki | 37 × 47 | 57 × 72 | 77 × 97 |
+| Ramka z zewnątrz | 47,2 × 57,2 | 67,2 × 82,2 | 87,2 × 107,2 |
+| Wkładek na arkuszu | 4 × 4 = 16 | 3 × 3 = 9 | 2 × 2 = 4 |
+
+Siatka wkładek zajmuje najwyżej 180 × 240 mm, więc ten sam rozmiar drukuje się na A4 i Letter z marginesem co najmniej 15 mm. Szablony z liniami cięcia i strefą nadruku są na stronie [Szablony](../szablony/).
 
 ## Korpus
 
-- Grubość 5, naroża R4.
+- Grubość 5, naroża R2,5.
 - **Kieszeń** z przodu: wkładka + 0,3 na stronę, głębokość 1,2 (okienko z akrylu 1 mm i papier), cztery otwory odciążające Ø2 w narożach, żeby prostokątny papier wszedł do końca.
-- Ramka zasłania 3,5 z każdej strony wkładki, dlatego kod i nazwa muszą się zmieścić w polu wkładka − 8.
+- Ramka zasłania 1,5 z każdej strony wkładki, dlatego kod i nazwa muszą się zmieścić w polu wkładka − 4.
+- Tył jest płaski.
 
 ## Gniazda magnesów
 
@@ -78,13 +94,12 @@ Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,6, pogłębienie Ø6,4 pod kąt
 ## Ramka i rowki zatrzasku
 
 - W bocznych ściankach korpusu jest 8 rowków, po dwa na każdej krawędzi, zaraz za promieniem naroża: długość 10, głębokość 0,6, wysokość 1,0, na z = 1 do 2 (3 pod przednią powierzchnią).
-- Ramka: płyta 1,6 nad korpusem, okno wkładka − 7, nogi 1,0 grubości z luzem 0,1 do ścianki, zaczep 0,4 ze skosem 0,35 na wejściu.
+- Ramka: płyta 1,6 nad korpusem, okno wkładka − 3, nogi 1,0 grubości z luzem 0,1 do ścianki, zaczep 0,4 ze skosem 0,35 na wejściu.
 - Poza zatrzaskami i najmniejszym oknem ramka jest wolna: kształt, ozdoby, napisy.
 
-## Pole na taśmę
+## Taśma
 
-- Z tyłu, pionowy pas 20 szerokości i 0,25 głębokości, od 2 pod górną krawędzią, długość korpus − 20. Omija magnesy.
-- Pod taśmę dwustronną 19 × 0,5 (np. tesa Powerbond 55744). Taśma wystaje ponad tył, więc dociska się do całej powierzchni.
+- Taśma dwustronna 19 × 0,5 (np. tesa Powerbond 55744) przykleja się na płaskim tyle, w dowolnym miejscu.
 
 ## Okienko i kontra
 
@@ -93,4 +108,12 @@ Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,6, pogłębienie Ø6,4 pod kąt
 
 ## Wersje
 
-Wersje 0.x mogą zmieniać wymiary po testach. Wersja 1.0 zamrozi wszystko z listy MUSI, a następne wersje będą tylko dodawać, tak żeby stare wydruki pasowały do nowych. Zmiany względem 0.2: gniazda uszu na granicach warstw (1,25–2,65), żeberka zamiast zatrzasku w uchu, ucho równo z tyłem, rowki ramki niżej (z = 1–2), cieńsze nogi ramki i zaczep 0,4, płytsze pole na taśmę (0,25) z podkładką z PETG.
+Wersje 0.x mogą zmieniać wymiary po testach. Wersja 1.0 zamrozi wszystko z listy MUSI, a następne wersje będą tylko dodawać, tak żeby stare wydruki pasowały do nowych.
+
+### Historia zmian
+
+**0.4.** Prostokąt 5:4 obok kwadratu. Węższa ramka: zachodzi na wkładkę 1,5 zamiast 3,5, ścianka korpusu 2,2 zamiast 3,7, naroża R2,5 zamiast R4, więc ramka z zewnątrz ma ok. 5 mm szerokości zamiast 8,6, korpus jest o 3 mm mniejszy, a pole na kod rośnie (M: 56 zamiast 52). Tył bez wgłębienia na taśmę.
+
+Dlaczego bez wgłębienia: w 0.2 i 0.3 z tyłu było płytkie pole na taśmę (0,3, potem 0,25 mm), które pokazywało, gdzie ją przykleić. Bez podpory jego dno opadało, więc w 0.3 drukowało się nad podkładką z PETG. To wymagało drugiego materiału, zmian głowic i wieży czyszczącej, a pierwsze wydruki nie udawały się właśnie na warstwie PLA nad PETG. Zysk był mały, bo taśma 0,5 mm i tak wystawała. Płaski tył drukuje się z jednego materiału na każdej drukarce.
+
+**0.3.** Gniazda uszu na granicach warstw (1,25–2,65), żeberka zamiast zatrzasku w uchu, ucho równo z tyłem, rowki ramki niżej (z = 1–2), cieńsze nogi ramki i zaczep 0,4, płytsze pole na taśmę (0,25) z podkładką z PETG.

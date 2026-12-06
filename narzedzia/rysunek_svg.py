@@ -2,7 +2,7 @@
 
     python3 narzedzia/rysunek_svg.py [S|M|L]
 
-Zapisuje assets/jaytag-<rozmiar>-<język>.svg. Wymiary biorą się z params.py (standard v0.3).
+Zapisuje assets/jaytag-<rozmiar>-<język>.svg. Wymiary biorą się z params.py (standard v0.4).
 """
 import os
 import sys
@@ -10,8 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from params import (WKLADKA, LUZ_KIESZENI, SCIANKA, R_KORPUS, R_ODCIAZENIE, GNIAZDO_MAGNESU_D,  # noqa: E402
                     MAGNES_GORA_OD_BOKU, MAGNES_GORA_OD_GORY, MAGNES_DOL_OD_DOLU, TUNEL_S, TUNEL_GLEB,
-                    OKNO_OD, OKNO_SZER, ZATRZASK_OD_NAROZA, ZATRZASK_DL, ZATRZASK_GLEB, TASMA_SZER,
-                    TASMA_OD_GORY, RAMKA_ZACHODZI)
+                    OKNO_OD, OKNO_SZER, ZATRZASK_OD_NAROZA, ZATRZASK_DL, ZATRZASK_GLEB, RAMKA_ZACHODZI)
 
 NAPISY = {
     "pl": dict(przod="Przód", tyl="Tył", wkladka="wkładka", pole="pole na kod", magnes="magnes", tasma="taśma",
@@ -98,13 +97,6 @@ def svg(rozmiar, jezyk):
             g.append(wymiar(X(-h), X(h), Y(-h) + 26, f"{fmt(o)}"))
             g.append(wymiar(X(-w / 2), X(w / 2), Y(-h) + 50, f'{t["wkladka"]} {fmt(w)}'))
         else:
-            # pole taśmy
-            dl = o - 20
-            g.append(f'<rect x="{X(-TASMA_SZER / 2)}" y="{Y(h - TASMA_OD_GORY)}" width="{TASMA_SZER * SKALA}" '
-                     f'height="{dl * SKALA}" fill="#fff6d6" stroke="#b39a2b" stroke-width="1.4"/>')
-            g.append(f'<text x="{cx}" y="{Y(h - TASMA_OD_GORY - dl / 2)}" text-anchor="middle" font-size="13" '
-                     f'fill="#5c4a00" transform="rotate(-90 {cx} {Y(h - TASMA_OD_GORY - dl / 2)})" '
-                     f'dy="4">{t["tasma"]} {fmt(TASMA_SZER)} × {fmt(dl)}</text>')
             mags = [(-(h - MAGNES_GORA_OD_BOKU), h - MAGNES_GORA_OD_GORY), (h - MAGNES_GORA_OD_BOKU, h - MAGNES_GORA_OD_GORY),
                     (0, -(h - MAGNES_DOL_OD_DOLU))]
             for mx, my in mags:
@@ -112,7 +104,6 @@ def svg(rozmiar, jezyk):
             g.append(f'<text x="{X(mags[2][0]) + GNIAZDO_MAGNESU_D * SKALA / 2 + 8}" y="{Y(mags[2][1]) + 5}" '
                      f'font-size="13" fill="{SOFT}">{t["magnes"]} Ø{fmt(GNIAZDO_MAGNESU_D)}</text>')
             g.append(wymiar(X(-h), X(mags[0][0]), Y(-h) + 26, fmt(MAGNES_GORA_OD_BOKU)))
-            g.append(wymiar(X(-TASMA_SZER / 2), X(TASMA_SZER / 2), Y(-h) + 26, fmt(TASMA_SZER)))
             g.append(wymiar_pion(X(h) + 26, Y(h), Y(mags[1][1]), fmt(MAGNES_GORA_OD_GORY)))
             g.append(wymiar_pion(X(h) + 26, Y(mags[2][1]), Y(-h), fmt(MAGNES_DOL_OD_DOLU)))
             g.append(f'<text x="{X(h) + 10}" y="{cy + 5}" font-size="13" fill="{BLUE}">{t["ucho"]} '

@@ -2,7 +2,7 @@
 lang: de
 ref: index
 title: JayTag, ein offener Standard für QR-Plaketten an Kisten und Schränken
-description: Eine 3D-gedruckte Plakette mit austauschbarem QR-Einleger, aufrastendem Rahmen und Aufnahmen für Magnete, Laschen und Klebeband. Jedes Teil einer Größe passt zu jedem anderen.
+description: Eine 3D-gedruckte Plakette mit austauschbarem QR-Einleger, aufrastendem Rahmen und Aufnahmen für Magnete und Laschen. Jedes Teil einer Größe passt zu jedem anderen.
 ---
 
 # JayTag
@@ -11,7 +11,7 @@ Ein offener Standard für Plaketten an Kisten, Schubladen und Schränken. Die Pl
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-de.svg" alt="Grundkörper JayTag M von vorn und von hinten: Tasche für den Einleger, drei Magnetaufnahmen, vier Laschenfächer und das Feld für Klebeband" width="844" height="422">
+  <img src="/assets/jaytag-m-de.svg" alt="Grundkörper JayTag M von vorn und von hinten: Tasche für den Einleger, drei Magnetaufnahmen, vier Laschenfächer und die flache Rückseite" width="844" height="422">
   <figcaption>Der Grundkörper M von vorn und von hinten. Maße in Millimetern.</figcaption>
 </figure>
 
@@ -19,11 +19,11 @@ Ein offener Standard für Plaketten an Kisten, Schubladen und Schränken. Die Pl
 
 | | Einleger | Grundkörper | Feld für Code und Name | Einleger pro A4- oder Letter-Bogen |
 |---|---|---|---|---|
-| **S** | 40 × 40 | 48 × 48 × 5 | 32 × 32 | 24 |
-| **M** | 60 × 60 | 68 × 68 × 5 | 52 × 52 | 12 |
-| **L** | 80 × 80 | 88 × 88 × 5 | 72 × 72 | 6 |
+| **S** | 40 × 40 | 45 × 45 × 5 | 36 × 36 | 24 |
+| **M** | 60 × 60 | 65 × 65 × 5 | 56 × 56 | 12 |
+| **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
-Der Einleger hat ein rundes Maß und kommt deshalb auf A4 und Letter gleich heraus. Laschen, Magnete, Rahmen und Klebeband sind in allen Größen gleich.
+Der Einleger hat ein rundes Maß und kommt deshalb auf A4 und Letter gleich heraus. Jede Größe gibt es auch als Rechteck 5:4 (z. B. M 60 × 75) mit einem Streifen für den Code unter dem QR. Laschen, Magnete und Klebeband sind in allen Größen und Formen gleich.
 
 ## So funktioniert es
 

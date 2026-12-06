@@ -4,13 +4,13 @@
 
 **Website:** [tag.jaynest.app](https://tag.jaynest.app) · [Polski](https://tag.jaynest.app/) · [English](https://tag.jaynest.app/en/) · [日本語](https://tag.jaynest.app/ja/) · [Deutsch](https://tag.jaynest.app/de/)
 
-> Draft 0.3. Dimensions may still change; version 1.0 follows the load tests.
+> Draft 0.4. Dimensions may still change; version 1.0 follows the load tests.
 
 | | Insert | Body | Code and name area | Inserts per A4/Letter sheet |
 |---|---|---|---|---|
-| **S** | 40 × 40 | 48 × 48 × 5 | 32 × 32 | 24 |
-| **M** | 60 × 60 | 68 × 68 × 5 | 52 × 52 | 12 |
-| **L** | 80 × 80 | 88 × 88 × 5 | 72 × 72 | 6 |
+| **S** | 40 × 40 | 45 × 45 × 5 | 36 × 36 | 24 |
+| **M** | 60 × 60 | 65 × 65 × 5 | 56 × 56 | 12 |
+| **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
 ## What's here
 

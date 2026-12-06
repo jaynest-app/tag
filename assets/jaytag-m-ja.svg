@@ -1,55 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 422" width="844" height="422" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Hiragino Sans', sans-serif">
-<rect width="844" height="422" fill="#fff"/>
-<text x="216.0" y="56.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3647">前面 · M</text>
-<rect x="80.0" y="84.0" width="272.0" height="272.0" rx="16.0" fill="#e8f1f7" stroke="#0f3647" stroke-width="2"/>
-<rect x="96.0" y="353.6" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="80.0" y="300.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="296.0" y="353.6" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="80.0" y="100.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="96.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="349.6" y="300.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="296.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="349.6" y="100.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="94.8" y="98.8" width="242.4" height="242.4" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
-<circle cx="94.8" cy="341.2" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
-<circle cx="94.8" cy="98.8" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
-<circle cx="337.2" cy="341.2" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
-<circle cx="337.2" cy="98.8" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
-<rect x="110.0" y="114.0" width="212.0" height="212.0" fill="none" stroke="#56aee0" stroke-width="1.4" stroke-dasharray="3 4"/>
-<rect x="151.51999999999998" y="155.51999999999998" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
-<rect x="244.3712" y="155.51999999999998" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
-<rect x="151.51999999999998" y="248.3712" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
-<rect x="234.0544" y="238.0544" width="27.85536" height="27.85536" fill="#0f3647"/>
-<text x="216.0" y="318.0" text-anchor="middle" font-size="13" fill="#4f6877">コード領域 52 × 52</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="80.0" y1="382.0" x2="352.0" y2="382.0"/><line x1="80.0" y1="376.0" x2="80.0" y2="388.0"/><line x1="352.0" y1="376.0" x2="352.0" y2="388.0"/></g><text x="216.0" y="376.0" text-anchor="middle" font-size="13" fill="#0f3647">68</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="96.0" y1="406.0" x2="336.0" y2="406.0"/><line x1="96.0" y1="400.0" x2="96.0" y2="412.0"/><line x1="336.0" y1="400.0" x2="336.0" y2="412.0"/></g><text x="216.0" y="400.0" text-anchor="middle" font-size="13" fill="#0f3647">インサート 60</text>
-<polyline points="200.0,84.0 200.0,99.6 196.8,99.6 196.8,111.2 235.2,111.2 235.2,99.6 232.0,99.6 232.0,84.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="80.0,236.0 95.6,236.0 95.6,239.2 107.2,239.2 107.2,200.8 95.6,200.8 95.6,204.0 80.0,204.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="232.0,356.0 232.0,340.4 235.2,340.4 235.2,328.8 196.8,328.8 196.8,340.4 200.0,340.4 200.0,356.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="352.0,204.0 336.4,204.0 336.4,200.8 324.8,200.8 324.8,239.2 336.4,239.2 336.4,236.0 352.0,236.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="548.0" y="56.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3647">背面 · M</text>
-<rect x="412.0" y="84.0" width="272.0" height="272.0" rx="16.0" fill="#e8f1f7" stroke="#0f3647" stroke-width="2"/>
-<rect x="428.0" y="353.6" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="412.0" y="300.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="628.0" y="353.6" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="412.0" y="100.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="428.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="681.6" y="300.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="628.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
-<rect x="681.6" y="100.0" width="2.4" height="40.0" fill="#4f6877"/>
-<rect x="508.0" y="92.0" width="80.0" height="192.0" fill="#fff6d6" stroke="#b39a2b" stroke-width="1.4"/>
-<text x="548.0" y="188.0" text-anchor="middle" font-size="13" fill="#5c4a00" transform="rotate(-90 548.0 188.0)" dy="4">テープ 20 × 48</text>
-<circle cx="448.0" cy="120.0" r="16.4" fill="#225db9"/>
-<circle cx="648.0" cy="120.0" r="16.4" fill="#225db9"/>
-<circle cx="548.0" cy="308.0" r="16.4" fill="#225db9"/>
-<text x="572.4" y="313.0" font-size="13" fill="#4f6877">磁石 Ø8.2</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="412.0" y1="382.0" x2="448.0" y2="382.0"/><line x1="412.0" y1="376.0" x2="412.0" y2="388.0"/><line x1="448.0" y1="376.0" x2="448.0" y2="388.0"/></g><text x="430.0" y="376.0" text-anchor="middle" font-size="13" fill="#0f3647">9</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="508.0" y1="382.0" x2="588.0" y2="382.0"/><line x1="508.0" y1="376.0" x2="508.0" y2="388.0"/><line x1="588.0" y1="376.0" x2="588.0" y2="388.0"/></g><text x="548.0" y="376.0" text-anchor="middle" font-size="13" fill="#0f3647">20</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="710.0" y1="84.0" x2="710.0" y2="120.0"/><line x1="704.0" y1="84.0" x2="716.0" y2="84.0"/><line x1="704.0" y1="120.0" x2="716.0" y2="120.0"/></g><text x="718.0" y="107.0" font-size="13" fill="#0f3647">9</text>
-<g stroke="#4f6877" stroke-width="1"><line x1="710.0" y1="308.0" x2="710.0" y2="356.0"/><line x1="704.0" y1="308.0" x2="716.0" y2="308.0"/><line x1="704.0" y1="356.0" x2="716.0" y2="356.0"/></g><text x="718.0" y="337.0" font-size="13" fill="#0f3647">12</text>
-<text x="694.0" y="225.0" font-size="13" fill="#225db9">タブ穴 8</text>
-<polyline points="532.0,84.0 532.0,99.6 528.8,99.6 528.8,111.2 567.2,111.2 567.2,99.6 564.0,99.6 564.0,84.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="412.0,236.0 427.6,236.0 427.6,239.2 439.2,239.2 439.2,200.8 427.6,200.8 427.6,204.0 412.0,204.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="564.0,356.0 564.0,340.4 567.2,340.4 567.2,328.8 528.8,328.8 528.8,340.4 532.0,340.4 532.0,356.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
-<polyline points="684.0,204.0 668.4,204.0 668.4,200.8 656.8,200.8 656.8,239.2 668.4,239.2 668.4,236.0 684.0,236.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" width="820" height="410" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Hiragino Sans', sans-serif">
+<rect width="820" height="410" fill="#fff"/>
+<text x="210.0" y="56.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3647">前面 · M</text>
+<rect x="80.0" y="84.0" width="260.0" height="260.0" rx="10.0" fill="#e8f1f7" stroke="#0f3647" stroke-width="2"/>
+<rect x="90.0" y="341.6" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="80.0" y="294.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="290.0" y="341.6" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="80.0" y="94.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="90.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="337.6" y="294.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="290.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="337.6" y="94.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="88.8" y="92.8" width="242.4" height="242.4" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
+<circle cx="88.8" cy="335.2" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
+<circle cx="88.8" cy="92.8" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
+<circle cx="331.2" cy="335.2" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
+<circle cx="331.2" cy="92.8" r="4.0" fill="#fff" stroke="#0f3647" stroke-width="1.4"/>
+<rect x="96.0" y="100.0" width="228.0" height="228.0" fill="none" stroke="#56aee0" stroke-width="1.4" stroke-dasharray="3 4"/>
+<rect x="145.51999999999998" y="149.51999999999998" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
+<rect x="238.3712" y="149.51999999999998" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
+<rect x="145.51999999999998" y="242.3712" width="36.1088" height="36.1088" fill="none" stroke="#0f3647" stroke-width="6.4"/>
+<rect x="228.0544" y="232.0544" width="27.85536" height="27.85536" fill="#0f3647"/>
+<text x="210.0" y="312.0" text-anchor="middle" font-size="13" fill="#4f6877">コード領域 52 × 52</text>
+<g stroke="#4f6877" stroke-width="1"><line x1="80.0" y1="370.0" x2="340.0" y2="370.0"/><line x1="80.0" y1="364.0" x2="80.0" y2="376.0"/><line x1="340.0" y1="364.0" x2="340.0" y2="376.0"/></g><text x="210.0" y="364.0" text-anchor="middle" font-size="13" fill="#0f3647">65</text>
+<g stroke="#4f6877" stroke-width="1"><line x1="90.0" y1="394.0" x2="330.0" y2="394.0"/><line x1="90.0" y1="388.0" x2="90.0" y2="400.0"/><line x1="330.0" y1="388.0" x2="330.0" y2="400.0"/></g><text x="210.0" y="388.0" text-anchor="middle" font-size="13" fill="#0f3647">インサート 60</text>
+<polyline points="194.0,84.0 194.0,99.6 190.8,99.6 190.8,111.2 229.2,111.2 229.2,99.6 226.0,99.6 226.0,84.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="80.0,230.0 95.6,230.0 95.6,233.2 107.2,233.2 107.2,194.8 95.6,194.8 95.6,198.0 80.0,198.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="226.0,344.0 226.0,328.4 229.2,328.4 229.2,316.8 190.8,316.8 190.8,328.4 194.0,328.4 194.0,344.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="340.0,198.0 324.4,198.0 324.4,194.8 312.8,194.8 312.8,233.2 324.4,233.2 324.4,230.0 340.0,230.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="530.0" y="56.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f3647">背面 · M</text>
+<rect x="400.0" y="84.0" width="260.0" height="260.0" rx="10.0" fill="#e8f1f7" stroke="#0f3647" stroke-width="2"/>
+<rect x="410.0" y="341.6" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="400.0" y="294.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="610.0" y="341.6" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="400.0" y="94.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="410.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="657.6" y="294.0" width="2.4" height="40.0" fill="#4f6877"/>
+<rect x="610.0" y="84.0" width="40.0" height="2.4" fill="#4f6877"/>
+<rect x="657.6" y="94.0" width="2.4" height="40.0" fill="#4f6877"/>
+<circle cx="436.0" cy="120.0" r="16.4" fill="#225db9"/>
+<circle cx="624.0" cy="120.0" r="16.4" fill="#225db9"/>
+<circle cx="530.0" cy="296.0" r="16.4" fill="#225db9"/>
+<text x="554.4" y="301.0" font-size="13" fill="#4f6877">磁石 Ø8.2</text>
+<g stroke="#4f6877" stroke-width="1"><line x1="400.0" y1="370.0" x2="436.0" y2="370.0"/><line x1="400.0" y1="364.0" x2="400.0" y2="376.0"/><line x1="436.0" y1="364.0" x2="436.0" y2="376.0"/></g><text x="418.0" y="364.0" text-anchor="middle" font-size="13" fill="#0f3647">9</text>
+<g stroke="#4f6877" stroke-width="1"><line x1="686.0" y1="84.0" x2="686.0" y2="120.0"/><line x1="680.0" y1="84.0" x2="692.0" y2="84.0"/><line x1="680.0" y1="120.0" x2="692.0" y2="120.0"/></g><text x="694.0" y="107.0" font-size="13" fill="#0f3647">9</text>
+<g stroke="#4f6877" stroke-width="1"><line x1="686.0" y1="296.0" x2="686.0" y2="344.0"/><line x1="680.0" y1="296.0" x2="692.0" y2="296.0"/><line x1="680.0" y1="344.0" x2="692.0" y2="344.0"/></g><text x="694.0" y="325.0" font-size="13" fill="#0f3647">12</text>
+<text x="670.0" y="219.0" font-size="13" fill="#225db9">タブ穴 8</text>
+<polyline points="514.0,84.0 514.0,99.6 510.8,99.6 510.8,111.2 549.2,111.2 549.2,99.6 546.0,99.6 546.0,84.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="400.0,230.0 415.6,230.0 415.6,233.2 427.2,233.2 427.2,194.8 415.6,194.8 415.6,198.0 400.0,198.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="546.0,344.0 546.0,328.4 549.2,328.4 549.2,316.8 510.8,316.8 510.8,328.4 514.0,328.4 514.0,344.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="660.0,198.0 644.4,198.0 644.4,194.8 632.8,194.8 632.8,233.2 644.4,233.2 644.4,230.0 660.0,230.0" fill="none" stroke="#225db9" stroke-width="1.6" stroke-dasharray="5 4"/>
 </svg>

@@ -1,20 +1,22 @@
-"""Parametry JayTag, standard v0.3 (wersja robocza). Wszystkie wymiary w mm.
+"""Parametry JayTag, standard v0.4 (wersja robocza). Wszystkie wymiary w mm.
 
 z liczy się od tyłu korpusu (strona przy pudle, z = 0); przód z kieszenią jest na z = GRUBOSC.
 Wysokości, od których zależy pasowanie, leżą na granicach warstw 0,25 + n × 0,2 (pierwsza warstwa 0,25, potem 0,2).
 Te same nazwy mają parametry modelu w SolidCraft (tabela konfiguracji S, M, L).
 """
-WKLADKA = {"S": 40.0, "M": 60.0, "L": 80.0}       # wkładka, kwadrat
+WKLADKA = {"S": 40.0, "M": 60.0, "L": 80.0}       # wkładka, szerokość
+PROSTOKAT = 5 / 4                                 # prostokąt pionowy: wysokość = szerokość × 5/4 (S 50, M 75, L 100)
 SIATKA = {"S": (4, 6), "M": (3, 4), "L": (2, 3)}  # wkładek na arkuszu A4 i Letter (kolumny, wiersze)
+SIATKA_P = {"S": (4, 4), "M": (3, 3), "L": (2, 2)}  # to samo dla prostokąta
 
 # --- korpus ---
 LUZ_KIESZENI = 0.3        # luz wkładki i okienka w kieszeni, na stronę
-SCIANKA = 3.7             # ścianka korpusu wokół kieszeni
-R_KORPUS = 4.0            # promień naroży korpusu
+SCIANKA = 2.2             # ścianka korpusu wokół kieszeni (v0.3: 3,7)
+R_KORPUS = 2.5            # promień naroży korpusu (v0.3: 4)
 R_ODCIAZENIE = 1.0        # otwory odciążające Ø2 w narożach kieszeni
 GRUBOSC = 5.0
 GLEB_KIESZENI = 1.2       # akryl 1 mm i papier
-STREFA_OD_KRAWEDZI = 4.0  # pole na kod i nazwę = wkładka − 2 × 4
+STREFA_OD_KRAWEDZI = 2.0  # pole na kod i nazwę = wkładka − 2 × 2 (okno ramki − 2 × 0,5)
 
 # --- magnesy 8 × 2 ---
 MAGNES_D, MAGNES_H = 8.0, 2.0
@@ -52,33 +54,36 @@ ZATRZASK_GLEB = 0.6
 ZATRZASK_WYS = 1.0
 ZATRZASK_POD_GORA = 3.0         # górna krawędź rowka pod przednią powierzchnią (rowek na z = 1–2)
 RAMKA_GRUBOSC = 1.6             # płyta nad korpusem
-RAMKA_ZACHODZI = 3.5            # okno ramki = wkładka − 7
+RAMKA_ZACHODZI = 1.5            # okno ramki = wkładka − 3 (v0.3: 3,5)
 NOGA_GRUBOSC = 1.0
 NOGA_LUZ = 0.1
 ZACZEP = 0.4
 ZACZEP_SKOS = 0.35
 
-# --- taśma ---
-TASMA_SZER = 20.0         # pod taśmę 19 × 0,5
-TASMA_GLEB = 0.25         # w druku wypełnia ją podkładka z PETG
-TASMA_OD_GORY = 2.0
-TASMA_KROTSZA = 20.0      # długość = korpus − 20
+# --- taśma: od v0.4 bez wgłębienia, na płaskim tyle (doc: historia decyzji) ---
+TASMA_SZER = 19.0         # taśma dwustronna 19 × 0,5
 
 # --- kontra Y (opcjonalna) ---
 KONTRA_RAMIE, KONTRA_GR = 12.0, 3.0
 
 
-def korpus(rozmiar):
+def wkladka(rozmiar, prostokat=False):
     w = WKLADKA[rozmiar]
-    k = w + 2 * LUZ_KIESZENI
-    o = k + 2 * SCIANKA
-    return dict(wkladka=w, kieszen=k, korpus=o, pole=w - 2 * STREFA_OD_KRAWEDZI, okno_ramki=w - 2 * RAMKA_ZACHODZI,
-                ramka=o + 2 * (NOGA_GRUBOSC + NOGA_LUZ), tasma=(TASMA_SZER, o - TASMA_KROTSZA))
+    return (w, w * PROSTOKAT if prostokat else w)
+
+
+def korpus(rozmiar, prostokat=False):
+    w, h = wkladka(rozmiar, prostokat)
+    f = lambda d: (w + d, h + d)
+    return dict(wkladka=(w, h), kieszen=f(2 * LUZ_KIESZENI), korpus=f(2 * (LUZ_KIESZENI + SCIANKA)),
+                pole=f(-2 * STREFA_OD_KRAWEDZI), okno_ramki=f(-2 * RAMKA_ZACHODZI),
+                ramka=f(2 * (LUZ_KIESZENI + SCIANKA + NOGA_GRUBOSC + NOGA_LUZ)))
 
 
 if __name__ == "__main__":
-    for r in "SML":
-        print(r, korpus(r))
+    for p in (False, True):
+        for r in "SML":
+            print(r, "prostokąt" if p else "kwadrat", korpus(r, p))
 
 
 # --- nazwy używane przez rysunek techniczny (rysunek.py, dxf.py, geom.py) ---
@@ -95,7 +100,5 @@ def korpus_rys(rozmiar):
     magnesy = [(-(o / 2 - MAGNES_GORA_OD_BOKU), o / 2 - MAGNES_GORA_OD_GORY),
                (o / 2 - MAGNES_GORA_OD_BOKU, o / 2 - MAGNES_GORA_OD_GORY),
                (0.0, -(o / 2 - MAGNES_DOL_OD_DOLU))]
-    tl = o - TASMA_KROTSZA
     return dict(cell=(w, w), kieszen=(k, k), zew=(o, o), magnesy=magnesy,
-                okno=(w - 2 * RAMKA_ZACHODZI,) * 2, tasma=(TASMA_SZER, tl, o / 2 - TASMA_OD_GORY - tl / 2),
-                strefa=w - 2 * STREFA_OD_KRAWEDZI)
+                okno=(w - 2 * RAMKA_ZACHODZI,) * 2, strefa=w - 2 * STREFA_OD_KRAWEDZI)

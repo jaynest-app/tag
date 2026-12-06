@@ -1,10 +1,10 @@
 # Teksty wspólne dla wszystkich stron, po jednym bloku na język.
-# Kolejność stron w menu: index, specyfikacja, druk, zgodnosc.
+# Kolejność stron w menu: index, specyfikacja, szablony, druk, zgodnosc.
 pl:
   language: Polski
-  nav: { index: Start, specyfikacja: Specyfikacja, druk: Druk, zgodnosc: Dla twórców }
+  nav: { index: Start, specyfikacja: Specyfikacja, szablony: Szablony, druk: Druk, zgodnosc: Dla twórców }
   menu: Menu
-  draft: "Wersja robocza 0.3. Wymiary mogą się jeszcze zmienić; wersja 1.0 wyjdzie po testach nośności."
+  draft: "Wersja robocza 0.4. Wymiary mogą się jeszcze zmienić; wersja 1.0 wyjdzie po testach nośności."
   translation: ""
   by: "JayTag to otwarty standard, który stworzyła Marta Taszmowicz. Działa z każdym kodem QR."
   source: Źródła na GitHubie
@@ -17,9 +17,9 @@ pl:
   wsparcie_wkrotce: "Linki do wsparcia pojawią się tu wkrótce."
 en:
   language: English
-  nav: { index: Home, specyfikacja: Specification, druk: Printing, zgodnosc: For makers }
+  nav: { index: Home, specyfikacja: Specification, szablony: Templates, druk: Printing, zgodnosc: For makers }
   menu: Menu
-  draft: "Draft 0.3. Dimensions may still change; version 1.0 follows the load tests."
+  draft: "Draft 0.4. Dimensions may still change; version 1.0 follows the load tests."
   translation: "Machine-translated from Polish. If the versions differ, the Polish one applies."
   by: "JayTag is an open standard created by Marta Taszmowicz. It works with any QR code."
   source: Source on GitHub
@@ -32,9 +32,9 @@ en:
   wsparcie_wkrotce: "Links for support will appear here soon."
 ja:
   language: 日本語
-  nav: { index: ホーム, specyfikacja: 仕様, druk: 印刷, zgodnosc: 制作者向け }
+  nav: { index: ホーム, specyfikacja: 仕様, szablony: テンプレート, druk: 印刷, zgodnosc: 制作者向け }
   menu: メニュー
-  draft: "ドラフト 0.3。寸法はまだ変わる可能性があります。バージョン 1.0 は耐荷重テストの後に公開します。"
+  draft: "ドラフト 0.4。寸法はまだ変わる可能性があります。バージョン 1.0 は耐荷重テストの後に公開します。"
   translation: "ポーランド語から機械翻訳されています。内容が異なる場合はポーランド語版が優先されます。"
   by: "JayTag は Marta Taszmowicz が作ったオープン規格です。どんな QR コードでも使えます。"
   source: GitHub のソース
@@ -47,9 +47,9 @@ ja:
   wsparcie_wkrotce: "支援用のリンクはまもなくここに掲載します。"
 de:
   language: Deutsch
-  nav: { index: Start, specyfikacja: Spezifikation, druk: Drucken, zgodnosc: Für Maker }
+  nav: { index: Start, specyfikacja: Spezifikation, szablony: Vorlagen, druk: Drucken, zgodnosc: Für Maker }
   menu: Menü
-  draft: "Entwurf 0.3. Maße können sich noch ändern; Version 1.0 folgt nach den Belastungstests."
+  draft: "Entwurf 0.4. Maße können sich noch ändern; Version 1.0 folgt nach den Belastungstests."
   translation: "Maschinell aus dem Polnischen übersetzt. Bei Abweichungen gilt die polnische Fassung."
   by: "JayTag ist ein offener Standard von Marta Taszmowicz. Er funktioniert mit jedem QR-Code."
   source: Quellen auf GitHub

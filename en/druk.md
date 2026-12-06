@@ -15,22 +15,22 @@ In the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder each
 
 | File | Material | What it is |
 |---|---|---|
-| `JayTag-M-1-korpus-PLA.stl` | PLA | body |
-| `JayTag-M-1-podkladka-PETG.stl` | PETG | pad in the tape area |
+| `JayTag-M-1-korpus-PLA.stl` | PLA | body, back down on the bed |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | body with a flat front for UV printing, no pocket and no frame |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | frame, plate down on the bed |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | three ears: screw, nail, ribbon |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | supports under the ear tongues |
 
-Load files with the same number together as one object made of several parts (in Orca: import both at once and confirm "one object"), then give the PETG parts the second material. That way the pads land exactly in place. The ears are the same in every size.
+Load files with the same number together as one object made of several parts (in Orca: import both at once and confirm "one object"), then give the PETG parts the second material. That way the supports land exactly under the ear tongues. The ears are the same in every size and shape. Rectangle files have `prostokat` in the name, e.g. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 
 ## Settings
 
 - 0.20 layers, 0.25 first layer.
 - No supports and no brim. PETG does the job of supports.
-- PETG as the support material with zero gap: PLA doesn't stick to PETG, so the pad peels off with a finger and the surface above it comes out smooth. You can ignore the slicer warning about two materials on one plate.
+- PETG as the support material with zero gap: PLA doesn't stick to PETG, so the support peels off with a finger and the surface above it comes out smooth. You can ignore the slicer warning about two materials on one plate.
 - Body back-down on the bed, frame plate-down, ears flat.
 - Prime tower on (30 mm wide, 15 mm³ prime volume), Z-hop 0.4 mm on every toolhead.
-- Ooze prevention (lowering the temperature of the waiting toolhead) by at most 15 °C. At −40 °C the PLA toolhead was too cold after the change, the first layer over the PETG pad didn't hold and the nozzle dragged it across the plate.
+- Ooze prevention (lowering the temperature of the waiting toolhead) by at most 15 °C. At −40 °C the PLA toolhead was too cold after the change, the first PLA layer over the PETG didn't hold and the nozzle dragged it across the plate.
 - A textured PEI plate shows in measurements: the print comes out 0.15–0.2 thicker than the model.
 
 ## The layer grid
@@ -50,7 +50,7 @@ The dimensions in the specification already allow for this.
 
 ## After printing
 
-Take the parts off and peel the PETG pads and supports while the plate is still warm. Once PLA and PETG have cooled completely, they come off less easily.
+Take the parts off and peel the PETG supports while the plate is still warm. Once PLA and PETG have cooled completely, they come off less easily.
 
 ## Assembly
 
@@ -58,7 +58,7 @@ Take the parts off and peel the PETG pads and supports while the plate is still 
 2. Ears: press the tongue into the socket as far as it goes. The ribs hold the ear firmly enough that it doesn't fall out when you shake it; if the tag will hang by the ear, add a drop of glue.
 3. Insert: put in the paper, with the acrylic window on top if you have one.
 4. Frame: lay it on the body and press the corners until the hooks click into the grooves. Lift it off with a light pry.
-5. Tape: stick a strip of 19 mm tape in the area at the back.
+5. Tape: stick a strip of 19 mm tape on the flat back.
 
 ## Magnet hidden in the print {#magnes-ukryty-w-wydruku}
 
@@ -74,4 +74,4 @@ Drawbacks:
 
 ## Without a second material
 
-On a single-material printer the body and the frame print well, but the tape area and the ear tongues need supports. A version of the files with supports in the same material is in the works.
+On a single-material printer the body and the frame print well, but the ear tongues need supports. A version of the files with supports in the same material is in the works.

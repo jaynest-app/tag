@@ -1,4 +1,4 @@
-"""JayTag v0.3: kontury 2D do CAD (DXF R12, mm): korpus L/M/S, kieszeń, magnesy, gniazda uszu, rowki zatrzasków, okno ramki,
+"""JayTag v0.4: kontury 2D do CAD (DXF R12, mm): korpus L/M/S, kieszeń, magnesy, gniazda uszu, rowki zatrzasków, okno ramki,
 okienko, kontra Y i trzy uszy. Każda część na własnej warstwie, rozmiary obok siebie."""
 from geom import *
 
@@ -45,8 +45,6 @@ for size in "LMS":
         lines(t, f"{size}_GNIAZDA_USZU_z{TUNEL_Z}-{TUNEL_Z + TUNEL_H}", ox, oy)
     for z in zatrzaski(size):
         lines(z, f"{size}_ROWKI_ZATRZASKU_z{GRUBOSC - ZATRZASK_POD_GORA - ZATRZASK_WYS}-{GRUBOSC - ZATRZASK_POD_GORA}", ox, oy)
-    tw, tl, tyc = k["tasma"]
-    lines(rect(0, tyc, tw, tl), f"{size}_POLE_TASMY_od_tylu_gl{TASMA_GLEB}", ox, oy)
     okw, okh = k["okno"]
     lines(rrect(0, 0, okw, okh, 1.5, 8), f"{size}_RAMKA_OKNO_MIN", ox, oy)
     label(ox - ow / 2, oy + oh / 2 + 6, f"{size}: korpus {ow:g} x {oh:g} x {GRUBOSC:g}, rzut z przodu (gora plakietki u gory)")
@@ -74,8 +72,8 @@ for i, typ in enumerate(["wkręt", "gwoździk", "wstążka"]):
         else:
             lines(o, "UCHO_wstazka", ux, uy)
 label(10, 160, "Uszy: wkret, gwozdzik, wstazka (jezyk z zeberkami w dol, wchodzi w gniazdo korpusu); plytka 3.0, jezyk z 1.25-2.45")
-label(10, 175, "JayTag, otwarty standard plakietek v0.3, wersja robocza (tag.jaynest.app). Wymiary w mm. CC BY 4.0", h=4)
+label(10, 175, "JayTag, otwarty standard plakietek v0.4, wersja robocza (tag.jaynest.app). Wymiary w mm. CC BY 4.0", h=4)
 
 e((0, "ENDSEC"), (0, "EOF"))
-open("JayTag-rysunek-v0.3.dxf", "w").write("\n".join(out) + "\n")
+open("JayTag-rysunek-v0.4.dxf", "w").write("\n".join(out) + "\n")
 print(len(out), "par")

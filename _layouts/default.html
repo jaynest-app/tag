@@ -1,7 +1,7 @@
 <!doctype html>
 {%- assign t = site.data.ui[page.lang] -%}
 {%- assign langs = "pl,en,ja,de" | split: "," -%}
-{%- assign refs = "index,specyfikacja,druk,zgodnosc" | split: "," -%}
+{%- assign refs = "index,specyfikacja,szablony,druk,zgodnosc" | split: "," -%}
 {%- assign home = site.pages | where: "ref", "index" | where: "lang", page.lang | first -%}
 <html lang="{{ page.lang }}">
 <head>

@@ -15,22 +15,22 @@ Im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) hat jede
 
 | Datei | Material | Was es ist |
 |---|---|---|
-| `JayTag-M-1-korpus-PLA.stl` | PLA | Grundkörper |
-| `JayTag-M-1-podkladka-PETG.stl` | PETG | Polster im Klebebandfeld |
+| `JayTag-M-1-korpus-PLA.stl` | PLA | Grundkörper, mit der Rückseite auf dem Bett |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | Grundkörper mit flacher Vorderseite für UV-Druck, ohne Tasche und Rahmen |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | Rahmen, Platte nach unten |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | drei Laschen: Schraube, Nagel, Band |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | Stützen unter den Laschenzungen |
 
-Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (in Orca: beide gleichzeitig importieren und „ein Objekt“ bestätigen) und weise den PETG-Teilen das zweite Material zu. So landen die Polster genau an ihrem Platz. Die Laschen sind in allen Größen gleich.
+Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (in Orca: beide gleichzeitig importieren und „ein Objekt“ bestätigen) und weise den PETG-Teilen das zweite Material zu. So landen die Stützen genau unter den Laschenzungen. Die Laschen sind in allen Größen und Formen gleich. Dateien für das Rechteck haben `prostokat` im Namen, z. B. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 
 ## Einstellungen
 
 - Schicht 0,20, erste Schicht 0,25.
 - Ohne Stützen und ohne Brim. Das PETG übernimmt die Rolle der Stützen.
-- PETG als Stützmaterial mit Abstand 0: PLA haftet nicht an PETG, das Polster lässt sich mit dem Finger ablösen und die Fläche darüber wird glatt. Die Slicer-Warnung wegen zwei Materialien auf einer Platte kannst du ignorieren.
+- PETG als Stützmaterial mit Abstand 0: PLA haftet nicht an PETG, die Stütze lässt sich mit dem Finger ablösen und die Fläche darüber wird glatt. Die Slicer-Warnung wegen zwei Materialien auf einer Platte kannst du ignorieren.
 - Grundkörper mit der Rückseite aufs Bett, Rahmen mit der Platte aufs Bett, Laschen flach.
 - Prime Tower an (30 mm breit, 15 mm³ Spülvolumen), Z-Hop 0,4 mm an jedem Druckkopf.
-- Ooze Prevention (Absenken der Temperatur des wartenden Druckkopfs) höchstens um 15 °C. Bei −40 °C war der PLA-Druckkopf nach dem Wechsel zu kalt, die erste Schicht über dem PETG-Polster hielt nicht und die Düse zog sie über die Platte.
+- Ooze Prevention (Absenken der Temperatur des wartenden Druckkopfs) höchstens um 15 °C. Bei −40 °C war der PLA-Druckkopf nach dem Wechsel zu kalt, die erste PLA-Schicht über dem PETG hielt nicht und die Düse zog sie über die Platte.
 - Eine texturierte PEI-Platte sieht man beim Messen: Der Druck wird 0,15–0,2 dicker als das Modell.
 
 ## Das Schichtraster
@@ -50,7 +50,7 @@ Die Maße in der Spezifikation berücksichtigen das bereits.
 
 ## Nach dem Druck
 
-Nimm die Teile ab und löse PETG-Polster und Stützen, solange die Platte noch warm ist. Wenn PLA und PETG ganz abgekühlt sind, lösen sie sich schlechter.
+Nimm die Teile ab und löse die PETG-Stützen, solange die Platte noch warm ist. Wenn PLA und PETG ganz abgekühlt sind, lösen sie sich schlechter.
 
 ## Zusammenbau
 
@@ -58,7 +58,7 @@ Nimm die Teile ab und löse PETG-Polster und Stützen, solange die Platte noch w
 2. Laschen: Die Zunge bis zum Anschlag ins Fach drücken. Die Rippen halten die Lasche so fest, dass sie beim Schütteln nicht herausfällt; wenn die Plakette an der Lasche hängen soll, gib einen Tropfen Kleber dazu.
 3. Einleger: Papier einlegen, darauf das Acrylfenster, falls vorhanden.
 4. Rahmen: Auf den Grundkörper legen und die Ecken andrücken, bis die Haken in die Nuten einrasten. Abnehmen mit leichtem Hebeln.
-5. Klebeband: Einen Streifen 19-mm-Band in das Feld auf der Rückseite kleben.
+5. Klebeband: Einen Streifen 19-mm-Band auf die flache Rückseite kleben.
 
 ## Magnet im Druck versteckt {#magnes-ukryty-w-wydruku}
 
@@ -74,4 +74,4 @@ Nachteile:
 
 ## Ohne zweites Material
 
-Auf einem Drucker mit einem Material drucken sich Grundkörper und Rahmen gut, aber das Klebebandfeld und die Laschenzungen brauchen Stützen. Eine Version der Dateien mit Stützen aus demselben Material ist in Arbeit.
+Auf einem Drucker mit einem Material drucken sich Grundkörper und Rahmen gut, aber die Laschenzungen brauchen Stützen. Eine Version der Dateien mit Stützen aus demselben Material ist in Arbeit.
