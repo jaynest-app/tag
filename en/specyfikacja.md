@@ -73,7 +73,7 @@ The shape of the ear and its hole are free. A compatible ear has a tongue that g
 - The back of the ear is flush with the back of the body (a 3 thick plate, z = 0 to 3), so the tag sits flat.
 - The ear doesn't need support from the same material: there's a PETG pad under the tongue (see [Printing](../druk/)).
 
-Reference ears: for an ST2.9–3.0 screw (Ø3.4 hole, head up to 6.2, 90° countersink), for a small nail (Ø1.8 hole) and for a 5–6 mm ribbon (7 × 2 slot). Plate 12 × 10.
+Reference ears: for an ST2.9–3.0 screw (Ø3.6 hole, Ø6.4 countersink at 90°), for a small nail (Ø2.4 hole) and for a 5–6 mm ribbon (7.4 × 2.4 slot). The holes are larger than the screw and the nail because they print about 0.2–0.8 smaller. Plate 12 × 10 with a rounded end.
 
 ## Frame and snap grooves
 

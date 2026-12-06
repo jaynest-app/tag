@@ -13,7 +13,11 @@ pliki/
     JayTag-<R>-3-uszy-PLA.stl         uszy: wkręt, gwoździk, wstążka / ears: screw, nail, ribbon
     JayTag-<R>-3-podpory-PETG.stl     podpory pod językami uszu / supports under the ear tongues
   model/
+    jaytag.scad                       model parametryczny OpenSCAD: rozmiar, część, rodzaj ucha, magnes ukryty
+                                      (konfigurator MakerWorld / MakerWorld customizer, OpenSCAD 2021)
     jaytag-v0.3.sc                    model parametryczny SolidCraft (tabela konfiguracji S, M, L)
 ```
+
+`jaytag.scad`: `part = plate_PLA` i `plate_PETG` dają płyty, które pasują do siebie: wczytaj obie jako jeden obiekt z kilku części. / `plate_PLA` and `plate_PETG` line up: load both as one multi-part object.
 
 Uszy są takie same we wszystkich rozmiarach. / The ears are the same in every size.

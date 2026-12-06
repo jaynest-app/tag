@@ -73,7 +73,7 @@ Form und Loch der Lasche sind frei. Eine kompatible Lasche hat eine Zunge, die i
 - Die Rückseite der Lasche liegt bündig mit der Rückseite des Grundkörpers (Platte 3 dick, z = 0 bis 3), damit die Plakette flach anliegt.
 - Die Lasche braucht keine Stütze aus demselben Material: Unter der Zunge liegt ein PETG-Polster (siehe [Drucken](../druk/)).
 
-Referenzlaschen: für eine Schraube ST2,9–3,0 (Loch Ø3,4, Kopf bis 6,2, Senkung 90°), für einen kleinen Nagel (Loch Ø1,8) und für ein Band 5–6 mm (Schlitz 7 × 2). Platte 12 × 10.
+Referenzlaschen: für eine Schraube ST2,9–3,0 (Loch Ø3,6, Senkung Ø6,4 mit 90°), für einen kleinen Nagel (Loch Ø2,4) und für ein Band 5–6 mm (Schlitz 7,4 × 2,4). Die Löcher sind größer als Schraube und Nagel, weil sie im Druck etwa 0,2–0,8 kleiner werden. Platte 12 × 10 mit runder Spitze.
 
 ## Rahmen und Rastnuten
 

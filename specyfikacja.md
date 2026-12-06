@@ -73,7 +73,7 @@ Kształt ucha i otwór są wolne. Zgodne ucho ma język, który wchodzi w gniazd
 - Tył ucha jest równo z tyłem korpusu (płytka 3 grubości, z = 0 do 3), więc plakietka przylega płasko.
 - Ucha nie trzeba drukować z podporą z tego samego materiału: pod językiem jest podkładka z PETG (strona [Druk](../druk/)).
 
-Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,4, łeb do 6,2, stożek 90°), na mały gwoździk (otwór Ø1,8) i na wstążkę 5–6 mm (szczelina 7 × 2). Płytka 12 × 10.
+Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,6, pogłębienie Ø6,4 pod kątem 90°), na mały gwoździk (otwór Ø2,4) i na wstążkę 5–6 mm (szczelina 7,4 × 2,4). Otwory są większe niż wkręt i gwoździk, bo w druku wychodzą o ok. 0,2–0,8 mniejsze. Płytka 12 × 10 z półokrągłym końcem.
 
 ## Ramka i rowki zatrzasku
 

@@ -41,9 +41,9 @@ ZEBERKO = 0.4             # żeberko dociskowe na stronę
 ZEBERKA_OD = (1.0, 2.8)   # środki żeberek od nasady języka
 ZEBERKO_DL = 1.2          # długość żeberka: skos 0,4, płaski 0,4, skos 0,4
 JEZYK_SKOS = 0.5          # skos na czubku języka
-OTWOR_WKRET, LEB_WKRETU = 3.4, 6.2   # ST2,9–3,0, stożek 90°
-OTWOR_GWOZDZIK = 1.8
-WSTAZKA_SZCZELINA = (7.0, 2.0)       # wstążka 5–6 mm
+OTWOR_WKRET, LEB_WKRETU = 3.6, 6.4   # ST2,9–3,0, pogłębienie 90°; w druku wychodzi ok. 3,2
+OTWOR_GWOZDZIK = 2.4                 # w druku ok. 1,0–1,6
+WSTAZKA_SZCZELINA = (7.4, 2.4)       # wstążka 5–6 mm
 
 # --- ramka i rowki ---
 ZATRZASK_OD_NAROZA = R_KORPUS   # rowek zaczyna się za promieniem naroża
