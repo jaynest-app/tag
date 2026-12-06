@@ -11,7 +11,7 @@ Alle Maße in Millimetern. Die Höhe _z_ zählt von der Rückseite des Grundkör
 
 ## Was sein muss und was wählbar ist
 
-<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: die Tasche für den Einleger, 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4. Ausnahme: Ein Grundkörper für UV-Druck, mit dem Code direkt auf der Vorderseite, hat keine Tasche; alle anderen Aufnahmen und Nuten hat er unverändert.
+<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: die Tasche für den Einleger, 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4. Ausnahme: Ein Grundkörper für UV-Druck, mit dem Code direkt auf der Vorderseite, hat keine Tasche und wird mit der Vorderseite nach unten gedruckt, damit sie glatt wird. Damit die Aufnahmen in dieser Lage auf Schichtgrenzen liegen, sitzen die Laschenfächer auf z = 1,15–2,55 und die Rahmennuten auf z = 0,95–2,15 (von hinten gemessen); Laschen und Rahmen passen genauso.
 
 <span class="may">KANN</span> Der Nutzer wählt, was er einsetzt: Magnete, Laschen, Klebeband, Acrylfenster, Rahmen, Gegenplatte.
 
@@ -104,7 +104,7 @@ Referenzlaschen: für eine Schraube ST2,9–3,0 (Loch Ø3,6, Senkung Ø6,4 mit 9
 ## Fenster und Gegenplatte
 
 - Acrylfenster 1 mm in Einlegergröße, Ecken R1. Aus einem A4-Acrylbogen bekommt man L 6, M 12, S 35 Stück.
-- Gegenplatte (optional) zur Befestigung durch Stoff, z. B. eine Tasche oder einen Karton: T-förmig, 3 dick: ein 12 breiter Balken durch die beiden oberen Magnete und ein 12 breites Bein zum unteren, Enden mit R6 gerundet. Drei Aufnahmen Ø8,2 × 2,1 im Raster der Plakette, offen zur Seite, die am Material anliegt; diese Seite liegt beim Drucken auf dem Bett. Bis 0.3 war die Gegenplatte Y-förmig; das T hat dasselbe Magnetraster, ist steifer und einfacher zu modellieren.
+- Gegenplatte (optional) zur Befestigung durch Stoff, z. B. eine Tasche oder einen Karton: T-förmig, 3 dick: ein 12 breiter Balken durch die beiden oberen Magnete und ein 12 breites Bein zum unteren, Enden mit R6 gerundet. Drei Aufnahmen Ø8,2 × 2,1 im Raster der Plakette, offen zur Seite, die am Material anliegt. Beim Drucken zeigen die Aufnahmen nach oben und brauchen keine Brücken. Bis 0.3 war die Gegenplatte Y-förmig; das T hat dasselbe Magnetraster, ist steifer und einfacher zu modellieren.
 
 ## Versionen
 

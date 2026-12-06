@@ -8,14 +8,14 @@ Each size has a full set in its own folder, square and 5:4 rectangle. Load files
 pliki/
   S/  M/  L/
     JayTag-<R>-1-korpus-PLA.stl                 korpus, płaski tył / body, flat back
-    JayTag-<R>-korpus-UV-PLA.stl                korpus pod nadruk UV, bez kieszeni / body for UV printing, no pocket
+    JayTag-<R>-korpus-UV-PLA.stl                korpus pod UV, przodem do stołu / UV body, front down
     JayTag-<R>-2-ramka-PLA.stl                  ramka / frame
     JayTag-<R>-prostokat-1-korpus-PLA.stl       to samo dla prostokąta 5:4 / the same for the 5:4 rectangle
     JayTag-<R>-prostokat-korpus-UV-PLA.stl
     JayTag-<R>-prostokat-2-ramka-PLA.stl
     JayTag-<R>-3-uszy-PLA.stl                   uszy: wkręt, gwoździk, wstążka / ears: screw, nail, ribbon
     JayTag-<R>-3-podpory-PETG.stl               podpory pod językami uszu / supports under the ear tongues
-    JayTag-<R>-4-kontra-PLA.stl                 kontra T (prostokąt: -prostokat-4-kontra) / T backing plate
+    JayTag-<R>-4-kontra-PLA.stl                 kontra T, gniazdami do góry / T backing plate, sockets up
   szablony/                                     szablony zadruku SVG i PDF / print templates
   model/
     jaytag.scad                                 model parametryczny OpenSCAD: rozmiar, kształt, część, rodzaj ucha,

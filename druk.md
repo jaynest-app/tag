@@ -16,11 +16,11 @@ W folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) każdy 
 | Plik | Materiał | Co to jest |
 |---|---|---|
 | `JayTag-M-1-korpus-PLA.stl` | PLA | korpus, leży tyłem na stole |
-| `JayTag-M-korpus-UV-PLA.stl` | PLA | korpus z płaskim przodem pod nadruk UV, bez kieszeni i ramki |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | korpus z płaskim przodem pod nadruk UV, bez kieszeni i ramki; leży przodem na stole, przód wychodzi gładki |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | ramka, leży płytą na stole |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | trzy uszy: wkręt, gwoździk, wstążka |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | podpory pod językami uszu |
-| `JayTag-M-4-kontra-PLA.stl` | PLA | kontra do mocowania przez materiał, gniazdami magnesów do stołu |
+| `JayTag-M-4-kontra-PLA.stl` | PLA | kontra do mocowania przez materiał, gniazdami magnesów do góry |
 
 Pliki z tym samym numerem wczytaj razem jako jeden obiekt z kilku części (w Orca: zaimportuj oba naraz i potwierdź „jeden obiekt”), a potem przypisz części PETG drugi materiał. Wtedy podpory trafiają dokładnie pod języki uszu. Uszy są takie same we wszystkich rozmiarach i kształtach. Pliki prostokąta mają w nazwie `prostokat`, np. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 

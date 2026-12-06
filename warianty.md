@@ -34,7 +34,7 @@ Każdy korpus ma 5 mm grubości. S pasuje na szuflady i małe pudełka, M na pud
 
 - **Wkładka z ramką.** Kartka z kodem i okienko z akrylu leżą w kieszeni, a ramka trzyma je na zatrzaskach. Kod zmieniasz, zdejmując ramkę. Strefa nadruku M: 56 × 56. Dobra do domu i warsztatu, gdzie zawartość pudeł się zmienia.
 - **Wkładka bez ramki.** Kartka (i okienko) leży w kieszeni bez ramki, widać ją całą. Strefa nadruku M: 57 × 57. Najprostszy wydruk, jedna część mniej.
-- **Nadruk UV na korpusie.** Kod jest wydrukowany prosto na płaskim przodzie korpusu, drukarką UV albo jako naklejka. Kodu nie da się wymienić, ale plakietka jest najtrwalsza. Strefa nadruku M: 61 × 61.
+- **Nadruk UV na korpusie.** Kod jest wydrukowany prosto na płaskim przodzie korpusu, drukarką UV albo jako naklejka. Kodu nie da się wymienić, ale plakietka jest najtrwalsza. Korpus drukuje się przodem do stołu, więc przód wychodzi gładki. Strefa nadruku M: 61 × 61.
 
 Ramka trzyma kartkę i okienko na zatrzaskach i ma ok. 5 mm szerokości. Korpus pod nadruk UV nie ma kieszeni, ale ma te same rowki, więc ramkę można dołożyć jako ozdobę. Gdzie zmieścić QR i kod w każdym wariancie, pokazują [szablony zadruku](../szablony/).
 

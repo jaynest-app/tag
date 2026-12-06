@@ -11,7 +11,7 @@ All dimensions are in millimetres. Height _z_ is measured from the back of the b
 
 ## What must be there and what's optional
 
-<span class="must">MUST</span> Every compatible body has: the insert pocket, 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle. Exception: a body for UV printing, with the code printed straight on its front, has no pocket; it has all the other sockets and grooves unchanged.
+<span class="must">MUST</span> Every compatible body has: the insert pocket, 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle. Exception: a body for UV printing, with the code printed straight on its front, has no pocket and prints front down for a smooth front. So that the sockets land on layer boundaries in that orientation, the ear sockets sit at z = 1.15–2.55 and the frame grooves at z = 0.95–2.15 (measured from the back); ears and frame fit the same way.
 
 <span class="may">MAY</span> The user chooses what to put in: magnets, ears, tape, an acrylic window, the frame, a backing plate.
 
@@ -104,7 +104,7 @@ Reference ears: for an ST2.9–3.0 screw (Ø3.6 hole, Ø6.4 countersink at 90°)
 ## Window and backing plate
 
 - A 1 mm acrylic window the size of the insert, R1 corners. An A4 acrylic sheet gives L 6, M 12, S 35.
-- Backing plate (optional) for mounting through fabric, e.g. a bag or a cardboard box: a T-shaped plate, 3 thick: a 12 wide bar through the two top magnets and a 12 wide leg down to the bottom one, with R6 rounded ends. Three Ø8.2 × 2.1 sockets matching the tag's sockets, open on the side that lies against the material; that side goes on the bed when printing. Up to 0.3 the backing plate was Y-shaped; the T has the same magnet layout, is stiffer and simpler to model.
+- Backing plate (optional) for mounting through fabric, e.g. a bag or a cardboard box: a T-shaped plate, 3 thick: a 12 wide bar through the two top magnets and a 12 wide leg down to the bottom one, with R6 rounded ends. Three Ø8.2 × 2.1 sockets matching the tag's sockets, open on the side that lies against the material. When printing, the sockets face up, so they need no bridges. Up to 0.3 the backing plate was Y-shaped; the T has the same magnet layout, is stiffer and simpler to model.
 
 ## Versions
 

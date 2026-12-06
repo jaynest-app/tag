@@ -11,7 +11,7 @@ Wszystkie wymiary są w milimetrach. Wysokość _z_ liczy się od tyłu korpusu 
 
 ## Co musi być, a co jest do wyboru
 
-<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4. Wyjątek: korpus pod nadruk UV, z kodem wydrukowanym prosto na przodzie, nie ma kieszeni; wszystkie pozostałe gniazda i rowki ma takie same.
+<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4. Wyjątek: korpus pod nadruk UV, z kodem wydrukowanym prosto na przodzie, nie ma kieszeni i drukuje się przodem do stołu, żeby przód był gładki. Żeby przy takim ułożeniu gniazda trafiały w warstwy, gniazda uszu leżą na z = 1,15–2,55, a rowki ramki na z = 0,95–2,15 (liczone od tyłu); ucho i ramka pasują tak samo.
 
 <span class="may">MOŻE</span> Użytkownik wybiera, co włoży: magnesy, uszy, taśmę, okienko z akrylu, ramkę, kontrę.
 
@@ -104,7 +104,7 @@ Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,6, pogłębienie Ø6,4 pod kąt
 ## Okienko i kontra
 
 - Okienko z akrylu 1 mm w wymiarze wkładki, naroża R1. Z arkusza A4 wychodzi L 6, M 12, S 35 sztuk.
-- Kontra (opcjonalna) do mocowania przez materiał, np. torbę albo pudło z tektury: płytka w kształcie T, 3 grubości: belka szerokości 12 przez dwa górne magnesy i noga szerokości 12 do dolnego, końce zaokrąglone R6. Trzy gniazda Ø8,2 × 2,1 w układzie gniazd plakietki, otwarte od strony, która przylega do materiału; ta strona leży na stole przy druku. Do 0.3 kontra miała kształt Y; T ma ten sam układ magnesów, jest sztywniejsze i prostsze w modelu.
+- Kontra (opcjonalna) do mocowania przez materiał, np. torbę albo pudło z tektury: płytka w kształcie T, 3 grubości: belka szerokości 12 przez dwa górne magnesy i noga szerokości 12 do dolnego, końce zaokrąglone R6. Trzy gniazda Ø8,2 × 2,1 w układzie gniazd plakietki, otwarte od strony, która przylega do materiału. Przy druku gniazda są u góry, więc nie potrzebują mostów. Do 0.3 kontra miała kształt Y; T ma ten sam układ magnesów, jest sztywniejsze i prostsze w modelu.
 
 ## Wersje
 

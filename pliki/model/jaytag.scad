@@ -54,7 +54,12 @@ UKRYTY_GORA = 2.65;     // górna ścianka gniazda; pauza przed warstwą 2,85
 
 TUNEL_S = 8;            // gniazdo ucha: wejście
 TUNEL_H = 1.4;
-TUNEL_Z = 1.25;         // z = 1,25–2,65
+TUNEL_Z = 1.25;         // z = 1,25–2,65 (wysokość języka ucha)
+// Korpus pod UV drukuje się przodem do stołu, więc gniazda uszu i rowki ramki muszą trafiać w warstwy liczone od przodu
+// (0,25 + n × 0,2 od z = 5 w dół): gniazdo 1,15–2,55, rowek 0,95–2,15. Język ucha (1,25–2,45) mieści się w gnieździe tak samo,
+// zaczep ramki (1,05–1,95) ma w rowku 0,2 luzu u góry zamiast 0,05, bo ramka na korpusie UV jest tylko ozdobą.
+UV = front == "flat_for_UV";
+GNIAZDO_UCHA_Z = UV ? 1.15 : TUNEL_Z;
 TUNEL_GLEB = 6.8;
 OKNO_OD = 3.9;          // od tej głębokości gniazdo jest szersze
 OKNO_SZER = 9.6;
@@ -88,14 +93,14 @@ module zaokraglony_prostokat(bx, by, r, h) {
 
 // --- korpus: środek w (0, 0), góra plakietki w +y, tył na z = 0 ---
 module gniazdo_ucha(h) {  // przy krawędzi +y, h = odległość krawędzi od środka
-    translate([-TUNEL_S / 2, h - OKNO_OD, TUNEL_Z]) cube([TUNEL_S, OKNO_OD + 1, TUNEL_H]);
-    translate([-OKNO_SZER / 2, h - TUNEL_GLEB, TUNEL_Z]) cube([OKNO_SZER, TUNEL_GLEB - OKNO_OD, TUNEL_H]);
+    translate([-TUNEL_S / 2, h - OKNO_OD, GNIAZDO_UCHA_Z]) cube([TUNEL_S, OKNO_OD + 1, TUNEL_H]);
+    translate([-OKNO_SZER / 2, h - TUNEL_GLEB, GNIAZDO_UCHA_Z]) cube([OKNO_SZER, TUNEL_GLEB - OKNO_OD, TUNEL_H]);
 }
 
 module rowki_sciany(hx, hy) {  // dwa rowki w ściance +x (hx od środka), ścianka ma długość 2 × hy
-    z0 = GRUBOSC - ZATRZASK_POD_GORA - ZATRZASK_WYS;
+    z0 = UV ? 0.95 : GRUBOSC - ZATRZASK_POD_GORA - ZATRZASK_WYS;
     for (y0 = [hy - R_KORPUS - ZATRZASK_DL, -(hy - R_KORPUS)])
-        translate([hx - ZATRZASK_GLEB, y0, z0]) cube([ZATRZASK_GLEB + 1, ZATRZASK_DL, ZATRZASK_WYS]);
+        translate([hx - ZATRZASK_GLEB, y0, z0]) cube([ZATRZASK_GLEB + 1, ZATRZASK_DL, UV ? 1.2 : ZATRZASK_WYS]);
 }
 
 // obrót o a i połowy wymiarów korpusu w kierunku, w który wtedy patrzy oś +x
@@ -211,8 +216,19 @@ X_RAMKI = KORPUS / 2 + 8 + RAMKA_ZEW / 2;
 Y_USZU = -(KORPUS_Y / 2 + 8 + JEZYK_DL + 2);
 USZY = [["screw", -16], ["nail", 0], ["ribbon", 16]];
 
+// ułożenie do druku: korpus pod UV przodem do stołu (gładki przód, gniazda magnesów otwarte do góry),
+// kontra gniazdami do góry (bez mostów nad gniazdami)
+module korpus_do_druku() {
+    if (UV) translate([0, 0, GRUBOSC]) rotate([180, 0, 0]) korpus();
+    else korpus();
+}
+
+module kontra_do_druku() {
+    translate([0, 0, KONTRA_GR]) rotate([180, 0, 0]) kontra();
+}
+
 module plyta_pla() {
-    korpus();
+    korpus_do_druku();
     if (front == "pocket") translate([X_RAMKI, 0, 0]) ramka();
     for (u = USZY) translate([u[1], Y_USZU, 0]) ucho(u[0]);
 }
@@ -229,9 +245,9 @@ module zlozenie() {  // podgląd: plakietka z ramką i uchem w górnym gnieździ
 
 if (part == "plate_PLA") plyta_pla();
 else if (part == "plate_PETG") plyta_petg();
-else if (part == "body") korpus();
+else if (part == "body") korpus_do_druku();
 else if (part == "frame") ramka();
 else if (part == "ear") ucho(ear_type);
 else if (part == "ear_support_PETG") podpora_ucha();
-else if (part == "backing_plate") kontra();
+else if (part == "backing_plate") kontra_do_druku();
 else zlozenie();
