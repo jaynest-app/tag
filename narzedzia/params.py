@@ -63,7 +63,7 @@ ZACZEP_SKOS = 0.35
 # --- taśma: od v0.4 bez wgłębienia, na płaskim tyle (doc: historia decyzji) ---
 TASMA_SZER = 19.0         # taśma dwustronna 19 × 0,5
 
-# --- kontra Y (opcjonalna) ---
+# --- kontra T (opcjonalna; do v0.3 w kształcie Y) ---
 KONTRA_RAMIE, KONTRA_GR = 12.0, 3.0
 
 

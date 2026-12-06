@@ -104,7 +104,7 @@ Reference ears: for an ST2.9–3.0 screw (Ø3.6 hole, Ø6.4 countersink at 90°)
 ## Window and backing plate
 
 - A 1 mm acrylic window the size of the insert, R1 corners. An A4 acrylic sheet gives L 6, M 12, S 35.
-- Backing plate (optional) for mounting through fabric, e.g. a bag or a cardboard box: a Y-shaped plate, 3 thick, 12 arms, with three magnets matching the tag's sockets.
+- Backing plate (optional) for mounting through fabric, e.g. a bag or a cardboard box: a T-shaped plate, 3 thick: a 12 wide bar through the two top magnets and a 12 wide leg down to the bottom one, with R6 rounded ends. Three Ø8.2 × 2.1 sockets matching the tag's sockets, open on the side that lies against the material; that side goes on the bed when printing. Up to 0.3 the backing plate was Y-shaped; the T has the same magnet layout, is stiffer and simpler to model.
 
 ## Versions
 
@@ -112,7 +112,7 @@ Versions 0.x may change dimensions after testing. Version 1.0 will freeze everyt
 
 ### Change history
 
-**0.4.** A 5:4 rectangle next to the square. A narrower frame: it overlaps the insert by 1.5 instead of 3.5, the body wall is 2.2 instead of 3.7 and the corners R2.5 instead of R4, so the frame border is about 5 mm wide instead of 8.6, the body is 3 mm smaller and the code area grows (M: 56 instead of 52). No tape recess in the back.
+**0.4.** A 5:4 rectangle next to the square. A narrower frame: it overlaps the insert by 1.5 instead of 3.5, the body wall is 2.2 instead of 3.7 and the corners R2.5 instead of R4, so the frame border is about 5 mm wide instead of 8.6, the body is 3 mm smaller and the code area grows (M: 56 instead of 52). No tape recess in the back. A T-shaped backing plate instead of a Y.
 
 Why no recess: in 0.2 and 0.3 the back had a shallow tape area (0.3, then 0.25 mm) that showed where the tape goes. Without support its floor sagged, so in 0.3 it was printed over a PETG pad. That needed a second material, toolchanges and a prime tower, and the first prints failed exactly at the PLA layer over the PETG. The gain was small, because 0.5 mm tape stood proud anyway. A flat back prints from one material on any printer.
 

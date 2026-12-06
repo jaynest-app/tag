@@ -20,6 +20,7 @@ description: JayTag を PLA と PETG で印刷する方法、スライサーの�
 | `JayTag-M-2-ramka-PLA.stl` | PLA | フレーム（板を下にして置く） |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | タブ 3 種：ネジ、釘、リボン |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | タブの舌の下のサポート |
+| `JayTag-M-4-kontra-PLA.stl` | PLA | 素材越しに取り付ける裏当て、磁石の穴をベッド側に |
 
 番号が同じファイルは、複数パーツの 1 つのオブジェクトとして一緒に読み込み（Orca では両方を同時にインポートして「1 つのオブジェクト」を選択）、PETG のパーツに 2 つ目の材料を割り当てます。こうするとサポートがタブの舌の真下に入ります。タブはすべてのサイズと形で共通です。長方形のファイル名には `prostokat` が入ります（例：`JayTag-M-prostokat-1-korpus-PLA.stl`）。
 

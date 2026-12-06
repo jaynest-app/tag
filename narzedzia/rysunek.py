@@ -321,9 +321,9 @@ def arkusz2(pdf):
     dim(ax, (ox_ + cw / 2, cy - ch / 2), (ox_ + cw / 2, cy + ch / 2), 6, f"{n(ch)}", horizontal=False)
     note(ax, ox_ - 32, cy - ch / 2 - 9, ["Akryl (PMMA) 1,0, przezroczysty, naroża R1.", "Cięcie laserem CO₂ z arkusza akrylu A4", "jak etykiety: z arkusza A4 L 6, M 12, S 35.", "Wydruk UV zamiast papieru: okienko opcjonalne."], 6.2)
 
-    # kontra Y
+    # kontra T
     kx = 262
-    text(ax, kx - 40, cy + oh / 2 + 14, "Kontra Y (od środka pojemnika)", 8, weight="bold")
+    text(ax, kx - 40, cy + oh / 2 + 14, "Kontra T (od środka pojemnika)", 8, weight="bold")
     pts, mg = kontra_y("M")
     line(ax, pts, ox=kx, oy=cy)
     for m in mg:
@@ -331,7 +331,7 @@ def arkusz2(pdf):
     dim(ax, (kx + mg[0][0], cy + mg[0][1]), (kx + mg[1][0], cy + mg[1][1]), 12, f"{n(abs(mg[1][0] - mg[0][0]))}")
     dim(ax, (kx + mg[1][0] + 0, cy + mg[1][1]), (kx + mg[2][0] + 0, cy + mg[2][1]), 14 + mg[1][0], f"{n(mg[1][1] - mg[2][1])}", horizontal=False)
     note(ax, kx - 40, cy - oh / 2 - 9, [f"Ramię {KONTRA_RAMIE:.0f}, grubość {KONTRA_GR:.0f}; 3× gniazdo Ø{GNIAZDO_MAGNESU_D:.1f} gł. {GNIAZDO_MAGNESU_H:.1f}",
-                                         "od strony ścianki. Układ jak magnesy plakietki, ramiona", "u góry, nóżka na dole: kształt sam pokazuje górę.",
+                                         "od strony ścianki. Układ jak magnesy plakietki, belka", "u góry, noga na dole: kształt sam pokazuje górę.",
                                          "Wariant: blaszka w tym samym obrysie albo większa."], 6.2)
 
     # uszy 2:1
@@ -380,7 +380,7 @@ def arkusz2(pdf):
                        "potrząsaniu (0,3 za luźno,",
                        "0,5 za ciasno). Na stałe:",
                        "kropla kleju."], 6.0)
-    title_block(ax, 2, "Ramka, okienko, uszy z żeberkami (wkręt, gwoździk, wstążka), kontra Y")
+    title_block(ax, 2, "Ramka, okienko, uszy z żeberkami (wkręt, gwoździk, wstążka), kontra T")
     pdf.savefig(fig)
     plt.close(fig)
 

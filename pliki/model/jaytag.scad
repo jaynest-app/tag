@@ -17,7 +17,7 @@ custom_insert_height = 75; // [30:1:200]
 
 /* [Part] */
 // What to export. plate_PLA and plate_PETG line up: load both as one multi-part object and give the PETG part (supports under the ear tongues) the second material.
-part = "plate_PLA"; // [plate_PLA, plate_PETG, body, frame, ear, ear_support_PETG, assembly]
+part = "plate_PLA"; // [plate_PLA, plate_PETG, body, frame, ear, ear_support_PETG, backing_plate, assembly]
 // Ear type for part = ear (the plates always hold all three)
 ear_type = "screw"; // [screw, nail, ribbon]
 
@@ -187,6 +187,21 @@ module ucho(typ) {
     }
 }
 
+// --- kontra T: od środka pojemnika, gniazdami magnesów do materiału (i do stołu przy druku) ---
+KONTRA_GR = 3;
+KONTRA_RAMIE = 12;
+
+module kontra() {
+    m = magnesy();
+    difference() {
+        linear_extrude(KONTRA_GR) union() {
+            hull() { translate([m[0][0], m[0][1]]) circle(d = KONTRA_RAMIE); translate([m[1][0], m[1][1]]) circle(d = KONTRA_RAMIE); }
+            hull() { translate([0, m[0][1]]) circle(d = KONTRA_RAMIE); translate([m[2][0], m[2][1]]) circle(d = KONTRA_RAMIE); }
+        }
+        for (p = m) translate([p[0], p[1], -1]) cylinder(d = GNIAZDO_D, h = GNIAZDO_H + 1);
+    }
+}
+
 module podpora_ucha() {  // PETG pod językiem
     translate([-PODPORA_SZER / 2, -JEZYK_DL, 0]) cube([PODPORA_SZER, JEZYK_DL, TUNEL_Z]);
 }
@@ -218,4 +233,5 @@ else if (part == "body") korpus();
 else if (part == "frame") ramka();
 else if (part == "ear") ucho(ear_type);
 else if (part == "ear_support_PETG") podpora_ucha();
+else if (part == "backing_plate") kontra();
 else zlozenie();

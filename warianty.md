@@ -45,7 +45,7 @@ Gniazda na wszystkie mocowania są w każdym korpusie, więc wybierasz je przy m
 - **Magnesy 8 × 2 mm,** trzy na plakietkę, do metalowych szaf, regałów i lodówek. Wciskane od tyłu z kroplą kleju albo [zamknięte w wydruku](../druk/#magnes-ukryty-w-wydruku).
 - **Ucho na wkręt** (ST2,9–3,0), **na mały gwoździk** albo **na wstążkę** 5–6 mm. Ucho wciskasz w gniazdo na środku dowolnej krawędzi, więc plakietka może wisieć albo być przykręcona z boku.
 - **Taśma dwustronna** 19 mm na płaskim tyle, do gładkich powierzchni.
-- **Kontra Y** z trzema magnesami, do mocowania przez materiał, np. na torbie albo kartonie.
+- **Kontra T** z trzema magnesami, do mocowania przez materiał, np. na torbie albo kartonie: kontrę kładziesz od środka, plakietkę z zewnątrz, a magnesy trzymają je razem.
 
 ## Pliki do każdego wariantu
 
@@ -57,6 +57,7 @@ Pliki leżą w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/p
 | Kwadrat bez ramki | `JayTag-M-1-korpus-PLA.stl` |
 | Kwadrat pod nadruk UV | `JayTag-M-korpus-UV-PLA.stl` |
 | Prostokąt | to samo z `prostokat` w nazwie, np. `JayTag-M-prostokat-1-korpus-PLA.stl` |
+| Kontra | `JayTag-M-4-kontra-PLA.stl` (prostokąt: `JayTag-M-prostokat-4-kontra-PLA.stl`) |
 | Uszy (do wszystkich) | `JayTag-M-3-uszy-PLA.stl` z podporami `JayTag-M-3-podpory-PETG.stl` |
 
 Jak je wydrukować, jest na stronie [Druk](../druk/). Własne warianty, np. ramkę z ozdobą albo inne ucho, możesz zaprojektować według zasad na stronie [Dla twórców](../zgodnosc/).

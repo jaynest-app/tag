@@ -104,7 +104,7 @@ Referenzlaschen: für eine Schraube ST2,9–3,0 (Loch Ø3,6, Senkung Ø6,4 mit 9
 ## Fenster und Gegenplatte
 
 - Acrylfenster 1 mm in Einlegergröße, Ecken R1. Aus einem A4-Acrylbogen bekommt man L 6, M 12, S 35 Stück.
-- Gegenplatte (optional) zur Befestigung durch Stoff, z. B. eine Tasche oder einen Karton: Y-förmig, 3 dick, Arme 12, mit drei Magneten im Raster der Plakette.
+- Gegenplatte (optional) zur Befestigung durch Stoff, z. B. eine Tasche oder einen Karton: T-förmig, 3 dick: ein 12 breiter Balken durch die beiden oberen Magnete und ein 12 breites Bein zum unteren, Enden mit R6 gerundet. Drei Aufnahmen Ø8,2 × 2,1 im Raster der Plakette, offen zur Seite, die am Material anliegt; diese Seite liegt beim Drucken auf dem Bett. Bis 0.3 war die Gegenplatte Y-förmig; das T hat dasselbe Magnetraster, ist steifer und einfacher zu modellieren.
 
 ## Versionen
 
@@ -112,7 +112,7 @@ Versionen 0.x können Maße nach Tests ändern. Version 1.0 friert alles auf der
 
 ### Änderungsverlauf
 
-**0.4.** Ein Rechteck 5:4 neben dem Quadrat. Ein schmalerer Rahmen: Er überlappt den Einleger um 1,5 statt 3,5, die Wand des Grundkörpers ist 2,2 statt 3,7 dick und die Ecken haben R2,5 statt R4. Damit ist der Rahmenrand etwa 5 mm statt 8,6 breit, der Grundkörper 3 mm kleiner und das Codefeld größer (M: 56 statt 52). Keine Vertiefung für Klebeband mehr auf der Rückseite.
+**0.4.** Ein Rechteck 5:4 neben dem Quadrat. Ein schmalerer Rahmen: Er überlappt den Einleger um 1,5 statt 3,5, die Wand des Grundkörpers ist 2,2 statt 3,7 dick und die Ecken haben R2,5 statt R4. Damit ist der Rahmenrand etwa 5 mm statt 8,6 breit, der Grundkörper 3 mm kleiner und das Codefeld größer (M: 56 statt 52). Keine Vertiefung für Klebeband mehr auf der Rückseite. Gegenplatte T-förmig statt Y-förmig.
 
 Warum ohne Vertiefung: In 0.2 und 0.3 hatte die Rückseite ein flaches Klebebandfeld (0,3, dann 0,25 mm), das zeigte, wohin das Band gehört. Ohne Stütze sackte sein Boden durch, deshalb wurde es in 0.3 über einem PETG-Polster gedruckt. Das brauchte ein zweites Material, Werkzeugwechsel und einen Reinigungsturm, und die ersten Drucke scheiterten genau an der PLA-Schicht über dem PETG. Der Nutzen war gering, weil das 0,5-mm-Band ohnehin übersteht. Eine flache Rückseite druckt sich auf jedem Drucker aus einem Material.
 

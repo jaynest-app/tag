@@ -15,6 +15,7 @@ pliki/
     JayTag-<R>-prostokat-2-ramka-PLA.stl
     JayTag-<R>-3-uszy-PLA.stl                   uszy: wkręt, gwoździk, wstążka / ears: screw, nail, ribbon
     JayTag-<R>-3-podpory-PETG.stl               podpory pod językami uszu / supports under the ear tongues
+    JayTag-<R>-4-kontra-PLA.stl                 kontra T (prostokąt: -prostokat-4-kontra) / T backing plate
   szablony/                                     szablony zadruku SVG i PDF / print templates
   model/
     jaytag.scad                                 model parametryczny OpenSCAD: rozmiar, kształt, część, rodzaj ucha,

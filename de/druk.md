@@ -20,6 +20,7 @@ Im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) hat jede
 | `JayTag-M-2-ramka-PLA.stl` | PLA | Rahmen, Platte nach unten |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | drei Laschen: Schraube, Nagel, Band |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | Stützen unter den Laschenzungen |
+| `JayTag-M-4-kontra-PLA.stl` | PLA | Gegenplatte zur Befestigung durch Material, Magnetaufnahmen zum Bett |
 
 Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (in Orca: beide gleichzeitig importieren und „ein Objekt“ bestätigen) und weise den PETG-Teilen das zweite Material zu. So landen die Stützen genau unter den Laschenzungen. Die Laschen sind in allen Größen und Formen gleich. Dateien für das Rechteck haben `prostokat` im Namen, z. B. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 

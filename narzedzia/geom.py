@@ -67,14 +67,13 @@ def zatrzaski(size):
 
 
 def kontra_y(size, ramie=KONTRA_RAMIE):
-    """Obrys kontry w kształcie Y: suma odcinków od piasty do magnesów, z promieniem ramie/2."""
+    """Obrys kontry w kształcie T (od v0.4): belka przez górne magnesy i noga do dolnego, z promieniem ramie/2 na końcach."""
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
     m = korpus(size)["magnesy"]
-    hub = (0.0, (m[0][1] + m[2][1]) / 2 * 0.35)
-    segs = [(hub, p) for p in m]
+    segs = [(m[0], m[1]), ((0.0, m[0][1]), m[2])]
     r = ramie / 2
     xs = np.linspace(min(p[0] for p in m) - r - 2, max(p[0] for p in m) + r + 2, 500)
     ys = np.linspace(min(p[1] for p in m) - r - 2, max(p[1] for p in m) + r + 2, 500)

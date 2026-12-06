@@ -104,7 +104,7 @@ Uszy wzorcowe: na wkręt ST2,9–3,0 (otwór Ø3,6, pogłębienie Ø6,4 pod kąt
 ## Okienko i kontra
 
 - Okienko z akrylu 1 mm w wymiarze wkładki, naroża R1. Z arkusza A4 wychodzi L 6, M 12, S 35 sztuk.
-- Kontra (opcjonalna) do mocowania przez materiał, np. torbę albo pudło z tektury: płytka w kształcie Y, 3 grubości, ramiona 12, z trzema magnesami w układzie gniazd plakietki.
+- Kontra (opcjonalna) do mocowania przez materiał, np. torbę albo pudło z tektury: płytka w kształcie T, 3 grubości: belka szerokości 12 przez dwa górne magnesy i noga szerokości 12 do dolnego, końce zaokrąglone R6. Trzy gniazda Ø8,2 × 2,1 w układzie gniazd plakietki, otwarte od strony, która przylega do materiału; ta strona leży na stole przy druku. Do 0.3 kontra miała kształt Y; T ma ten sam układ magnesów, jest sztywniejsze i prostsze w modelu.
 
 ## Wersje
 
@@ -112,7 +112,7 @@ Wersje 0.x mogą zmieniać wymiary po testach. Wersja 1.0 zamrozi wszystko z lis
 
 ### Historia zmian
 
-**0.4.** Prostokąt 5:4 obok kwadratu. Węższa ramka: zachodzi na wkładkę 1,5 zamiast 3,5, ścianka korpusu 2,2 zamiast 3,7, naroża R2,5 zamiast R4, więc ramka z zewnątrz ma ok. 5 mm szerokości zamiast 8,6, korpus jest o 3 mm mniejszy, a pole na kod rośnie (M: 56 zamiast 52). Tył bez wgłębienia na taśmę.
+**0.4.** Prostokąt 5:4 obok kwadratu. Węższa ramka: zachodzi na wkładkę 1,5 zamiast 3,5, ścianka korpusu 2,2 zamiast 3,7, naroża R2,5 zamiast R4, więc ramka z zewnątrz ma ok. 5 mm szerokości zamiast 8,6, korpus jest o 3 mm mniejszy, a pole na kod rośnie (M: 56 zamiast 52). Tył bez wgłębienia na taśmę. Kontra w kształcie T zamiast Y.
 
 Dlaczego bez wgłębienia: w 0.2 i 0.3 z tyłu było płytkie pole na taśmę (0,3, potem 0,25 mm), które pokazywało, gdzie ją przykleić. Bez podpory jego dno opadało, więc w 0.3 drukowało się nad podkładką z PETG. To wymagało drugiego materiału, zmian głowic i wieży czyszczącej, a pierwsze wydruki nie udawały się właśnie na warstwie PLA nad PETG. Zysk był mały, bo taśma 0,5 mm i tak wystawała. Płaski tył drukuje się z jednego materiału na każdej drukarce.
 

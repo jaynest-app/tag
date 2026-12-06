@@ -20,6 +20,7 @@ In the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder each
 | `JayTag-M-2-ramka-PLA.stl` | PLA | frame, plate down on the bed |
 | `JayTag-M-3-uszy-PLA.stl` | PLA | three ears: screw, nail, ribbon |
 | `JayTag-M-3-podpory-PETG.stl` | PETG | supports under the ear tongues |
+| `JayTag-M-4-kontra-PLA.stl` | PLA | backing plate for mounting through material, magnet sockets down on the bed |
 
 Load files with the same number together as one object made of several parts (in Orca: import both at once and confirm "one object"), then give the PETG parts the second material. That way the supports land exactly under the ear tongues. The ears are the same in every size and shape. Rectangle files have `prostokat` in the name, e.g. `JayTag-M-prostokat-1-korpus-PLA.stl`.
 

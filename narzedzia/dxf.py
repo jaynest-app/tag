@@ -1,5 +1,5 @@
 """JayTag v0.4: kontury 2D do CAD (DXF R12, mm): korpus L/M/S, kieszeń, magnesy, gniazda uszu, rowki zatrzasków, okno ramki,
-okienko, kontra Y i trzy uszy. Każda część na własnej warstwie, rozmiary obok siebie."""
+okienko, kontra T i trzy uszy. Każda część na własnej warstwie, rozmiary obok siebie."""
 from geom import *
 
 out = []
@@ -54,10 +54,10 @@ for size in "LMS":
     # kontra pod okienkiem
     pts, mg = kontra_y(size)
     ky = oy - oh / 2 - ch - 50 - (max(p[1] for p in mg))
-    lines(pts, f"{size}_KONTRA_Y_gr{KONTRA_GR:.0f}", ox, ky)
+    lines(pts, f"{size}_KONTRA_T_gr{KONTRA_GR:.0f}", ox, ky)
     for m in mg:
-        circ(m[0], m[1], GNIAZDO_MAGNESU_D / 2, f"{size}_KONTRA_Y_gr{KONTRA_GR:.0f}", ox, ky)
-    label(ox - ow / 2, ky + max(p[1] for p in pts) + 5, f"{size}: kontra Y, gniazda od strony scianki")
+        circ(m[0], m[1], GNIAZDO_MAGNESU_D / 2, f"{size}_KONTRA_T_gr{KONTRA_GR:.0f}", ox, ky)
+    label(ox - ow / 2, ky + max(p[1] for p in pts) + 5, f"{size}: kontra T, gniazda od strony scianki")
     x += ow / 2
 
 for i, typ in enumerate(["wkręt", "gwoździk", "wstążka"]):
