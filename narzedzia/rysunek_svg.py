@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from params import (WKLADKA, LUZ_KIESZENI, SCIANKA, R_KORPUS, R_ODCIAZENIE, GNIAZDO_MAGNESU_D,  # noqa: E402
                     MAGNES_GORA_OD_BOKU, MAGNES_GORA_OD_GORY, MAGNES_DOL_OD_DOLU, TUNEL_S, TUNEL_GLEB,
-                    OKNO_OD, OKNO_SZER, ZATRZASK_OD_NAROZA, ZATRZASK_DL, ZATRZASK_GLEB, RAMKA_ZACHODZI)
+                    OKNO_OD, OKNO_SZER, ZATRZASK_OD_NAROZA, ZATRZASK_DL, ZATRZASK_GLEB, RAMKA_ZACHODZI, STREFA_OD_KRAWEDZI)
 
 NAPISY = {
     "pl": dict(przod="Przód", tyl="Tył", wkladka="wkładka", pole="pole na kod", magnes="magnes", tasma="taśma",
@@ -82,7 +82,7 @@ def svg(rozmiar, jezyk):
             okno = w - 2 * RAMKA_ZACHODZI
             g.append(f'<rect x="{X(-okno / 2)}" y="{Y(okno / 2)}" width="{okno * SKALA}" height="{okno * SKALA}" '
                      f'fill="none" stroke="{SKY}" stroke-width="1.4" stroke-dasharray="3 4"/>')
-            pole = w - 8
+            pole = w - 2 * STREFA_OD_KRAWEDZI
             q = pole * 0.62
             # umowny kod QR: trzy znaczniki narożne
             for qx, qy in ((-1, 1), (1, 1), (-1, -1)):
