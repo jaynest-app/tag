@@ -17,6 +17,10 @@ part = "plate_PLA"; // [plate_PLA, plate_PETG, body, body_pad_PETG, frame, ear, 
 // Ear type for part = ear (the plates always hold all three)
 ear_type = "screw"; // [screw, nail, ribbon]
 
+/* [Front] */
+// pocket: insert, acrylic window and frame (standard); flat_for_UV: flat front for printing straight on the body with a UV printer, no frame on the plate
+front = "pocket"; // [pocket, flat_for_UV]
+
 /* [Tape area] */
 // recessed: 0.25 mm recess printed over a PETG pad (standard v0.3); flat: flat back, PLA only (test variant)
 tape_area = "recessed"; // [recessed, flat]
@@ -103,10 +107,12 @@ function magnesy() = [
 module korpus() {
     difference() {
         zaokraglony_kwadrat(KORPUS, R_KORPUS, GRUBOSC);
-        // kieszeń na wkładkę i okienko, z otworami odciążającymi w narożach
-        translate([0, 0, GRUBOSC - GLEB_KIESZENI]) linear_extrude(GLEB_KIESZENI + 1) square(KIESZEN, center = true);
-        for (sx = [-1, 1], sy = [-1, 1])
-            translate([sx * KIESZEN / 2, sy * KIESZEN / 2, GRUBOSC - GLEB_KIESZENI]) cylinder(r = 1, h = GLEB_KIESZENI + 1);
+        // kieszeń na wkładkę i okienko, z otworami odciążającymi w narożach (bez niej przód zostaje płaski pod nadruk UV)
+        if (front == "pocket") {
+            translate([0, 0, GRUBOSC - GLEB_KIESZENI]) linear_extrude(GLEB_KIESZENI + 1) square(KIESZEN, center = true);
+            for (sx = [-1, 1], sy = [-1, 1])
+                translate([sx * KIESZEN / 2, sy * KIESZEN / 2, GRUBOSC - GLEB_KIESZENI]) cylinder(r = 1, h = GLEB_KIESZENI + 1);
+        }
         // magnesy
         for (p = magnesy())
             if (magnets == "hidden")
@@ -195,7 +201,7 @@ USZY = [["screw", -16], ["nail", 0], ["ribbon", 16]];
 
 module plyta_pla() {
     korpus();
-    translate([X_RAMKI, 0, 0]) ramka();
+    if (front == "pocket") translate([X_RAMKI, 0, 0]) ramka();
     for (u = USZY) translate([u[1], Y_USZU, 0]) ucho(u[0]);
 }
 
