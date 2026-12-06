@@ -17,5 +17,6 @@ exclude:
   - LICENSE
   - narzedzia/
   - pliki/
+  - .github/
 plugins:
   - jekyll-sitemap

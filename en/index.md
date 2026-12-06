@@ -32,7 +32,7 @@ The insert has a round-number size, so it comes out the same on A4 and Letter. E
 3. Choose how to mount it: 8 × 2 mm magnets, an ear for a screw, a small nail or a ribbon, or 19 mm double-sided tape. Every body has sockets for all of them, so you can change your mind later.
 4. Scan the code with your phone.
 
-The insert is plain paper, so JayTag works with any QR code, or just a written label. In the [JayNest](https://jaynest.app/en/) app the code opens the box and shows what's inside; you'll be able to print inserts in JayTag sizes straight from the app.
+The insert is plain paper, so JayTag works with any QR code, or just a written label. The code can lead to a list of contents in any app, to a photo or to a note; the standard doesn't require any particular app or account.
 
 ## The rule: every socket, always
 
@@ -47,3 +47,5 @@ Every compatible body has all the sockets, and you only put in what you use. An 
 ## Licence
 
 You may use and change the specification, drawings and models, and sell prints, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Just credit the source, e.g. "JayTag, tag.jaynest.app". The scripts are under the MIT licence.
+
+{% include autorka.html %}

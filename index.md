@@ -32,7 +32,7 @@ Wkładka ma okrągły wymiar, więc wychodzi tak samo na A4 i na Letter. Uszy, m
 3. Wybierasz mocowanie: magnesy 8 × 2 mm, ucho na wkręt, gwoździk albo wstążkę, albo taśmę dwustronną 19 mm. Gniazda na wszystkie są w każdym korpusie, więc możesz je później zmienić.
 4. Skanujesz kod telefonem.
 
-Wkładka to zwykła kartka, więc JayTag działa z każdym kodem QR, a nawet z samym napisem. W aplikacji [JayNest](https://jaynest.app/) kod otwiera pudło i pokazuje, co jest w środku; wkładki w rozmiarach JayTag będzie można drukować prosto z aplikacji.
+Wkładka to zwykła kartka, więc JayTag działa z każdym kodem QR, a nawet z samym napisem. Kod może prowadzić do listy zawartości w dowolnej aplikacji, do zdjęcia albo do notatki; standard nie wymaga żadnej konkretnej aplikacji ani konta.
 
 ## Zasada: wszystkie gniazda zawsze
 
@@ -47,3 +47,5 @@ Każdy zgodny korpus ma wszystkie gniazda, a Ty wkładasz tylko to, czego używa
 ## Licencja
 
 Specyfikację, rysunki i modele możesz używać, zmieniać i sprzedawać wydruki na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl). Wystarczy podać źródło, np. „JayTag, tag.jaynest.app”. Skrypty są na licencji MIT.
+
+{% include autorka.html %}

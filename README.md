@@ -31,4 +31,6 @@ Measurements from your printer, mistakes and ideas are welcome in [Issues](https
 
 The specification, drawings and models are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); credit "JayTag, tag.jaynest.app". The scripts in `narzedzia/` are under the [MIT licence](narzedzia/LICENSE). See [LICENSE](LICENSE).
 
-JayTag is an open standard from [JayNest](https://jaynest.app/en/), the app that remembers what's in which box.
+## Author and support
+
+JayTag was created by [Marta Taszmowicz](https://www.linkedin.com/in/marta-taszmowicz/). The standard is free and will stay free; it works with any QR code and doesn't require any particular app. If it has been useful to you, you can show your appreciation through the links on [tag.jaynest.app](https://tag.jaynest.app/en/#wsparcie) or the Sponsor button of this repository.

@@ -51,7 +51,7 @@
   </main>
   <footer class="foot">
     <div class="wrap">
-      <p><a href="https://jaynest.app/{% if page.lang != 'pl' %}{{ page.lang }}/{% endif %}">{{ t.by }}</a></p>
+      <p><a href="{{ home.url }}#autorka">{{ t.by }}</a></p>
       <nav class="langs" aria-label="Language">
         {%- for l in langs %}
         {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", l | first %}

@@ -1,0 +1,15 @@
+# Linki, którymi można docenić pracę autorki standardu.
+# Przycisk pojawia się na stronie dopiero, gdy `url` nie jest pusty, więc wystarczy wpisać adres po założeniu konta.
+# Kolejność tutaj = kolejność na stronie. Te same adresy wpisz w .github/FUNDING.yml (przycisk „Sponsor” na GitHubie).
+- name: buycoffee.to
+  url: ""
+  hint: { pl: "jednorazowo, także BLIK", en: "one-off, Polish payment methods", ja: "1回（ポーランドの決済）", de: "einmalig, polnische Zahlarten" }
+- name: Patronite
+  url: ""
+  hint: { pl: "co miesiąc", en: "monthly, in złoty", ja: "毎月（ズウォティ）", de: "monatlich, in Złoty" }
+- name: Ko-fi
+  url: ""
+  hint: { pl: "kartą lub PayPal, z zagranicy", en: "card or PayPal", ja: "カードまたは PayPal", de: "Karte oder PayPal" }
+- name: GitHub Sponsors
+  url: ""
+  hint: { pl: "dla osób z kontem GitHub", en: "with a GitHub account", ja: "GitHub アカウントで", de: "mit GitHub-Konto" }

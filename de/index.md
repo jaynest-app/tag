@@ -32,7 +32,7 @@ Der Einleger hat ein rundes Maß und kommt deshalb auf A4 und Letter gleich hera
 3. Wähl die Befestigung: Magnete 8 × 2 mm, eine Lasche für Schraube, kleinen Nagel oder Band, oder doppelseitiges Klebeband 19 mm. Jeder Grundkörper hat Aufnahmen für alles, du kannst es also später ändern.
 4. Scann den Code mit dem Handy.
 
-Der Einleger ist normales Papier, deshalb funktioniert JayTag mit jedem QR-Code oder auch nur mit einer Beschriftung. In der App [JayNest](https://jaynest.app/de/) öffnet der Code die Kiste und zeigt, was drin ist; Einleger in JayTag-Größen wirst du direkt aus der App drucken können.
+Der Einleger ist normales Papier, deshalb funktioniert JayTag mit jedem QR-Code oder auch nur mit einer Beschriftung. Der Code kann zu einer Inhaltsliste in einer beliebigen App führen, zu einem Foto oder zu einer Notiz; der Standard setzt keine bestimmte App und kein Konto voraus.
 
 ## Die Regel: immer alle Aufnahmen
 
@@ -47,3 +47,5 @@ Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du b
 ## Lizenz
 
 Spezifikation, Zeichnungen und Modelle darfst du unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) nutzen, ändern und Drucke verkaufen. Nenn nur die Quelle, z. B. „JayTag, tag.jaynest.app“. Die Skripte stehen unter der MIT-Lizenz.
+
+{% include autorka.html %}
