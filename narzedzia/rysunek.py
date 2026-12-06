@@ -346,7 +346,7 @@ def arkusz2(pdf):
         center(ax, ux, uy - 14, ux, uy + (UCHO_DL + 2) * s)
         opis = {"wkręt": f"na wkręt ST2,9–3,0: otwór Ø{OTWOR_WKRET}, stożek Ø{LEB_WKRETU} 90°",
                 "gwoździk": f"na mały gwoździk: otwór Ø{OTWOR_GWOZDZIK}",
-                "wstążka": f"na wstążkę 5–6 mm: szczelina {WSTAZKA_SZCZELINA[0]:.0f} × {WSTAZKA_SZCZELINA[1]:.0f}"}[typ]
+                "wstążka": f"na wstążkę 5–6 mm: szczelina {n(WSTAZKA_SZCZELINA[0])} × {n(WSTAZKA_SZCZELINA[1])}"}[typ]
         text(ax, ux - 28, uy - 30, opis, 6.2)
         if i == 0:
             dim(ax, (ux - UCHO_SZER / 2 * s, uy + 0), (ux + UCHO_SZER / 2 * s, uy), -21, f"{UCHO_SZER:.0f}")
