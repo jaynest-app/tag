@@ -48,6 +48,10 @@ If you print with a different layer height, check the ear sockets in the slicer 
 
 The dimensions in the specification already allow for this.
 
+## After printing
+
+Take the parts off and peel the PETG pads and supports while the plate is still warm. Once PLA and PETG have cooled completely, they come off less easily.
+
 ## Assembly
 
 1. Magnets: check the pole with a second magnet so all three face the same way. Press them in with a drop of glue.

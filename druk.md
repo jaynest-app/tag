@@ -48,6 +48,10 @@ Jeśli drukujesz z inną warstwą, sprawdź gniazda uszu w podglądzie slicera, 
 
 Wymiary w specyfikacji już to uwzględniają.
 
+## Po druku
+
+Zdejmuj części i odrywaj podkładki oraz podpory z PETG, póki płyta jest jeszcze ciepła. Gdy PLA i PETG całkiem wystygną, schodzą gorzej.
+
 ## Składanie
 
 1. Magnesy: sprawdź biegun drugim magnesem, żeby wszystkie trzy były skierowane tak samo. Wciśnij je z kroplą kleju.

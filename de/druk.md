@@ -48,6 +48,10 @@ Wenn du mit einer anderen Schichthöhe druckst, prüf die Laschenfächer in der 
 
 Die Maße in der Spezifikation berücksichtigen das bereits.
 
+## Nach dem Druck
+
+Nimm die Teile ab und löse PETG-Polster und Stützen, solange die Platte noch warm ist. Wenn PLA und PETG ganz abgekühlt sind, lösen sie sich schlechter.
+
 ## Zusammenbau
 
 1. Magnete: Prüf den Pol mit einem zweiten Magneten, damit alle drei gleich ausgerichtet sind. Mit einem Tropfen Kleber einpressen.
