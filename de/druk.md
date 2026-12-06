@@ -29,6 +29,8 @@ Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (i
 - Ohne Stützen und ohne Brim. Das PETG übernimmt die Rolle der Stützen.
 - PETG als Stützmaterial mit Abstand 0: PLA haftet nicht an PETG, das Polster lässt sich mit dem Finger ablösen und die Fläche darüber wird glatt. Die Slicer-Warnung wegen zwei Materialien auf einer Platte kannst du ignorieren.
 - Grundkörper mit der Rückseite aufs Bett, Rahmen mit der Platte aufs Bett, Laschen flach.
+- Prime Tower an (30 mm breit, 15 mm³ Spülvolumen), Z-Hop 0,4 mm an jedem Druckkopf.
+- Ooze Prevention (Absenken der Temperatur des wartenden Druckkopfs) höchstens um 15 °C. Bei −40 °C war der PLA-Druckkopf nach dem Wechsel zu kalt, die erste Schicht über dem PETG-Polster hielt nicht und die Düse zog sie über die Platte.
 - Eine texturierte PEI-Platte sieht man beim Messen: Der Druck wird 0,15–0,2 dicker als das Modell.
 
 ## Das Schichtraster

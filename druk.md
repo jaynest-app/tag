@@ -29,6 +29,8 @@ Pliki z tym samym numerem wczytaj razem jako jeden obiekt z kilku części (w Or
 - Bez podpór i bez brimu. Rolę podpór pełni PETG.
 - PETG jako materiał podpór z odstępem 0: PLA nie klei się do PETG, więc podkładka odchodzi palcem, a powierzchnia nad nią wychodzi gładka. Ostrzeżenie slicera o dwóch materiałach na jednej płycie możesz zignorować.
 - Korpus leży tyłem na stole, ramka płytą na stole, uszy płasko.
+- Wieża czyszcząca włączona (szerokość 30 mm, objętość czyszczenia 15 mm³), Z-hop 0,4 mm na każdej głowicy.
+- Zapobieganie wyciekom (obniżanie temperatury czekającej głowicy) najwyżej o 15°C. Przy −40°C głowica PLA po zmianie była za zimna, pierwsza warstwa nad podkładką z PETG się nie trzymała i dysza rozwlekła ją po płycie.
 - Płytę z teksturą PEI widać w pomiarach: wydruk wychodzi 0,15–0,2 grubszy, niż jest w modelu.
 
 ## Siatka warstw

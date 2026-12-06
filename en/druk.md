@@ -29,6 +29,8 @@ Load files with the same number together as one object made of several parts (in
 - No supports and no brim. PETG does the job of supports.
 - PETG as the support material with zero gap: PLA doesn't stick to PETG, so the pad peels off with a finger and the surface above it comes out smooth. You can ignore the slicer warning about two materials on one plate.
 - Body back-down on the bed, frame plate-down, ears flat.
+- Prime tower on (30 mm wide, 15 mm³ prime volume), Z-hop 0.4 mm on every toolhead.
+- Ooze prevention (lowering the temperature of the waiting toolhead) by at most 15 °C. At −40 °C the PLA toolhead was too cold after the change, the first layer over the PETG pad didn't hold and the nozzle dragged it across the plate.
 - A textured PEI plate shows in measurements: the print comes out 0.15–0.2 thicker than the model.
 
 ## The layer grid
