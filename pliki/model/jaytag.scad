@@ -17,6 +17,10 @@ part = "plate_PLA"; // [plate_PLA, plate_PETG, body, body_pad_PETG, frame, ear, 
 // Ear type for part = ear (the plates always hold all three)
 ear_type = "screw"; // [screw, nail, ribbon]
 
+/* [Tape area] */
+// recessed: 0.25 mm recess printed over a PETG pad (standard v0.3); flat: flat back, PLA only (test variant)
+tape_area = "recessed"; // [recessed, flat]
+
 /* [Magnets] */
 // open: pressed in from the back with a drop of glue; hidden: enclosed during a print pause (untested)
 magnets = "open"; // [open, hidden]
@@ -109,8 +113,9 @@ module korpus() {
                 translate([p[0], p[1], UKRYTY_SKORA]) cylinder(d = GNIAZDO_D, h = UKRYTY_GORA - UKRYTY_SKORA);
             else
                 translate([p[0], p[1], -1]) cylinder(d = GNIAZDO_D, h = GNIAZDO_H + 1);
-        // pole na taśmę
-        translate([-TASMA_SZER / 2, KORPUS / 2 - TASMA_OD_GORY - TASMA_DL, -1]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB + 1]);
+        // pole na taśmę (wariant płaski: bez wgłębienia i bez podkładki z PETG)
+        if (tape_area == "recessed")
+            translate([-TASMA_SZER / 2, KORPUS / 2 - TASMA_OD_GORY - TASMA_DL, -1]) cube([TASMA_SZER, TASMA_DL, TASMA_GLEB + 1]);
         // gniazda uszu i rowki ramki na czterech krawędziach
         for (a = [0, 90, 180, 270]) rotate([0, 0, a]) { gniazdo_ucha(); rowki_sciany(); }
     }
@@ -195,7 +200,7 @@ module plyta_pla() {
 }
 
 module plyta_petg() {
-    podkladka();
+    if (tape_area == "recessed") podkladka();
     for (u = USZY) translate([u[1], Y_USZU, 0]) podpora_ucha();
 }
 
@@ -208,7 +213,7 @@ module zlozenie() {  // podgląd: plakietka z ramką i uchem w górnym gnieździ
 if (part == "plate_PLA") plyta_pla();
 else if (part == "plate_PETG") plyta_petg();
 else if (part == "body") korpus();
-else if (part == "body_pad_PETG") podkladka();
+else if (part == "body_pad_PETG") { if (tape_area == "recessed") podkladka(); }
 else if (part == "frame") ramka();
 else if (part == "ear") ucho(ear_type);
 else if (part == "ear_support_PETG") podpora_ucha();
