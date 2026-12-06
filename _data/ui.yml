@@ -1,8 +1,9 @@
 # Teksty wspólne dla wszystkich stron, po jednym bloku na język.
-# Kolejność stron w menu: index, specyfikacja, szablony, druk, zgodnosc.
+# Kolejność stron w menu: index, warianty, specyfikacja, szablony, druk, zgodnosc.
+# Strona „warianty” jest na razie tylko po polsku; menu w innych językach jej nie pokazuje.
 pl:
   language: Polski
-  nav: { index: Start, specyfikacja: Specyfikacja, szablony: Szablony, druk: Druk, zgodnosc: Dla twórców }
+  nav: { index: Start, warianty: Warianty, specyfikacja: Specyfikacja, szablony: Szablony, druk: Druk, zgodnosc: Dla twórców }
   menu: Menu
   draft: "Wersja robocza 0.4. Wymiary mogą się jeszcze zmienić; wersja 1.0 wyjdzie po testach nośności."
   translation: ""

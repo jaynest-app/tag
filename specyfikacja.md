@@ -11,7 +11,7 @@ Wszystkie wymiary są w milimetrach. Wysokość _z_ liczy się od tyłu korpusu 
 
 ## Co musi być, a co jest do wyboru
 
-<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4.
+<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4. Wyjątek: korpus pod nadruk UV, z kodem wydrukowanym prosto na przodzie, nie ma kieszeni; wszystkie pozostałe gniazda i rowki ma takie same.
 
 <span class="may">MOŻE</span> Użytkownik wybiera, co włoży: magnesy, uszy, taśmę, okienko z akrylu, ramkę, kontrę.
 

@@ -11,7 +11,7 @@ All dimensions are in millimetres. Height _z_ is measured from the back of the b
 
 ## What must be there and what's optional
 
-<span class="must">MUST</span> Every compatible body has: the insert pocket, 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle.
+<span class="must">MUST</span> Every compatible body has: the insert pocket, 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle. Exception: a body for UV printing, with the code printed straight on its front, has no pocket; it has all the other sockets and grooves unchanged.
 
 <span class="may">MAY</span> The user chooses what to put in: magnets, ears, tape, an acrylic window, the frame, a backing plate.
 

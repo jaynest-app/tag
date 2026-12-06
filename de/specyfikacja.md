@@ -11,7 +11,7 @@ Alle Maße in Millimetern. Die Höhe _z_ zählt von der Rückseite des Grundkör
 
 ## Was sein muss und was wählbar ist
 
-<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: die Tasche für den Einleger, 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4.
+<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: die Tasche für den Einleger, 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4. Ausnahme: Ein Grundkörper für UV-Druck, mit dem Code direkt auf der Vorderseite, hat keine Tasche; alle anderen Aufnahmen und Nuten hat er unverändert.
 
 <span class="may">KANN</span> Der Nutzer wählt, was er einsetzt: Magnete, Laschen, Klebeband, Acrylfenster, Rahmen, Gegenplatte.
 
