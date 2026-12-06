@@ -68,8 +68,8 @@ The heights 1.25 and 2.65 sit on layer boundaries with 0.2 layers and a 0.25 fir
 
 The shape of the ear and its hole are free. A compatible ear has a tongue that goes into the socket:
 
-- Tongue 1.2 thick (z = 1.25 to 2.45 with the ear back-down on the bed), 7.6 wide and 6.5 long.
-- On each side of the tongue, two 0.4 crush ribs, 1.0 and 2.8 from the start of the tongue, 1.2 long, chamfered at the entry. The ribs crush as you press the ear in and hold it without a latch.
+- Tongue 1.2 thick (z = 1.25 to 2.45 with the ear back-down on the bed), 7.4 wide (8.2 across the ribs) and 6.5 long, with a 0.5 chamfer at the tip.
+- On each side of the tongue, two 0.4 crush ribs centred 1.0 and 2.8 from the root of the tongue, each 1.2 long (0.4 chamfer, 0.4 flat, 0.4 chamfer). The ribs crush as you press the ear in and hold it without a latch.
 - The back of the ear is flush with the back of the body (a 3 thick plate, z = 0 to 3), so the tag sits flat.
 - The ear doesn't need support from the same material: there's a PETG pad under the tongue (see [Printing](../druk/)).
 

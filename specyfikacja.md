@@ -68,8 +68,8 @@ Wysokości 1,25 i 2,65 leżą na granicach warstw przy warstwie 0,2 i pierwszej 
 
 Kształt ucha i otwór są wolne. Zgodne ucho ma język, który wchodzi w gniazdo:
 
-- Język 1,2 grubości (z = 1,25 do 2,45, gdy ucho leży tyłem na stole), 7,6 szerokości i 6,5 długości.
-- Na każdym boku języka dwa żeberka dociskowe 0,4, w odległości 1,0 i 2,8 od początku języka, długości 1,2, ze skosami na wejściu. Żeberka zgniatają się przy wciskaniu i trzymają ucho bez zatrzasku.
+- Język 1,2 grubości (z = 1,25 do 2,45, gdy ucho leży tyłem na stole), 7,4 szerokości (8,2 na żeberkach) i 6,5 długości, ze skosem 0,5 na czubku.
+- Na każdym boku języka dwa żeberka dociskowe 0,4 ze środkami 1,0 i 2,8 od nasady języka, każde 1,2 długości (skos 0,4, płaski 0,4, skos 0,4). Żeberka zgniatają się przy wciskaniu i trzymają ucho bez zatrzasku.
 - Tył ucha jest równo z tyłem korpusu (płytka 3 grubości, z = 0 do 3), więc plakietka przylega płasko.
 - Ucha nie trzeba drukować z podporą z tego samego materiału: pod językiem jest podkładka z PETG (strona [Druk](../druk/)).
 

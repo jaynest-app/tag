@@ -68,8 +68,8 @@ Die Höhen 1,25 und 2,65 liegen bei Schichten von 0,2 und erster Schicht 0,25 au
 
 Form und Loch der Lasche sind frei. Eine kompatible Lasche hat eine Zunge, die ins Fach passt:
 
-- Zunge 1,2 dick (z = 1,25 bis 2,45, wenn die Lasche mit der Rückseite auf dem Bett liegt), 7,6 breit und 6,5 lang.
-- An jeder Seite der Zunge zwei Quetschrippen 0,4, bei 1,0 und 2,8 vom Zungenanfang, 1,2 lang, mit Einführschräge. Die Rippen werden beim Eindrücken gequetscht und halten die Lasche ohne Rastnase.
+- Zunge 1,2 dick (z = 1,25 bis 2,45, wenn die Lasche mit der Rückseite auf dem Bett liegt), 7,4 breit (8,2 über den Rippen) und 6,5 lang, mit 0,5 Fase an der Spitze.
+- An jeder Seite der Zunge zwei Quetschrippen 0,4, mittig bei 1,0 und 2,8 vom Zungenansatz, je 1,2 lang (Schräge 0,4, flach 0,4, Schräge 0,4). Die Rippen werden beim Eindrücken gequetscht und halten die Lasche ohne Rastnase.
 - Die Rückseite der Lasche liegt bündig mit der Rückseite des Grundkörpers (Platte 3 dick, z = 0 bis 3), damit die Plakette flach anliegt.
 - Die Lasche braucht keine Stütze aus demselben Material: Unter der Zunge liegt ein PETG-Polster (siehe [Drucken](../druk/)).
 

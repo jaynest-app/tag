@@ -36,10 +36,11 @@ OKNO_SZER = 9.6
 
 # --- ucho wzorcowe ---
 UCHO_SZER, UCHO_DL, UCHO_GR = 12.0, 10.0, 3.0   # płytka; tył równo z tyłem korpusu
-JEZYK_SZER, JEZYK_DL, JEZYK_GR = 7.6, 6.5, 1.2  # język na z = 1,25–2,45, pod nim podpora z PETG
+JEZYK_SZER, JEZYK_DL, JEZYK_GR = 7.4, 6.5, 1.2  # język na z = 1,25–2,45, pod nim podpora z PETG
 ZEBERKO = 0.4             # żeberko dociskowe na stronę
-ZEBERKA_OD = (1.0, 2.8)   # od początku języka
-ZEBERKO_DL = 1.2          # długość żeberka ze skosami
+ZEBERKA_OD = (1.0, 2.8)   # środki żeberek od nasady języka
+ZEBERKO_DL = 1.2          # długość żeberka: skos 0,4, płaski 0,4, skos 0,4
+JEZYK_SKOS = 0.5          # skos na czubku języka
 OTWOR_WKRET, LEB_WKRETU = 3.4, 6.2   # ST2,9–3,0, stożek 90°
 OTWOR_GWOZDZIK = 1.8
 WSTAZKA_SZCZELINA = (7.0, 2.0)       # wstążka 5–6 mm
@@ -78,3 +79,23 @@ def korpus(rozmiar):
 if __name__ == "__main__":
     for r in "SML":
         print(r, korpus(r))
+
+
+# --- nazwy używane przez rysunek techniczny (rysunek.py, dxf.py, geom.py) ---
+GRIDS = SIATKA
+OKIENKO, PAPIER, R_OKIENKA = 1.0, 0.2, 1.0
+UKRYTY_SKORA = UKRYTY_PRZYKRYCIE
+
+
+def korpus_rys(rozmiar):
+    """Wymiary w układzie rysunku: środek korpusu w (0, 0), góra plakietki w +y, widok z przodu."""
+    w = WKLADKA[rozmiar]
+    k = w + 2 * LUZ_KIESZENI
+    o = k + 2 * SCIANKA
+    magnesy = [(-(o / 2 - MAGNES_GORA_OD_BOKU), o / 2 - MAGNES_GORA_OD_GORY),
+               (o / 2 - MAGNES_GORA_OD_BOKU, o / 2 - MAGNES_GORA_OD_GORY),
+               (0.0, -(o / 2 - MAGNES_DOL_OD_DOLU))]
+    tl = o - TASMA_KROTSZA
+    return dict(cell=(w, w), kieszen=(k, k), zew=(o, o), magnesy=magnesy,
+                okno=(w - 2 * RAMKA_ZACHODZI,) * 2, tasma=(TASMA_SZER, tl, o / 2 - TASMA_OD_GORY - tl / 2),
+                strefa=w - 2 * STREFA_OD_KRAWEDZI)
