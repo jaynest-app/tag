@@ -12,8 +12,8 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 
 <figure>
   <picture>
-    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
-    <img src="{{ '/assets/jaytag-rozstrzelony-pl.svg' | relative_url }}" alt="Plakietka JayTag rozłożona na części, od góry: Ramka, Okienko, Wkładka z kodem QR, Ucho na wstążkę, Korpus, Ucho na gwoździk, Ucho na wkręt, Taśma dwustronna, Magnesy 8 × 2 mm, Magnesy kontry, Kontra" width="1680" height="1821">
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-exploded-numbers.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-exploded-pl.svg' | relative_url }}" alt="Plakietka JayTag rozłożona na części, od góry: Ramka, Okienko, Wkładka z kodem QR, Ucho na wstążkę, Korpus, Ucho na gwoździk, Ucho na wkręt, Taśma dwustronna, Magnesy 8 × 2 mm, Magnesy kontry, Kontra" width="1680" height="1821">
   </picture>
   <figcaption>JayTag M rozłożony na części. Magnesy, uszy, taśma i kontra są do wyboru.</figcaption>
 </figure>
@@ -49,7 +49,7 @@ Wkładka ma okrągły wymiar, więc wychodzi tak samo na A4 i na Letter. Każdy 
 
 ## Jak to działa
 
-1. Drukujesz korpus i ramkę w swoim rozmiarze. Przepis jest na stronie [Druk](druk/).
+1. Drukujesz korpus i ramkę w swoim rozmiarze. Przepis jest na stronie [Druk](printing/).
 2. Wkładasz kartkę z kodem QR, a na nią, jeśli chcesz, okienko z akrylu 1 mm. Ramka wskakuje na zatrzaski i trzyma wszystko razem.
 3. Wybierasz mocowanie: magnesy 8 × 2 mm, ucho na wkręt, gwoździk albo wstążkę, albo taśmę dwustronną 19 mm. Gniazda na wszystkie są w każdym korpusie, więc możesz je później zmienić.
 4. Skanujesz kod telefonem.
@@ -58,17 +58,17 @@ Wkładka to zwykła kartka, więc JayTag działa z każdym kodem QR, a nawet z s
 
 ## Zasada: wszystkie gniazda zawsze
 
-Każdy zgodny korpus ma wszystkie gniazda, a Ty wkładasz tylko to, czego używasz. Puste gniazdo nic nie kosztuje, a ta sama plakietka może później dostać inne mocowanie. Dzięki temu ucho z jednego modelu pasuje do korpusu z innego. Szczegóły są w [specyfikacji](specyfikacja/), a zasady dla projektantów na stronie [Dla twórców](zgodnosc/).
+Każdy zgodny korpus ma wszystkie gniazda, a Ty wkładasz tylko to, czego używasz. Puste gniazdo nic nie kosztuje, a ta sama plakietka może później dostać inne mocowanie. Dzięki temu ucho z jednego modelu pasuje do korpusu z innego. Szczegóły są w [specyfikacji](specification/), a zasady dla projektantów na stronie [Dla twórców](compatibility/).
 
 ## Pliki
 
-- [Specyfikacja z wymiarami](specyfikacja/)
-- [Szablony zadruku](szablony/) dla grafików (SVG na A4 i Letter)
-- Pliki do druku (STL dla S, M i L, kwadrat i prostokąt, osobno PLA i PETG) i model parametryczny są w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) w repozytorium.
-- Rysunek techniczny (PDF i DXF) i skrypty, które go rysują, są w folderze [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia).
+- [Specyfikacja z wymiarami](specification/)
+- [Szablony zadruku](templates/) dla grafików (SVG na A4 i Letter)
+- Pliki do druku (STL dla S, M i L, kwadrat i prostokąt, osobno PLA i PETG) i model parametryczny są w folderze [`files`](https://github.com/jaynest-app/tag/tree/main/files) w repozytorium.
+- Rysunek techniczny (PDF i DXF) i skrypty, które go rysują, są w folderze [`tools`](https://github.com/jaynest-app/tag/tree/main/tools).
 
 ## Licencja
 
 Specyfikację, rysunki i modele możesz używać, zmieniać i sprzedawać wydruki na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl). Wystarczy podać źródło, np. „JayTag, jaynest-app.github.io/tag”. Skrypty są na licencji MIT.
 
-{% include autorka.html %}
+{% include author.html %}

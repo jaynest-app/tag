@@ -1,0 +1,17 @@
+{%- assign t = site.data.ui[page.lang] -%}
+{%- assign linki = site.data.support | where_exp: "w", "w.url != ''" -%}
+<section class="author" id="author">
+  <h2>{{ t.author_h }}</h2>
+  <p>{{ t.author_bio }} <a href="https://www.linkedin.com/in/marta-taszmowicz/">LinkedIn</a></p>
+  <h3 id="support">{{ t.support_h }}</h3>
+  <p>{{ t.support_text }}</p>
+  {%- if linki.size > 0 %}
+  <ul class="support">
+    {%- for w in linki %}
+    <li><a class="button" href="{{ w.url }}">{{ w.name }}</a> <span>{{ w.hint[page.lang] }}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="quiet">{{ t.support_soon }}</p>
+  {%- endif %}
+</section>

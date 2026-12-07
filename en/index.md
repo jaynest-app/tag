@@ -12,8 +12,8 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 
 <figure>
   <picture>
-    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
-    <img src="{{ '/assets/jaytag-rozstrzelony-en.svg' | relative_url }}" alt="A JayTag tag taken apart, from the top: Frame, Window, Insert with a QR code, Ribbon ear, Body, Nail ear, Screw ear, Double-sided tape, Magnets 8 × 2 mm, Backing plate magnets, Backing plate" width="1680" height="1821">
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-exploded-numbers.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-exploded-en.svg' | relative_url }}" alt="A JayTag tag taken apart, from the top: Frame, Window, Insert with a QR code, Ribbon ear, Body, Nail ear, Screw ear, Double-sided tape, Magnets 8 × 2 mm, Backing plate magnets, Backing plate" width="1680" height="1821">
   </picture>
   <figcaption>JayTag M taken apart. Magnets, ears, tape and the backing plate are optional.</figcaption>
 </figure>
@@ -49,7 +49,7 @@ The insert has a round-number size, so it comes out the same on A4 and Letter. E
 
 ## How it works
 
-1. Print the body and the frame in your size. The recipe is on the [Printing](druk/) page.
+1. Print the body and the frame in your size. The recipe is on the [Printing](printing/) page.
 2. Put in a slip of paper with a QR code and, if you like, a 1 mm acrylic window on top. The frame snaps on and holds everything together.
 3. Choose how to mount it: 8 × 2 mm magnets, an ear for a screw, a small nail or a ribbon, or 19 mm double-sided tape. Every body has sockets for all of them, so you can change your mind later.
 4. Scan the code with your phone.
@@ -58,17 +58,17 @@ The insert is plain paper, so JayTag works with any QR code, or just a written l
 
 ## The rule: every socket, always
 
-Every compatible body has all the sockets, and you only put in what you use. An empty socket costs nothing, and the same tag can get a different mount later. That's why an ear from one design fits a body from another. The details are in the [specification](specyfikacja/), and the rules for designers on the [For makers](zgodnosc/) page.
+Every compatible body has all the sockets, and you only put in what you use. An empty socket costs nothing, and the same tag can get a different mount later. That's why an ear from one design fits a body from another. The details are in the [specification](specification/), and the rules for designers on the [For makers](compatibility/) page.
 
 ## Files
 
-- [Specification with dimensions](specyfikacja/)
-- [Print templates](szablony/) for designers (SVG for A4 and Letter)
-- Print files (STL for S, M and L, square and rectangle, PLA and PETG parts separately) and the parametric model are in the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder of the repository.
-- The technical drawing (PDF and DXF) and the scripts that draw it are in the [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia) folder.
+- [Specification with dimensions](specification/)
+- [Print templates](templates/) for designers (SVG for A4 and Letter)
+- Print files (STL for S, M and L, square and rectangle, PLA and PETG parts separately) and the parametric model are in the [`files`](https://github.com/jaynest-app/tag/tree/main/files) folder of the repository.
+- The technical drawing (PDF and DXF) and the scripts that draw it are in the [`tools`](https://github.com/jaynest-app/tag/tree/main/tools) folder.
 
 ## Licence
 
 You may use and change the specification, drawings and models, and sell prints, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Just credit the source, e.g. "JayTag, jaynest-app.github.io/tag". The scripts are under the MIT licence.
 
-{% include autorka.html %}
+{% include author.html %}

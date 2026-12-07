@@ -1,9 +1,9 @@
 # Teksty wspólne dla wszystkich stron, po jednym bloku na język.
-# Kolejność stron w menu: index, warianty, specyfikacja, szablony, druk, zgodnosc.
-# Strona „warianty” jest na razie tylko po polsku; menu w innych językach jej nie pokazuje.
+# Kolejność stron w menu: index, variants, specification, templates, printing, compatibility.
+# Strona „variants” jest na razie tylko po polsku; menu w innych językach jej nie pokazuje.
 pl:
   language: Polski
-  nav: { index: Start, warianty: Warianty, specyfikacja: Specyfikacja, szablony: Szablony, druk: Druk, zgodnosc: Dla twórców }
+  nav: { index: Start, variants: Warianty, specification: Specyfikacja, templates: Szablony, printing: Druk, compatibility: Dla twórców }
   menu: Menu
   draft: "Wersja robocza 0.4. Wymiary mogą się jeszcze zmienić; wersja 1.0 wyjdzie po testach nośności."
   translation: ""
@@ -11,14 +11,14 @@ pl:
   source: Źródła na GitHubie
   license: "Specyfikacja, rysunki i modele: CC BY 4.0. Skrypty: MIT."
   edit: Zaproponuj poprawkę tej strony
-  autorka_h: "Autorka"
-  autorka_bio: "<strong>Marta Taszmowicz</strong> jest programistką z ponad 20-letnim doświadczeniem, od asemblera i C++ po .NET. Pod koniec lat 90. prowadziła tworzenie Interaktywnych Planów Miast, a potem pierwszych wersji nawigacji AutoMapa. JayTag zaprojektowała i sprawdziła na własnych drukarkach, a specyfikację i pliki oddaje za darmo. Tworzy też aplikację <a href=\"https://jaynest.app/\">JayNest</a>."
-  wsparcie_h: "Doceń pracę"
-  wsparcie_text: "JayTag jest i zostanie za darmo. Jeśli standard Ci się przydał, możesz postawić autorce kawę albo wspierać jego rozwój co miesiąc."
-  wsparcie_wkrotce: "Linki do wsparcia pojawią się tu wkrótce."
+  author_h: "Autorka"
+  author_bio: "<strong>Marta Taszmowicz</strong> jest programistką z ponad 20-letnim doświadczeniem, od asemblera i C++ po .NET. Pod koniec lat 90. prowadziła tworzenie Interaktywnych Planów Miast, a potem pierwszych wersji nawigacji AutoMapa. JayTag zaprojektowała i sprawdziła na własnych drukarkach, a specyfikację i pliki oddaje za darmo. Tworzy też aplikację <a href=\"https://jaynest.app/\">JayNest</a>."
+  support_h: "Doceń pracę"
+  support_text: "JayTag jest i zostanie za darmo. Jeśli standard Ci się przydał, możesz postawić autorce kawę albo wspierać jego rozwój co miesiąc."
+  support_soon: "Linki do wsparcia pojawią się tu wkrótce."
 en:
   language: English
-  nav: { index: Home, specyfikacja: Specification, szablony: Templates, druk: Printing, zgodnosc: For makers }
+  nav: { index: Home, specification: Specification, templates: Templates, printing: Printing, compatibility: For makers }
   menu: Menu
   draft: "Draft 0.4. Dimensions may still change; version 1.0 follows the load tests."
   translation: "Machine-translated from Polish. If the versions differ, the Polish one applies."
@@ -26,14 +26,14 @@ en:
   source: Source on GitHub
   license: "Specification, drawings and models: CC BY 4.0. Scripts: MIT."
   edit: Suggest a change to this page
-  autorka_h: "Author"
-  autorka_bio: "<strong>Marta Taszmowicz</strong> is a software developer with more than 20 years of experience, from assembler and C++ to .NET. In the late 1990s she led the development of Interaktywne Plany Miast, interactive city maps on CD, and later the first versions of the AutoMapa navigation. She designed JayTag, tested it on her own printers, and gives the specification and files away for free. She also makes the <a href=\"https://jaynest.app/en/\">JayNest</a> app."
-  wsparcie_h: "Show your appreciation"
-  wsparcie_text: "JayTag is free and will stay free. If the standard has been useful to you, you can buy the author a coffee or support its development every month."
-  wsparcie_wkrotce: "Links for support will appear here soon."
+  author_h: "Author"
+  author_bio: "<strong>Marta Taszmowicz</strong> is a software developer with more than 20 years of experience, from assembler and C++ to .NET. In the late 1990s she led the development of Interaktywne Plany Miast, interactive city maps on CD, and later the first versions of the AutoMapa navigation. She designed JayTag, tested it on her own printers, and gives the specification and files away for free. She also makes the <a href=\"https://jaynest.app/en/\">JayNest</a> app."
+  support_h: "Show your appreciation"
+  support_text: "JayTag is free and will stay free. If the standard has been useful to you, you can buy the author a coffee or support its development every month."
+  support_soon: "Links for support will appear here soon."
 ja:
   language: 日本語
-  nav: { index: ホーム, specyfikacja: 仕様, szablony: テンプレート, druk: 印刷, zgodnosc: 制作者向け }
+  nav: { index: ホーム, specification: 仕様, templates: テンプレート, printing: 印刷, compatibility: 制作者向け }
   menu: メニュー
   draft: "ドラフト 0.4。寸法はまだ変わる可能性があります。バージョン 1.0 は耐荷重テストの後に公開します。"
   translation: "ポーランド語から機械翻訳されています。内容が異なる場合はポーランド語版が優先されます。"
@@ -41,14 +41,14 @@ ja:
   source: GitHub のソース
   license: "仕様・図面・モデル：CC BY 4.0。スクリプト：MIT。"
   edit: このページの修正を提案
-  autorka_h: "作者"
-  autorka_bio: "<strong>Marta Taszmowicz</strong> は、アセンブラや C++ から .NET まで、20 年以上の経験を持つソフトウェア開発者です。1990 年代後半には CD 版インタラクティブ市街地図「Interaktywne Plany Miast」の開発を率い、その後ナビゲーション「AutoMapa」の最初のバージョンを手がけました。JayTag を設計して自分のプリンターで検証し、仕様とファイルを無料で公開しています。アプリ <a href=\"https://jaynest.app/ja/\">JayNest</a> の開発者でもあります。"
-  wsparcie_h: "応援する"
-  wsparcie_text: "JayTag は無料で、これからも無料です。役に立ったら、作者にコーヒーをごちそうしたり、毎月の支援で開発を応援したりできます。"
-  wsparcie_wkrotce: "支援用のリンクはまもなくここに掲載します。"
+  author_h: "作者"
+  author_bio: "<strong>Marta Taszmowicz</strong> は、アセンブラや C++ から .NET まで、20 年以上の経験を持つソフトウェア開発者です。1990 年代後半には CD 版インタラクティブ市街地図「Interaktywne Plany Miast」の開発を率い、その後ナビゲーション「AutoMapa」の最初のバージョンを手がけました。JayTag を設計して自分のプリンターで検証し、仕様とファイルを無料で公開しています。アプリ <a href=\"https://jaynest.app/ja/\">JayNest</a> の開発者でもあります。"
+  support_h: "応援する"
+  support_text: "JayTag は無料で、これからも無料です。役に立ったら、作者にコーヒーをごちそうしたり、毎月の支援で開発を応援したりできます。"
+  support_soon: "支援用のリンクはまもなくここに掲載します。"
 de:
   language: Deutsch
-  nav: { index: Start, specyfikacja: Spezifikation, szablony: Vorlagen, druk: Drucken, zgodnosc: Für Maker }
+  nav: { index: Start, specification: Spezifikation, templates: Vorlagen, printing: Drucken, compatibility: Für Maker }
   menu: Menü
   draft: "Entwurf 0.4. Maße können sich noch ändern; Version 1.0 folgt nach den Belastungstests."
   translation: "Maschinell aus dem Polnischen übersetzt. Bei Abweichungen gilt die polnische Fassung."
@@ -56,8 +56,8 @@ de:
   source: Quellen auf GitHub
   license: "Spezifikation, Zeichnungen und Modelle: CC BY 4.0. Skripte: MIT."
   edit: Änderung an dieser Seite vorschlagen
-  autorka_h: "Die Autorin"
-  autorka_bio: "<strong>Marta Taszmowicz</strong> ist Softwareentwicklerin mit mehr als 20 Jahren Erfahrung, von Assembler und C++ bis .NET. Ende der 1990er-Jahre leitete sie die Entwicklung von Interaktywne Plany Miast, interaktiven Stadtplänen auf CD, und danach die ersten Versionen der Navigation AutoMapa. Sie hat JayTag entworfen, auf ihren eigenen Druckern getestet und gibt Spezifikation und Dateien kostenlos weiter. Außerdem entwickelt sie die App <a href=\"https://jaynest.app/de/\">JayNest</a>."
-  wsparcie_h: "Wertschätzung zeigen"
-  wsparcie_text: "JayTag ist kostenlos und bleibt es. Wenn dir der Standard geholfen hat, kannst du der Autorin einen Kaffee spendieren oder die Weiterentwicklung monatlich unterstützen."
-  wsparcie_wkrotce: "Links zur Unterstützung erscheinen hier bald."
+  author_h: "Die Autorin"
+  author_bio: "<strong>Marta Taszmowicz</strong> ist Softwareentwicklerin mit mehr als 20 Jahren Erfahrung, von Assembler und C++ bis .NET. Ende der 1990er-Jahre leitete sie die Entwicklung von Interaktywne Plany Miast, interaktiven Stadtplänen auf CD, und danach die ersten Versionen der Navigation AutoMapa. Sie hat JayTag entworfen, auf ihren eigenen Druckern getestet und gibt Spezifikation und Dateien kostenlos weiter. Außerdem entwickelt sie die App <a href=\"https://jaynest.app/de/\">JayNest</a>."
+  support_h: "Wertschätzung zeigen"
+  support_text: "JayTag ist kostenlos und bleibt es. Wenn dir der Standard geholfen hat, kannst du der Autorin einen Kaffee spendieren oder die Weiterentwicklung monatlich unterstützen."
+  support_soon: "Links zur Unterstützung erscheinen hier bald."

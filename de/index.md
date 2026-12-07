@@ -12,8 +12,8 @@ Ein offener Standard für Plaketten an Kisten, Schubladen und Schränken. Die Pl
 
 <figure>
   <picture>
-    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
-    <img src="{{ '/assets/jaytag-rozstrzelony-de.svg' | relative_url }}" alt="Eine JayTag-Plakette in Einzelteilen, von oben: Rahmen, Fenster, Einleger mit QR-Code, Lasche für Band, Grundkörper, Lasche für Nagel, Lasche für Schraube, Doppelklebeband, Magnete 8 × 2 mm, Gegenplatten-Magnete, Gegenplatte" width="1680" height="1821">
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-exploded-numbers.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-exploded-de.svg' | relative_url }}" alt="Eine JayTag-Plakette in Einzelteilen, von oben: Rahmen, Fenster, Einleger mit QR-Code, Lasche für Band, Grundkörper, Lasche für Nagel, Lasche für Schraube, Doppelklebeband, Magnete 8 × 2 mm, Gegenplatten-Magnete, Gegenplatte" width="1680" height="1821">
   </picture>
   <figcaption>JayTag M in Einzelteilen. Magnete, Laschen, Klebeband und Gegenplatte sind wählbar.</figcaption>
 </figure>
@@ -49,7 +49,7 @@ Der Einleger hat ein rundes Maß und kommt deshalb auf A4 und Letter gleich hera
 
 ## So funktioniert es
 
-1. Druck den Grundkörper und den Rahmen in deiner Größe. Die Anleitung steht auf der Seite [Drucken](druk/).
+1. Druck den Grundkörper und den Rahmen in deiner Größe. Die Anleitung steht auf der Seite [Drucken](printing/).
 2. Leg ein Papier mit QR-Code ein und darauf, wenn du willst, ein Acrylfenster von 1 mm. Der Rahmen rastet auf und hält alles zusammen.
 3. Wähl die Befestigung: Magnete 8 × 2 mm, eine Lasche für Schraube, kleinen Nagel oder Band, oder doppelseitiges Klebeband 19 mm. Jeder Grundkörper hat Aufnahmen für alles, du kannst es also später ändern.
 4. Scann den Code mit dem Handy.
@@ -58,17 +58,17 @@ Der Einleger ist normales Papier, deshalb funktioniert JayTag mit jedem QR-Code 
 
 ## Die Regel: immer alle Aufnahmen
 
-Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du brauchst. Eine leere Aufnahme kostet nichts, und dieselbe Plakette kann später anders befestigt werden. Deshalb passt eine Lasche aus einem Modell an den Grundkörper aus einem anderen. Die Details stehen in der [Spezifikation](specyfikacja/), die Regeln für Designer auf der Seite [Für Maker](zgodnosc/).
+Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du brauchst. Eine leere Aufnahme kostet nichts, und dieselbe Plakette kann später anders befestigt werden. Deshalb passt eine Lasche aus einem Modell an den Grundkörper aus einem anderen. Die Details stehen in der [Spezifikation](specification/), die Regeln für Designer auf der Seite [Für Maker](compatibility/).
 
 ## Dateien
 
-- [Spezifikation mit Maßen](specyfikacja/)
-- [Druckvorlagen](szablony/) für Grafiker (SVG für A4 und Letter)
-- Druckdateien (STL für S, M und L, Quadrat und Rechteck, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) im Repository.
-- Die technische Zeichnung (PDF und DXF) und die Skripte, die sie zeichnen, liegen im Ordner [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia).
+- [Spezifikation mit Maßen](specification/)
+- [Druckvorlagen](templates/) für Grafiker (SVG für A4 und Letter)
+- Druckdateien (STL für S, M und L, Quadrat und Rechteck, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`files`](https://github.com/jaynest-app/tag/tree/main/files) im Repository.
+- Die technische Zeichnung (PDF und DXF) und die Skripte, die sie zeichnen, liegen im Ordner [`tools`](https://github.com/jaynest-app/tag/tree/main/tools).
 
 ## Lizenz
 
 Spezifikation, Zeichnungen und Modelle darfst du unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) nutzen, ändern und Drucke verkaufen. Nenn nur die Quelle, z. B. „JayTag, jaynest-app.github.io/tag“. Die Skripte stehen unter der MIT-Lizenz.
 
-{% include autorka.html %}
+{% include author.html %}
