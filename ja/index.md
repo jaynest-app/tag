@@ -11,7 +11,7 @@ description: QR コードのインサートを差し替えられる 3D プリン
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-ja.svg" alt="JayTag M の本体の前面と背面：インサートのポケット、3 つの磁石穴、4 つのタブ穴、平らな背面" width="844" height="422">
+  <img src="{{ '/assets/jaytag-m-ja.svg' | relative_url }}" alt="JayTag M の本体の前面と背面：インサートのポケット、3 つの磁石穴、4 つのタブ穴、平らな背面" width="844" height="422">
   <figcaption>M サイズの本体の前面と背面。寸法はミリメートルです。</figcaption>
 </figure>
 
@@ -41,11 +41,12 @@ description: QR コードのインサートを差し替えられる 3D プリン
 ## ファイル
 
 - [寸法付きの仕様](specyfikacja/)
-- 印刷用ファイル（S・M・L の STL と 3MF、PLA と PETG の部品は別ファイル）とパラメトリックモデルは、リポジトリの [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) フォルダにあります。
+- デザイナー向けの[印刷テンプレート](szablony/)（A4 とレター用紙の SVG）
+- 印刷用ファイル（S・M・L の正方形と長方形の STL、PLA と PETG の部品は別ファイル）とパラメトリックモデルは、リポジトリの [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) フォルダにあります。
 - 技術図面（PDF と DXF）と、それを描くスクリプトは [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia) フォルダにあります。
 
 ## ライセンス
 
-仕様、図面、モデルは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で、使用・改変・印刷物の販売ができます。出典の表示だけお願いします（例：「JayTag, tag.jaynest.app」）。スクリプトは MIT ライセンスです。
+仕様、図面、モデルは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で、使用・改変・印刷物の販売ができます。出典の表示だけお願いします（例：「JayTag, jaynest-app.github.io/tag」）。スクリプトは MIT ライセンスです。
 
 {% include autorka.html %}

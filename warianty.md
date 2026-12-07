@@ -2,7 +2,7 @@
 lang: pl
 ref: warianty
 title: Warianty
-description: "Wszystkie warianty JayTag w jednym miejscu: kwadrat albo prostokąt, rozmiar S, M albo L, wkładka z ramką, bez ramki albo nadruk UV i sposoby mocowania."
+description: "Wszystkie warianty JayTag w jednym miejscu: kwadrat albo prostokąt, rozmiar S, M albo L, wkładka z ramką, bez ramki albo płaski przód i sposoby mocowania."
 ---
 
 # Warianty
@@ -11,7 +11,7 @@ JayTag to jeden standard, ale plakietkę składasz z kilku wyborów: kształtu, 
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-warianty-pl.svg" alt="Sześć korpusów JayTag w jednej skali: kwadraty S, M, L i prostokąty S, M, L, a pod nimi trzy rodzaje przodu w rozmiarze M: wkładka z ramką, wkładka bez ramki i nadruk UV na korpusie" width="1400" height="885">
+  <img src="{{ '/assets/jaytag-warianty-pl.svg' | relative_url }}" alt="Sześć korpusów JayTag w jednej skali: kwadraty S, M, L i prostokąty S, M, L, a pod nimi trzy rodzaje przodu w rozmiarze M: wkładka z ramką, wkładka bez ramki i nadruk UV na korpusie" width="1400" height="885">
   <figcaption>Kształty i rozmiary w jednej skali oraz trzy rodzaje przodu. Wymiary korpusów w milimetrach.</figcaption>
 </figure>
 
@@ -34,9 +34,9 @@ Każdy korpus ma 5 mm grubości. S pasuje na szuflady i małe pudełka, M na pud
 
 - **Wkładka z ramką.** Kartka z kodem i okienko z akrylu leżą w kieszeni, a ramka trzyma je na zatrzaskach. Kod zmieniasz, zdejmując ramkę. Strefa nadruku M: 56 × 56. Dobra do domu i warsztatu, gdzie zawartość pudeł się zmienia.
 - **Wkładka bez ramki.** Kartka (i okienko) leży w kieszeni bez ramki, widać ją całą. Strefa nadruku M: 57 × 57. Najprostszy wydruk, jedna część mniej.
-- **Nadruk UV na korpusie.** Kod jest wydrukowany prosto na płaskim przodzie korpusu, drukarką UV albo jako naklejka. Kodu nie da się wymienić, ale plakietka jest najtrwalsza. Korpus drukuje się przodem do stołu, więc przód wychodzi gładki. Strefa nadruku M: 61 × 61.
+- **Płaski przód.** Kod jest wydrukowany prosto na korpusie drukarką UV, naklejony albo wygrawerowany. Kodu nie da się wymienić, ale plakietka jest najtrwalsza. Korpus drukuje się przodem do stołu, więc przód wychodzi gładki. Pole zadruku M: 61 × 61, a pod ramką kod musi się zmieścić w 56 × 56.
 
-Ramka trzyma kartkę i okienko na zatrzaskach i ma ok. 5 mm szerokości. Korpus pod nadruk UV nie ma kieszeni, ale ma te same rowki, więc ramkę można dołożyć jako ozdobę. Gdzie zmieścić QR i kod w każdym wariancie, pokazują [szablony zadruku](../szablony/).
+Ramka trzyma kartkę i okienko na zatrzaskach i ma ok. 5 mm szerokości. Płaski korpus nie ma kieszeni, ale ma te same rowki, więc ramkę można dołożyć jako ozdobę; zasłania wtedy brzeg nadruku. Gdzie zmieścić QR i kod w każdym wariancie, pokazują [szablony zadruku](../szablony/).
 
 ## 4. Mocowanie
 
@@ -49,15 +49,15 @@ Gniazda na wszystkie mocowania są w każdym korpusie, więc wybierasz je przy m
 
 ## Pliki do każdego wariantu
 
-Pliki leżą w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki), w podfolderze rozmiaru (`S`, `M`, `L`). Przykład dla M:
+Pliki leżą w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki), w podfolderze rozmiaru (`S`, `M`, `L`), a uszy w `uszy`. Przykład dla M:
 
 | Wariant | Pliki |
 |---|---|
 | Kwadrat z ramką | `JayTag-M-1-korpus-PLA.stl`, `JayTag-M-2-ramka-PLA.stl` |
 | Kwadrat bez ramki | `JayTag-M-1-korpus-PLA.stl` |
-| Kwadrat pod nadruk UV | `JayTag-M-korpus-UV-PLA.stl` |
+| Kwadrat z płaskim przodem | `JayTag-M-korpus-UV-PLA.stl` |
 | Prostokąt | to samo z `prostokat` w nazwie, np. `JayTag-M-prostokat-1-korpus-PLA.stl` |
 | Kontra | `JayTag-M-4-kontra-PLA.stl` (prostokąt: `JayTag-M-prostokat-4-kontra-PLA.stl`) |
-| Uszy (do wszystkich) | `JayTag-M-3-uszy-PLA.stl` z podporami `JayTag-M-3-podpory-PETG.stl` |
+| Uszy (do wszystkich) | `uszy/JayTag-3-uszy-PLA.stl` z podporami `uszy/JayTag-3-podpory-PETG.stl` |
 
 Jak je wydrukować, jest na stronie [Druk](../druk/). Własne warianty, np. ramkę z ozdobą albo inne ucho, możesz zaprojektować według zasad na stronie [Dla twórców](../zgodnosc/).

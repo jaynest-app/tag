@@ -11,7 +11,7 @@ All dimensions are in millimetres. Height _z_ is measured from the back of the b
 
 ## What must be there and what's optional
 
-<span class="must">MUST</span> Every compatible body has: the insert pocket, 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle. Exception: a body for UV printing, with the code printed straight on its front, has no pocket and prints front down for a smooth front. So that the sockets land on layer boundaries in that orientation, the ear sockets sit at z = 1.15–2.55 and the frame grooves at z = 0.95–2.15 (measured from the back); ears and frame fit the same way.
+<span class="must">MUST</span> Every compatible body has: one of the two [front types](#przod), 3 magnet sockets, 4 ear sockets and 8 frame grooves, with the dimensions on this page, as a square or a 5:4 rectangle.
 
 <span class="may">MAY</span> The user chooses what to put in: magnets, ears, tape, an acrylic window, the frame, a backing plate.
 
@@ -53,6 +53,15 @@ The grid of inserts takes at most 180 × 240 mm, so the same size prints on A4 a
 - **Pocket** at the front: insert + 0.3 per side, 1.2 deep (a 1 mm acrylic window and the paper), with four Ø2 relief holes in the corners so rectangular paper goes all the way in.
 - The frame covers 1.5 on each side of the insert, so the code and name must fit in the insert − 4 area.
 - The back is flat.
+
+## Front types {#przod}
+
+- **With a pocket.** The insert with the code lies in the pocket, with an optional acrylic window on top. The frame holds them.
+- **Flat.** No pocket, for UV printing, a sticker or engraving straight on the body. It prints front down for a smooth front. So that the sockets land on layer boundaries in that orientation, the ear sockets sit at z = 1.15–2.55 and the frame grooves at z = 0.95–2.15 (measured from the back); ears and frame fit the same way.
+
+The frame fits both fronts. On the flat one it is decorative and covers 4 mm from the edge of the body, so the code and name stay in the same area as on an insert (insert − 4), and only background may go outside it.
+
+The code must be dark on a light background, ideally black on white. On a dark body, print a white field first. Test an engraved code with a phone before you make a batch.
 
 ## Magnet sockets
 

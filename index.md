@@ -11,7 +11,7 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-pl.svg" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu oraz płaski tył" width="844" height="422">
+  <img src="{{ '/assets/jaytag-m-pl.svg' | relative_url }}" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu oraz płaski tył" width="844" height="422">
   <figcaption>Korpus M od przodu i od tyłu. Wymiary w milimetrach.</figcaption>
 </figure>
 
@@ -41,11 +41,12 @@ Każdy zgodny korpus ma wszystkie gniazda, a Ty wkładasz tylko to, czego używa
 ## Pliki
 
 - [Specyfikacja z wymiarami](specyfikacja/)
-- Pliki do druku (STL i 3MF dla S, M i L, osobno PLA i PETG) i model parametryczny są w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) w repozytorium.
+- [Szablony zadruku](szablony/) dla grafików (SVG na A4 i Letter)
+- Pliki do druku (STL dla S, M i L, kwadrat i prostokąt, osobno PLA i PETG) i model parametryczny są w folderze [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) w repozytorium.
 - Rysunek techniczny (PDF i DXF) i skrypty, które go rysują, są w folderze [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia).
 
 ## Licencja
 
-Specyfikację, rysunki i modele możesz używać, zmieniać i sprzedawać wydruki na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl). Wystarczy podać źródło, np. „JayTag, tag.jaynest.app”. Skrypty są na licencji MIT.
+Specyfikację, rysunki i modele możesz używać, zmieniać i sprzedawać wydruki na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl). Wystarczy podać źródło, np. „JayTag, jaynest-app.github.io/tag”. Skrypty są na licencji MIT.
 
 {% include autorka.html %}

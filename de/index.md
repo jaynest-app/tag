@@ -11,7 +11,7 @@ Ein offener Standard für Plaketten an Kisten, Schubladen und Schränken. Die Pl
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-de.svg" alt="Grundkörper JayTag M von vorn und von hinten: Tasche für den Einleger, drei Magnetaufnahmen, vier Laschenfächer und die flache Rückseite" width="844" height="422">
+  <img src="{{ '/assets/jaytag-m-de.svg' | relative_url }}" alt="Grundkörper JayTag M von vorn und von hinten: Tasche für den Einleger, drei Magnetaufnahmen, vier Laschenfächer und die flache Rückseite" width="844" height="422">
   <figcaption>Der Grundkörper M von vorn und von hinten. Maße in Millimetern.</figcaption>
 </figure>
 
@@ -41,11 +41,12 @@ Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du b
 ## Dateien
 
 - [Spezifikation mit Maßen](specyfikacja/)
-- Druckdateien (STL und 3MF für S, M und L, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) im Repository.
+- [Druckvorlagen](szablony/) für Grafiker (SVG für A4 und Letter)
+- Druckdateien (STL für S, M und L, Quadrat und Rechteck, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) im Repository.
 - Die technische Zeichnung (PDF und DXF) und die Skripte, die sie zeichnen, liegen im Ordner [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia).
 
 ## Lizenz
 
-Spezifikation, Zeichnungen und Modelle darfst du unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) nutzen, ändern und Drucke verkaufen. Nenn nur die Quelle, z. B. „JayTag, tag.jaynest.app“. Die Skripte stehen unter der MIT-Lizenz.
+Spezifikation, Zeichnungen und Modelle darfst du unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) nutzen, ändern und Drucke verkaufen. Nenn nur die Quelle, z. B. „JayTag, jaynest-app.github.io/tag“. Die Skripte stehen unter der MIT-Lizenz.
 
 {% include autorka.html %}

@@ -32,7 +32,7 @@ Wenn dein Modell die Spezifikation erfüllt, schreib in den Titel oder die Besch
 
 Spezifikation, Zeichnungen und Referenzmodelle stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de): Du darfst sie ändern, veröffentlichen und Drucke verkaufen. Nenn die Quelle, z. B.:
 
-> Basiert auf JayTag (tag.jaynest.app), CC BY 4.0.
+> Basiert auf JayTag (jaynest-app.github.io/tag), CC BY 4.0.
 
 Dein eigenes Modell darfst du unter jeder Lizenz veröffentlichen. Die Skripte im Ordner `narzedzia` stehen unter der MIT-Lizenz.
 

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4">
+<title>JayTag L · kwadrat / square · Letter · 6 × 80 × 80 mm</title>
+<desc>JayTag v0.4, jaynest-app.github.io/tag, CC BY 4.0, Marta Taszmowicz. 1 jednostka = 1 mm / 1 unit = 1 mm.</desc>
+<g id="grafika" inkscape:groupmode="layer" inkscape:label="1 GRAFIKA: tu projektuj / ARTWORK: design here">
+</g>
+<g id="pas" inkscape:groupmode="layer" inkscape:label="2 Może zasłonić ramka / The frame may cover this (hide before printing)">
+<path d="M27.95 19.7h80v80h-80zM30.95 21.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+<path d="M27.95 99.7h80v80h-80zM30.95 101.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+<path d="M27.95 179.7h80v80h-80zM30.95 181.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+<path d="M107.95 19.7h80v80h-80zM110.95 21.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+<path d="M107.95 99.7h80v80h-80zM110.95 101.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+<path d="M107.95 179.7h80v80h-80zM110.95 181.2h74a1.5 1.5 0 0 1 1.5 1.5v74a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-74a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+</g>
+<g id="strefa" inkscape:groupmode="layer" inkscape:label="3 Strefa bezpieczna: kod i nazwa / Safe area: code and name (hide before printing)">
+<path d="M29.95 21.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="67.95" y="60.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+<path d="M29.95 101.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="67.95" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+<path d="M29.95 181.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="67.95" y="220.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+<path d="M109.95 21.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="147.95" y="60.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+<path d="M109.95 101.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="147.95" y="140.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+<path d="M109.95 181.7h76v76h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="147.95" y="220.7" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR + kod / code</text>
+</g>
+<g id="linie" inkscape:groupmode="layer" inkscape:label="4 Linie / Lines">
+<path d="M27.95 15.7v248M107.95 15.7v248M187.95 15.7v248M23.95 19.7h168M23.95 99.7h168M23.95 179.7h168M23.95 259.7h168" fill="none" stroke="#111111" stroke-width="0.15"/>
+</g>
+<g id="opis" inkscape:groupmode="layer" inkscape:label="5 Opis / Notes">
+<text x="15" y="9" font-family="Helvetica, Arial, sans-serif" font-size="3.4" font-weight="bold" text-anchor="start" fill="#111111">JayTag L · kwadrat / square · Letter · 6 × 80 × 80 mm</text>
+<text x="15" y="13" font-family="Helvetica, Arial, sans-serif" font-size="2.3" font-weight="normal" text-anchor="start" fill="#555555">Drukuj w skali 100%, bez dopasowania do strony / Print at 100 %, no fit to page. Strefa bezpieczna / safe area 76 × 76 mm.</text>
+<rect x="15" y="266.9" width="4" height="2.2" fill="none" fill-opacity="0.4" stroke="#111111" stroke-width="0.2"/>
+<text x="20.5" y="268.9" font-family="Helvetica, Arial, sans-serif" font-size="2.3" font-weight="normal" text-anchor="start" fill="#555555">linia cięcia / cut line</text>
+<rect x="103" y="266.9" width="4" height="2.2" fill="none" fill-opacity="0.4" stroke="#2e8b4a" stroke-width="0.2"/>
+<text x="108.5" y="268.9" font-family="Helvetica, Arial, sans-serif" font-size="2.3" font-weight="normal" text-anchor="start" fill="#555555">strefa bezpieczna: kod i nazwa / safe area: code and name</text>
+<rect x="15" y="270.7" width="4" height="2.2" fill="#f2b234" fill-opacity="0.4" stroke="#f2b234" stroke-width="0.2"/>
+<text x="20.5" y="272.7" font-family="Helvetica, Arial, sans-serif" font-size="2.3" font-weight="normal" text-anchor="start" fill="#555555">tu może być tło; ramka może to zasłonić / background only; the frame may cover it</text>
+<text x="15" y="276.4" font-family="Helvetica, Arial, sans-serif" font-size="2" font-weight="normal" text-anchor="start" fill="#555555">jaynest-app.github.io/tag · v0.4 · CC BY 4.0 · Marta Taszmowicz</text>
+</g>
+</svg>

@@ -1,153 +1,180 @@
-"""Szablony zadruku JayTag v0.4 w skali 1:1: wkładka do ramki, wkładka bez ramki i korpus pod nadruk UV.
+"""Szablony zadruku JayTag dla grafików, w skali 1:1 i w milimetrach. Tylko biblioteka standardowa.
 
-Jedna strona A4 poziomo na rozmiar i kształt (S, M, L × kwadrat, prostokąt 5:4).
-Zapisuje ../pliki/szablony/JayTag-szablony-v0.4.pdf (wszystkie strony) i po jednym SVG na stronę.
+Zapisuje w ../pliki/szablony/:
+  JayTag-<R>[-prostokat]-arkusz-A4.svg i -arkusz-Letter.svg   arkusz wkładek do wydrukowania i pocięcia (12 plików)
+  JayTag-<R>[-prostokat]-plaski-przod.svg                     płaski przód korpusu: nadruk UV, naklejka, grawer (6 plików)
+Jeśli jest rsvg-convert, także JayTag-arkusze-A4.pdf, JayTag-arkusze-Letter.pdf i JayTag-plaski-przod.pdf.
+
+Każdy SVG ma warstwy (Inkscape; w innych programach to grupy o tych samych nazwach):
+  1 grafika (pusta, tu się projektuje), 2 pas, który może zasłonić ramka, 3 strefa bezpieczna, 4 linie, 5 opis.
 Opisy są po polsku i po angielsku, bo szablony trafiają do programów graficznych w każdym języku.
 """
 import os
+import shutil
+import subprocess
 
-import matplotlib
+from params import (WKLADKA, SIATKA, SIATKA_P, R_KORPUS, STREFA_OD_KRAWEDZI, RAMKA_ZACHODZI, korpus, wkladka)
 
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-from matplotlib.backends.backend_pdf import PdfPages  # noqa: E402
-from matplotlib.patches import Polygon  # noqa: E402
-
-from params import (WKLADKA, PROSTOKAT, LUZ_KIESZENI, SCIANKA, R_KORPUS, RAMKA_ZACHODZI,  # noqa: E402
-                    STREFA_OD_KRAWEDZI)
-from geom import rrect  # noqa: E402
-
-A4 = (297.0, 210.0)
-MARGINES_BEZ_RAMKI = 1.5   # wkładka bez ramki: margines na niedokładne cięcie
-MARGINES_UV = 2.0          # korpus pod UV: nadruk 2 mm od krawędzi, z daleka od zaokrągleń
-R_OKNA = 1.5
-
-CIECIE = "#111111"
-WIDOCZNE = "#2f6db5"
-STREFA = "#d8efdc"
-STREFA_LINIA = "#3d8b4f"
-SUGESTIA = "#9a9a9a"
-SZARY = "#555555"
 WERSJA = "v0.4"
+ADRES = "jaynest-app.github.io/tag"
+PAPIER = {"A4": (210.0, 297.0), "Letter": (215.9, 279.4)}
+MARGINES_PLASKI = 2.0      # nadruk na płaskim przodzie: 2 mm od krawędzi korpusu, z daleka od zaokrągleń
+R_OKNA = 1.5               # naroża okna ramki
+
+CIECIE, PAS, STREFA, SUGESTIA, SZARY = "#111111", "#f2b234", "#2e8b4a", "#8a8a8a", "#555555"
+WARSTWY = [("grafika", "1 GRAFIKA: tu projektuj / ARTWORK: design here"),
+           ("pas", "2 Może zasłonić ramka / The frame may cover this (hide before printing)"),
+           ("strefa", "3 Strefa bezpieczna: kod i nazwa / Safe area: code and name (hide before printing)"),
+           ("linie", "4 Linie / Lines"),
+           ("opis", "5 Opis / Notes")]
 
 
-def fmt(v):
-    s = f"{v:.1f}".rstrip("0").rstrip(".")
-    return s.replace(".", ",")
+def n(v):
+    return f"{v:.3f}".rstrip("0").rstrip(".")
 
 
-def kontur(ax, cx, cy, w, h, r, **kw):
-    pts = rrect(cx, cy, w, h, r, 16) if r > 0 else [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2),
-                                                     (cx + w / 2, cy + h / 2), (cx - w / 2, cy + h / 2)]
-    ax.add_patch(Polygon(pts, closed=True, **kw))
+def pl(v):
+    return n(v).replace(".", ",")
 
 
-def tekst(ax, x, y, t, size=6.5, **kw):
-    ax.text(x, y, t, fontsize=size, va="center", **kw)
+def prost(x, y, w, h, r=0.0):
+    """Ścieżka prostokąta z zaokrąglonymi narożami; (x, y) to lewy górny róg."""
+    if r <= 0:
+        return f"M{n(x)} {n(y)}h{n(w)}v{n(h)}h{n(-w)}z"
+    return (f"M{n(x + r)} {n(y)}h{n(w - 2 * r)}a{n(r)} {n(r)} 0 0 1 {n(r)} {n(r)}v{n(h - 2 * r)}"
+            f"a{n(r)} {n(r)} 0 0 1 {n(-r)} {n(r)}h{n(2 * r - w)}a{n(r)} {n(r)} 0 0 1 {n(-r)} {n(-r)}v{n(2 * r - h)}"
+            f"a{n(r)} {n(r)} 0 0 1 {n(r)} {n(-r)}z")
 
 
-def uklad_kodu(ax, cx, cy, sw, sh):
-    """Propozycja: kwadrat na QR u góry strefy i pas na kod pod nim (przy prostokącie)."""
-    if sh - sw < 6:
-        return
-    q = sw
-    pas = sh - sw
-    top = cy + sh / 2
-    kontur(ax, cx, top - q / 2, q, q, 0, fill=False, ec=SUGESTIA, lw=0.4, ls=(0, (2, 1.5)))
-    tekst(ax, cx, top - q / 2, f"QR ≤ {fmt(q)}", 6, ha="center", color=SUGESTIA)
-    kontur(ax, cx, top - q - pas / 2, sw, pas, 0, fill=False, ec=SUGESTIA, lw=0.4, ls=(0, (2, 1.5)))
-    tekst(ax, cx, top - q - pas / 2, f"kod / code {fmt(sw)} × {fmt(pas)}", 5.5, ha="center", color=SUGESTIA)
+def tekst(x, y, t, size=2.6, kolor=SZARY, waga="normal", kotwica="start"):
+    t = t.replace("&", "&amp;").replace("<", "&lt;")
+    return (f'<text x="{n(x)}" y="{n(y)}" font-family="Helvetica, Arial, sans-serif" font-size="{n(size)}" '
+            f'font-weight="{waga}" text-anchor="{kotwica}" fill="{kolor}">{t}</text>')
 
 
-def panel(ax, cx, cy, rodzaj, w, h):
-    """Rysuje jeden szablon ze środkiem w (cx, cy) i zwraca wysokość obrysu."""
-    if rodzaj == "ramka":
-        sw, sh = w - 2 * STREFA_OD_KRAWEDZI, h - 2 * STREFA_OD_KRAWEDZI
-        kontur(ax, cx, cy, sw, sh, 0, fc=STREFA, ec=STREFA_LINIA, lw=0.4)
-        kontur(ax, cx, cy, w - 2 * RAMKA_ZACHODZI, h - 2 * RAMKA_ZACHODZI, R_OKNA, fill=False, ec=WIDOCZNE, lw=0.6,
-               ls=(0, (3, 1.5)))
-        kontur(ax, cx, cy, w, h, 0, fill=False, ec=CIECIE, lw=0.5)
-        uklad_kodu(ax, cx, cy, sw, sh)
-        opis = [f"wkładka / insert {fmt(w)} × {fmt(h)}  (linia cięcia / cut line)",
-                f"okno ramki / frame window {fmt(w - 2 * RAMKA_ZACHODZI)} × {fmt(h - 2 * RAMKA_ZACHODZI)}",
-                f"strefa nadruku / print area {fmt(sw)} × {fmt(sh)}"]
-        return h, "1. Wkładka do ramki / Insert with frame", opis
-    if rodzaj == "bez_ramki":
-        sw, sh = w - 2 * MARGINES_BEZ_RAMKI, h - 2 * MARGINES_BEZ_RAMKI
-        kontur(ax, cx, cy, sw, sh, 0, fc=STREFA, ec=STREFA_LINIA, lw=0.4)
-        kontur(ax, cx, cy, w, h, 0, fill=False, ec=CIECIE, lw=0.5)
-        uklad_kodu(ax, cx, cy, sw, sh)
-        opis = [f"wkładka / insert {fmt(w)} × {fmt(h)}  (linia cięcia / cut line)",
-                "cała wkładka widoczna / whole insert visible",
-                f"strefa nadruku / print area {fmt(sw)} × {fmt(sh)}"]
-        return h, "2. Wkładka bez ramki / Insert without frame", opis
-    # korpus pod UV
-    d = 2 * (LUZ_KIESZENI + SCIANKA)
-    kw_, kh = w + d, h + d
-    sw, sh = kw_ - 2 * MARGINES_UV, kh - 2 * MARGINES_UV
-    kontur(ax, cx, cy, kw_, kh, R_KORPUS, fc="#f4f4f4", ec=CIECIE, lw=0.5)
-    kontur(ax, cx, cy, sw, sh, max(R_KORPUS - MARGINES_UV, 0.5), fc=STREFA, ec=STREFA_LINIA, lw=0.4)
-    uklad_kodu(ax, cx, cy, sw, sh)
-    for dx, dy in ((0, kh / 2), (0, -kh / 2), (kw_ / 2, 0), (-kw_ / 2, 0)):   # znaczniki środka krawędzi do ustawienia w drukarce
-        ax.plot([cx + dx * 1.0, cx + dx * 1.0 + (0 if dx == 0 else 2.5 * (1 if dx > 0 else -1))],
-                [cy + dy, cy + dy + (0 if dy == 0 else 2.5 * (1 if dy > 0 else -1))], color=CIECIE, lw=0.4)
-    opis = [f"korpus / body {fmt(kw_)} × {fmt(kh)}, R{fmt(R_KORPUS)}  (obrys, nie cięcie / outline, not a cut)",
-            f"strefa nadruku UV / UV print area {fmt(sw)} × {fmt(sh)}",
-            "kreski: środki krawędzi / ticks: edge centres"]
-    return kh, "3. Korpus pod nadruk UV / Body for UV printing", opis
+def svg(szer, wys, tytul, tresc):
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" '
+           f'width="{n(szer)}mm" height="{n(wys)}mm" viewBox="0 0 {n(szer)} {n(wys)}">',
+           f"<title>{tytul}</title>",
+           f"<desc>JayTag {WERSJA}, {ADRES}, CC BY 4.0, Marta Taszmowicz. 1 jednostka = 1 mm / 1 unit = 1 mm.</desc>"]
+    for ident, nazwa in WARSTWY:
+        out.append(f'<g id="{ident}" inkscape:groupmode="layer" inkscape:label="{nazwa}">')
+        out += tresc.get(ident, [])
+        out.append("</g>")
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
 
 
-def strona(rozmiar, prostokat):
-    w = WKLADKA[rozmiar]
-    h = w * PROSTOKAT if prostokat else w
-    fig = plt.figure(figsize=(A4[0] / 25.4, A4[1] / 25.4))
-    ax = fig.add_axes([0, 0, 1, 1])
-    ax.set_xlim(0, A4[0])
-    ax.set_ylim(0, A4[1])
-    ax.set_aspect("equal")
-    ax.axis("off")
-    ksztalt = "prostokąt 5:4 / 5:4 rectangle" if prostokat else "kwadrat / square"
-    tekst(ax, 12, A4[1] - 12, f"JayTag {rozmiar} · {ksztalt} · szablony zadruku / print templates · {WERSJA}", 10,
-          weight="bold")
-    tekst(ax, 12, A4[1] - 18.5, "Skala 1:1: drukuj bez dopasowania do strony / Scale 1:1: print at 100 %, no fit to page. "
-          "Wymiary w mm / dimensions in mm.", 7, color=SZARY)
-    # legenda
-    lx, ly = 12, 18
-    for i, (kol, styl, opis) in enumerate([(CIECIE, "-", "linia cięcia albo obrys / cut line or outline"),
-                                           (WIDOCZNE, (0, (3, 1.5)), "okno ramki / frame window"),
-                                           (STREFA_LINIA, "-", "strefa nadruku: tu QR i kod / print area: QR and code go here"),
-                                           (SUGESTIA, (0, (2, 1.5)), "propozycja układu / suggested layout")]):
-        x, y = lx + (i % 2) * 130, ly - (i // 2) * 5
-        ax.plot([x, x + 8], [y, y], color=kol, lw=0.8, ls=styl)
-        tekst(ax, x + 10, y, opis, 6)
-    tekst(ax, 12, 7.5, "tag.jaynest.app · CC BY 4.0 · Marta Taszmowicz", 6, color=SZARY)
-    # trzy panele w równych odstępach
-    d = 2 * (LUZ_KIESZENI + SCIANKA)
-    szer = [w, w, w + d]
-    przerwa = (A4[0] - 24 - sum(szer)) / 2
-    x = 12
-    cy = A4[1] / 2 + 4
-    for rodzaj, sz in zip(("ramka", "bez_ramki", "uv"), szer):
-        cx = x + sz / 2
-        hh, tytul, opis = panel(ax, cx, cy, rodzaj, w, h)
-        tekst(ax, x, cy + hh / 2 + 7, tytul, 7.5, weight="bold")
-        for j, t in enumerate(opis):
-            tekst(ax, x, cy - hh / 2 - 6 - j * 4.2, t, 6)
-        x += sz + przerwa
-    return fig
+def strefy(tresc, cx, cy, w, h, zewn, r_zewn):
+    """Pas pod ramką i strefa bezpieczna plakietki z wkładką w × h i środkiem (cx, cy).
+
+    zewn: zewnętrzny obrys zadruku (wkładka albo pole nadruku na płaskim przodzie).
+    """
+    zw, zh = zewn
+    ow, oh = w - 2 * RAMKA_ZACHODZI, h - 2 * RAMKA_ZACHODZI
+    sw, sh = w - 2 * STREFA_OD_KRAWEDZI, h - 2 * STREFA_OD_KRAWEDZI
+    tresc["pas"].append(f'<path d="{prost(cx - zw / 2, cy - zh / 2, zw, zh, r_zewn)}'
+                        f'{prost(cx - ow / 2, cy - oh / 2, ow, oh, R_OKNA)}" fill="{PAS}" fill-opacity="0.4" '
+                        f'fill-rule="evenodd"/>')
+    x, y = cx - sw / 2, cy - sh / 2
+    tresc["strefa"].append(f'<path d="{prost(x, y, sw, sh)}" fill="none" stroke="{STREFA}" stroke-width="0.2"/>')
+    if sh - sw > 6:   # prostokąt: propozycja kwadratu na QR i pasa na kod pod nim
+        tresc["strefa"].append(f'<path d="M{n(x)} {n(y + sw)}h{n(sw)}" fill="none" stroke="{SUGESTIA}" '
+                               f'stroke-width="0.15" stroke-dasharray="1 0.8"/>')
+        tresc["strefa"].append(tekst(cx, y + sw / 2 + 1, "QR", 3, SUGESTIA, kotwica="middle"))
+        tresc["strefa"].append(tekst(cx, y + sw + (sh - sw) / 2 + 0.9, "kod / code", 2.4, SUGESTIA, kotwica="middle"))
+    else:
+        tresc["strefa"].append(tekst(cx, cy + 1, "QR + kod / code", 2.4, SUGESTIA, kotwica="middle"))
+    return (ow, oh), (sw, sh)
+
+
+def legenda(x, y, linia, kolumna, obrys):
+    """Legenda: kwadrat koloru i opis, w dwóch wierszach."""
+    out = []
+    for i, (kolor, wypel, t) in enumerate([(CIECIE, False, obrys),
+                                           (STREFA, False, "strefa bezpieczna: kod i nazwa / safe area: code and name"),
+                                           (PAS, True, "tu może być tło; ramka może to zasłonić / background only; the frame may cover it")]):
+        xx, yy = x + (i % kolumna) * 88, y + (i // kolumna) * linia
+        out.append(f'<rect x="{n(xx)}" y="{n(yy - 2)}" width="4" height="2.2" fill="{kolor if wypel else "none"}" '
+                   f'fill-opacity="0.4" stroke="{kolor}" stroke-width="0.2"/>')
+        out.append(tekst(xx + 5.5, yy, t, 2.3))
+    return out
+
+
+def nazwa_ksztaltu(p):
+    return "prostokąt 5:4 / 5:4 rectangle" if p else "kwadrat / square"
+
+
+def arkusz(r, p, papier):
+    W, H = PAPIER[papier]
+    w, h = wkladka(r, p)
+    kol, wier = (SIATKA_P if p else SIATKA)[r]
+    x0, y0 = (W - kol * w) / 2, (H - wier * h) / 2
+    t = {k: [] for k, _ in WARSTWY}
+    for i in range(kol):
+        for j in range(wier):
+            okno, strefa = strefy(t, x0 + (i + 0.5) * w, y0 + (j + 0.5) * h, w, h, (w, h), 0)
+    # linie cięcia przez cały arkusz, 4 mm poza siatkę, żeby dało się przyłożyć linijkę
+    d = []
+    for i in range(kol + 1):
+        d.append(f"M{n(x0 + i * w)} {n(y0 - 4)}v{n(wier * h + 8)}")
+    for j in range(wier + 1):
+        d.append(f"M{n(x0 - 4)} {n(y0 + j * h)}h{n(kol * w + 8)}")
+    t["linie"].append(f'<path d="{"".join(d)}" fill="none" stroke="{CIECIE}" stroke-width="0.15"/>')
+    tytul = f"JayTag {r} · {nazwa_ksztaltu(p)} · {papier} · {kol * wier} × {pl(w)} × {pl(h)} mm"
+    t["opis"].append(tekst(15, 9, tytul, 3.4, CIECIE, "bold"))
+    t["opis"].append(tekst(15, 13, f"Drukuj w skali 100%, bez dopasowania do strony / Print at 100 %, no fit to page. "
+                                   f"Strefa bezpieczna / safe area {pl(strefa[0])} × {pl(strefa[1])} mm.", 2.3))
+    t["opis"] += legenda(15, H - 10.5, 3.8, 2, "linia cięcia / cut line")
+    t["opis"].append(tekst(15, H - 3, f"{ADRES} · {WERSJA} · CC BY 4.0 · Marta Taszmowicz", 2))
+    return svg(W, H, tytul, t)
+
+
+def plaski(r, p):
+    k = korpus(r, p)
+    w, h = k["wkladka"]
+    kw, kh = k["korpus"]
+    W, H = max(kw + 30, 100), kh + 46
+    cx, cy = W / 2, 20 + kh / 2
+    t = {x: [] for x, _ in WARSTWY}
+    pole = (kw - 2 * MARGINES_PLASKI, kh - 2 * MARGINES_PLASKI)
+    okno, strefa = strefy(t, cx, cy, w, h, pole, max(R_KORPUS - MARGINES_PLASKI, 0.5))
+    t["linie"].append(f'<path d="{prost(cx - kw / 2, cy - kh / 2, kw, kh, R_KORPUS)}" fill="none" stroke="{CIECIE}" '
+                      f'stroke-width="0.2"/>')
+    t["linie"].append(f'<path d="M{n(cx)} {n(cy - kh / 2 - 4)}v3M{n(cx)} {n(cy + kh / 2 + 1)}v3'
+                      f'M{n(cx - kw / 2 - 4)} {n(cy)}h3M{n(cx + kw / 2 + 1)} {n(cy)}h3" fill="none" stroke="{CIECIE}" '
+                      f'stroke-width="0.2"/>')
+    tytul = f"JayTag {r} · {nazwa_ksztaltu(p)} · płaski przód / flat front"
+    t["opis"].append(tekst(6, 7, tytul, 3, CIECIE, "bold"))
+    t["opis"].append(tekst(6, 11, "nadruk UV, naklejka albo grawer / UV print, sticker or engraving", 2.3))
+    y = cy + kh / 2 + 9
+    for wiersz in (f"obrys korpusu / body outline {pl(kw)} × {pl(kh)} mm, R{pl(R_KORPUS)} (nie ciąć / do not cut)",
+                   f"pole zadruku / printable {pl(pole[0])} × {pl(pole[1])} mm (żółty pas / yellow band: ramka może zasłonić / frame may cover)",
+                   f"strefa bezpieczna / safe area {pl(strefa[0])} × {pl(strefa[1])} mm (zielona / green: kod i nazwa / code and name)"):
+        t["opis"].append(tekst(6, y, wiersz, 1.9))
+        y += 3.2
+    t["opis"].append(tekst(6, y + 1, f"{ADRES} · {WERSJA} · CC BY 4.0 · Marta Taszmowicz", 1.8))
+    return svg(W, H, tytul, t)
 
 
 def main():
-    cel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pliki", "szablony")
+    cel = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pliki", "szablony"))
     os.makedirs(cel, exist_ok=True)
-    with PdfPages(os.path.join(cel, f"JayTag-szablony-{WERSJA}.pdf")) as pdf:
-        for prostokat in (False, True):
-            for r in "SML":
-                fig = strona(r, prostokat)
-                pdf.savefig(fig)
-                nazwa = f"JayTag-{r}{'-prostokat' if prostokat else ''}-szablony.svg"
-                fig.savefig(os.path.join(cel, nazwa))
-                plt.close(fig)
+    zestawy = {"JayTag-arkusze-A4.pdf": [], "JayTag-arkusze-Letter.pdf": [], "JayTag-plaski-przod.pdf": []}
+    for p in (False, True):
+        for r in "SML":
+            baza = f"JayTag-{r}{'-prostokat' if p else ''}"
+            for papier in PAPIER:
+                plik = os.path.join(cel, f"{baza}-arkusz-{papier}.svg")
+                open(plik, "w", encoding="utf-8").write(arkusz(r, p, papier))
+                zestawy[f"JayTag-arkusze-{papier}.pdf"].append(plik)
+            plik = os.path.join(cel, f"{baza}-plaski-przod.svg")
+            open(plik, "w", encoding="utf-8").write(plaski(r, p))
+            zestawy["JayTag-plaski-przod.pdf"].append(plik)
+    if shutil.which("rsvg-convert"):
+        for pdf, pliki in zestawy.items():
+            subprocess.run(["rsvg-convert", "-f", "pdf", "-o", os.path.join(cel, pdf), *pliki], check=True)
     print("ok", cel)
 
 

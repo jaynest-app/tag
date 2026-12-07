@@ -11,7 +11,7 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 {: .lead}
 
 <figure>
-  <img src="/assets/jaytag-m-en.svg" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the flat back" width="844" height="422">
+  <img src="{{ '/assets/jaytag-m-en.svg' | relative_url }}" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the flat back" width="844" height="422">
   <figcaption>The M body from the front and the back. Dimensions in millimetres.</figcaption>
 </figure>
 
@@ -41,11 +41,12 @@ Every compatible body has all the sockets, and you only put in what you use. An 
 ## Files
 
 - [Specification with dimensions](specyfikacja/)
-- Print files (STL and 3MF for S, M and L, PLA and PETG parts separately) and the parametric model are in the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder of the repository.
+- [Print templates](szablony/) for designers (SVG for A4 and Letter)
+- Print files (STL for S, M and L, square and rectangle, PLA and PETG parts separately) and the parametric model are in the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder of the repository.
 - The technical drawing (PDF and DXF) and the scripts that draw it are in the [`narzedzia`](https://github.com/jaynest-app/tag/tree/main/narzedzia) folder.
 
 ## Licence
 
-You may use and change the specification, drawings and models, and sell prints, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Just credit the source, e.g. "JayTag, tag.jaynest.app". The scripts are under the MIT licence.
+You may use and change the specification, drawings and models, and sell prints, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Just credit the source, e.g. "JayTag, jaynest-app.github.io/tag". The scripts are under the MIT licence.
 
 {% include autorka.html %}

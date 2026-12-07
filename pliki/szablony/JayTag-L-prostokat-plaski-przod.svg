@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="115mm" height="151mm" viewBox="0 0 115 151">
+<title>JayTag L · prostokąt 5:4 / 5:4 rectangle · płaski przód / flat front</title>
+<desc>JayTag v0.4, jaynest-app.github.io/tag, CC BY 4.0, Marta Taszmowicz. 1 jednostka = 1 mm / 1 unit = 1 mm.</desc>
+<g id="grafika" inkscape:groupmode="layer" inkscape:label="1 GRAFIKA: tu projektuj / ARTWORK: design here">
+</g>
+<g id="pas" inkscape:groupmode="layer" inkscape:label="2 Może zasłonić ramka / The frame may cover this (hide before printing)">
+<path d="M17.5 22h80a0.5 0.5 0 0 1 0.5 0.5v100a0.5 0.5 0 0 1 -0.5 0.5h-80a0.5 0.5 0 0 1 -0.5 -0.5v-100a0.5 0.5 0 0 1 0.5 -0.5zM20.5 24h74a1.5 1.5 0 0 1 1.5 1.5v94a1.5 1.5 0 0 1 -1.5 1.5h-74a1.5 1.5 0 0 1 -1.5 -1.5v-94a1.5 1.5 0 0 1 1.5 -1.5z" fill="#f2b234" fill-opacity="0.4" fill-rule="evenodd"/>
+</g>
+<g id="strefa" inkscape:groupmode="layer" inkscape:label="3 Strefa bezpieczna: kod i nazwa / Safe area: code and name (hide before printing)">
+<path d="M19.5 24.5h76v96h-76z" fill="none" stroke="#2e8b4a" stroke-width="0.2"/>
+<path d="M19.5 100.5h76" fill="none" stroke="#8a8a8a" stroke-width="0.15" stroke-dasharray="1 0.8"/>
+<text x="57.5" y="63.5" font-family="Helvetica, Arial, sans-serif" font-size="3" font-weight="normal" text-anchor="middle" fill="#8a8a8a">QR</text>
+<text x="57.5" y="111.4" font-family="Helvetica, Arial, sans-serif" font-size="2.4" font-weight="normal" text-anchor="middle" fill="#8a8a8a">kod / code</text>
+</g>
+<g id="linie" inkscape:groupmode="layer" inkscape:label="4 Linie / Lines">
+<path d="M17.5 20h80a2.5 2.5 0 0 1 2.5 2.5v100a2.5 2.5 0 0 1 -2.5 2.5h-80a2.5 2.5 0 0 1 -2.5 -2.5v-100a2.5 2.5 0 0 1 2.5 -2.5z" fill="none" stroke="#111111" stroke-width="0.2"/>
+<path d="M57.5 16v3M57.5 126v3M11 72.5h3M101 72.5h3" fill="none" stroke="#111111" stroke-width="0.2"/>
+</g>
+<g id="opis" inkscape:groupmode="layer" inkscape:label="5 Opis / Notes">
+<text x="6" y="7" font-family="Helvetica, Arial, sans-serif" font-size="3" font-weight="bold" text-anchor="start" fill="#111111">JayTag L · prostokąt 5:4 / 5:4 rectangle · płaski przód / flat front</text>
+<text x="6" y="11" font-family="Helvetica, Arial, sans-serif" font-size="2.3" font-weight="normal" text-anchor="start" fill="#555555">nadruk UV, naklejka albo grawer / UV print, sticker or engraving</text>
+<text x="6" y="134" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="normal" text-anchor="start" fill="#555555">obrys korpusu / body outline 85 × 105 mm, R2,5 (nie ciąć / do not cut)</text>
+<text x="6" y="137.2" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="normal" text-anchor="start" fill="#555555">pole zadruku / printable 81 × 101 mm (żółty pas / yellow band: ramka może zasłonić / frame may cover)</text>
+<text x="6" y="140.4" font-family="Helvetica, Arial, sans-serif" font-size="1.9" font-weight="normal" text-anchor="start" fill="#555555">strefa bezpieczna / safe area 76 × 96 mm (zielona / green: kod i nazwa / code and name)</text>
+<text x="6" y="144.6" font-family="Helvetica, Arial, sans-serif" font-size="1.8" font-weight="normal" text-anchor="start" fill="#555555">jaynest-app.github.io/tag · v0.4 · CC BY 4.0 · Marta Taszmowicz</text>
+</g>
+</svg>

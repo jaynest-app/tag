@@ -1,7 +1,9 @@
-# Strona standardu JayTag na GitHub Pages (tag.jaynest.app).
+# Strona standardu JayTag na GitHub Pages: jaynest-app.github.io/tag.
+# Bez własnej domeny; gdyby kiedyś miała ją dostać, wystarczy zmienić url i baseurl i dodać plik CNAME.
 # GitHub buduje ją sam z plików Markdown; nic nie trzeba uruchamiać przed wypchnięciem.
 title: JayTag
-url: https://tag.jaynest.app
+url: https://jaynest-app.github.io
+baseurl: /tag
 repository: jaynest-app/tag
 permalink: pretty
 markdown: kramdown

@@ -32,7 +32,7 @@ If your design meets the specification, write "JayTag compatible" in the title o
 
 The specification, drawings and reference models are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you can change them, publish them and sell prints. Credit the source, e.g.:
 
-> Based on JayTag (tag.jaynest.app), CC BY 4.0.
+> Based on JayTag (jaynest-app.github.io/tag), CC BY 4.0.
 
 You can publish your own design under any licence. The scripts in the `narzedzia` folder are under the MIT licence.
 

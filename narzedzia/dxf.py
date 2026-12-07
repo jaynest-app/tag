@@ -72,7 +72,7 @@ for i, typ in enumerate(["wkręt", "gwoździk", "wstążka"]):
         else:
             lines(o, "UCHO_wstazka", ux, uy)
 label(10, 160, "Uszy: wkret, gwozdzik, wstazka (jezyk z zeberkami w dol, wchodzi w gniazdo korpusu); plytka 3.0, jezyk z 1.25-2.45")
-label(10, 175, "JayTag, otwarty standard plakietek v0.4, wersja robocza (tag.jaynest.app). Wymiary w mm. CC BY 4.0", h=4)
+label(10, 175, "JayTag, otwarty standard plakietek v0.4, wersja robocza (jaynest-app.github.io/tag). Wymiary w mm. CC BY 4.0", h=4)
 
 e((0, "ENDSEC"), (0, "EOF"))
 open("JayTag-rysunek-v0.4.dxf", "w").write("\n".join(out) + "\n")

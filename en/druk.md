@@ -11,15 +11,15 @@ We tested this recipe on a Snapmaker U1 in Snapmaker Orca, with white PLA and PE
 
 ## Files
 
-In the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder each size has a full set in its own folder:
+In the [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) folder each size has its own folder, and the ears, shared by all sizes, are in `uszy`:
 
 | File | Material | What it is |
 |---|---|---|
 | `JayTag-M-1-korpus-PLA.stl` | PLA | body, back down on the bed |
-| `JayTag-M-korpus-UV-PLA.stl` | PLA | body with a flat front for UV printing, no pocket and no frame; lies front down, so the front comes out smooth |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | body with a flat front for UV printing, a sticker or engraving, no pocket; lies front down, so the front comes out smooth |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | frame, plate down on the bed |
-| `JayTag-M-3-uszy-PLA.stl` | PLA | three ears: screw, nail, ribbon |
-| `JayTag-M-3-podpory-PETG.stl` | PETG | supports under the ear tongues |
+| `uszy/JayTag-3-uszy-PLA.stl` | PLA | three ears: screw, nail, ribbon |
+| `uszy/JayTag-3-podpory-PETG.stl` | PETG | supports under the ear tongues |
 | `JayTag-M-4-kontra-PLA.stl` | PLA | backing plate for mounting through material, magnet sockets facing up |
 
 Load files with the same number together as one object made of several parts (in Orca: import both at once and confirm "one object"), then give the PETG parts the second material. That way the supports land exactly under the ear tongues. The ears are the same in every size and shape. Rectangle files have `prostokat` in the name, e.g. `JayTag-M-prostokat-1-korpus-PLA.stl`.

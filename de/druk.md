@@ -11,15 +11,15 @@ Diese Anleitung haben wir auf einem Snapmaker U1 in Snapmaker Orca getestet, mit
 
 ## Dateien
 
-Im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) hat jede Größe einen kompletten Satz in einem eigenen Ordner:
+Im Ordner [`pliki`](https://github.com/jaynest-app/tag/tree/main/pliki) hat jede Größe einen eigenen Ordner; die Laschen, für alle Größen gleich, liegen in `uszy`:
 
 | Datei | Material | Was es ist |
 |---|---|---|
 | `JayTag-M-1-korpus-PLA.stl` | PLA | Grundkörper, mit der Rückseite auf dem Bett |
-| `JayTag-M-korpus-UV-PLA.stl` | PLA | Grundkörper mit flacher Vorderseite für UV-Druck, ohne Tasche und Rahmen; liegt mit der Vorderseite auf dem Bett, die Vorderseite wird glatt |
+| `JayTag-M-korpus-UV-PLA.stl` | PLA | Grundkörper mit flacher Vorderseite für UV-Druck, Aufkleber oder Gravur, ohne Tasche; liegt mit der Vorderseite auf dem Bett, die Vorderseite wird glatt |
 | `JayTag-M-2-ramka-PLA.stl` | PLA | Rahmen, Platte nach unten |
-| `JayTag-M-3-uszy-PLA.stl` | PLA | drei Laschen: Schraube, Nagel, Band |
-| `JayTag-M-3-podpory-PETG.stl` | PETG | Stützen unter den Laschenzungen |
+| `uszy/JayTag-3-uszy-PLA.stl` | PLA | drei Laschen: Schraube, Nagel, Band |
+| `uszy/JayTag-3-podpory-PETG.stl` | PETG | Stützen unter den Laschenzungen |
 | `JayTag-M-4-kontra-PLA.stl` | PLA | Gegenplatte zur Befestigung durch Material, Magnetaufnahmen nach oben |
 
 Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (in Orca: beide gleichzeitig importieren und „ein Objekt“ bestätigen) und weise den PETG-Teilen das zweite Material zu. So landen die Stützen genau unter den Laschenzungen. Die Laschen sind in allen Größen und Formen gleich. Dateien für das Rechteck haben `prostokat` im Namen, z. B. `JayTag-M-prostokat-1-korpus-PLA.stl`.

@@ -81,7 +81,7 @@ def title_block(ax, arkusz, tytul):
     line(ax, rect(x0 + 60, y0 + 17, 120, 34), lw=GRUBA)
     for yy in (y0 + 11, y0 + 22):
         ax.plot([x0, x0 + 120], [yy, yy], lw=CIENKA, color="black")
-    text(ax, x0 + 2, y0 + 25, "JayTag · otwarty standard plakietek · v0.4 (wersja robocza) · tag.jaynest.app", 7.5, weight="bold")
+    text(ax, x0 + 2, y0 + 25, "JayTag · otwarty standard plakietek · v0.4 (wersja robocza) · jaynest-app.github.io/tag", 7.5, weight="bold")
     text(ax, x0 + 2, y0 + 14, tytul, 8, weight="bold")
     text(ax, x0 + 2, y0 + 3.5, f"Wymiary w mm · rzutowanie europejskie · {datetime.date.today():%Y-%m-%d} · arkusz {arkusz}/2 · CC BY 4.0", 6.5)
 

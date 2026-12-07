@@ -11,7 +11,7 @@ Wszystkie wymiary są w milimetrach. Wysokość _z_ liczy się od tyłu korpusu 
 
 ## Co musi być, a co jest do wyboru
 
-<span class="must">MUSI</span> Każdy zgodny korpus ma: kieszeń na wkładkę, 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4. Wyjątek: korpus pod nadruk UV, z kodem wydrukowanym prosto na przodzie, nie ma kieszeni i drukuje się przodem do stołu, żeby przód był gładki. Żeby przy takim ułożeniu gniazda trafiały w warstwy, gniazda uszu leżą na z = 1,15–2,55, a rowki ramki na z = 0,95–2,15 (liczone od tyłu); ucho i ramka pasują tak samo.
+<span class="must">MUSI</span> Każdy zgodny korpus ma: jeden z dwóch [rodzajów przodu](#przod), 3 gniazda magnesów, 4 gniazda uszu i 8 rowków ramki, w wymiarach z tej strony, w kształcie kwadratu albo prostokąta 5:4.
 
 <span class="may">MOŻE</span> Użytkownik wybiera, co włoży: magnesy, uszy, taśmę, okienko z akrylu, ramkę, kontrę.
 
@@ -53,6 +53,15 @@ Siatka wkładek zajmuje najwyżej 180 × 240 mm, więc ten sam rozmiar drukuje s
 - **Kieszeń** z przodu: wkładka + 0,3 na stronę, głębokość 1,2 (okienko z akrylu 1 mm i papier), cztery otwory odciążające Ø2 w narożach, żeby prostokątny papier wszedł do końca.
 - Ramka zasłania 1,5 z każdej strony wkładki, dlatego kod i nazwa muszą się zmieścić w polu wkładka − 4.
 - Tył jest płaski.
+
+## Rodzaje przodu {#przod}
+
+- **Z kieszenią.** Wkładka z kodem leży w kieszeni, na niej może leżeć okienko z akrylu. Trzyma je ramka.
+- **Płaski.** Bez kieszeni, pod nadruk UV, naklejkę albo grawerowanie prosto na korpusie. Drukuje się przodem do stołu, żeby przód był gładki. Żeby przy takim ułożeniu gniazda trafiały w warstwy, gniazda uszu leżą na z = 1,15–2,55, a rowki ramki na z = 0,95–2,15 (liczone od tyłu); ucho i ramka pasują tak samo.
+
+Ramkę można założyć na oba przody. Na płaskim jest ozdobą i zasłania 4 mm od krawędzi korpusu, dlatego kod i nazwa mieszczą się w tym samym polu co na wkładce (wkładka − 4), a poza nim może być tylko tło.
+
+Kod musi być ciemny na jasnym tle, najlepiej czarny na białym. Na ciemnym korpusie najpierw wydrukuj białe pole. Grawerowany kod sprawdź telefonem, zanim zrobisz serię.
 
 ## Gniazda magnesów
 

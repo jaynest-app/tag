@@ -32,7 +32,7 @@ JayTag は、誰でもフレームやタブ、プレート全体を設計でき�
 
 仕様、図面、基準モデルは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) です。改変、公開、印刷物の販売ができます。出典を表示してください。例：
 
-> JayTag（tag.jaynest.app）に基づく、CC BY 4.0。
+> JayTag（jaynest-app.github.io/tag）に基づく、CC BY 4.0。
 
 自分の設計は、どのライセンスで公開してもかまいません。`narzedzia` フォルダのスクリプトは MIT ライセンスです。
 

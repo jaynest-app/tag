@@ -11,7 +11,7 @@ Alle Maße in Millimetern. Die Höhe _z_ zählt von der Rückseite des Grundkör
 
 ## Was sein muss und was wählbar ist
 
-<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: die Tasche für den Einleger, 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4. Ausnahme: Ein Grundkörper für UV-Druck, mit dem Code direkt auf der Vorderseite, hat keine Tasche und wird mit der Vorderseite nach unten gedruckt, damit sie glatt wird. Damit die Aufnahmen in dieser Lage auf Schichtgrenzen liegen, sitzen die Laschenfächer auf z = 1,15–2,55 und die Rahmennuten auf z = 0,95–2,15 (von hinten gemessen); Laschen und Rahmen passen genauso.
+<span class="must">MUSS</span> Jeder kompatible Grundkörper hat: eine der zwei [Vorderseiten](#przod), 3 Magnetaufnahmen, 4 Laschenfächer und 8 Rahmennuten, mit den Maßen auf dieser Seite, als Quadrat oder als Rechteck 5:4.
 
 <span class="may">KANN</span> Der Nutzer wählt, was er einsetzt: Magnete, Laschen, Klebeband, Acrylfenster, Rahmen, Gegenplatte.
 
@@ -53,6 +53,15 @@ Das Raster der Einleger belegt höchstens 180 × 240 mm, dieselbe Größe druckt
 - **Tasche** vorn: Einleger + 0,3 pro Seite, 1,2 tief (Acrylfenster 1 mm und Papier), vier Entlastungslöcher Ø2 in den Ecken, damit rechteckiges Papier ganz hineingeht.
 - Der Rahmen verdeckt 1,5 auf jeder Seite des Einlegers, deshalb müssen Code und Name in das Feld Einleger − 4 passen.
 - Die Rückseite ist flach.
+
+## Vorderseiten {#przod}
+
+- **Mit Tasche.** Der Einleger mit dem Code liegt in der Tasche, darauf auf Wunsch ein Acrylfenster. Der Rahmen hält beides.
+- **Flach.** Ohne Tasche, für UV-Druck, einen Aufkleber oder eine Gravur direkt auf dem Grundkörper. Gedruckt wird mit der Vorderseite nach unten, damit sie glatt wird. Damit die Aufnahmen in dieser Lage auf Schichtgrenzen liegen, sitzen die Laschenfächer auf z = 1,15–2,55 und die Rahmennuten auf z = 0,95–2,15 (von hinten gemessen); Laschen und Rahmen passen genauso.
+
+Der Rahmen passt auf beide Vorderseiten. Auf der flachen ist er Zierde und verdeckt 4 mm ab der Kante des Grundkörpers. Deshalb bleiben Code und Name im selben Bereich wie beim Einleger (Einleger − 4), außerhalb ist nur Hintergrund erlaubt.
+
+Der Code muss dunkel auf hellem Grund sein, am besten schwarz auf weiß. Auf einem dunklen Grundkörper zuerst ein weißes Feld drucken. Einen gravierten Code vor der Serie mit dem Handy testen.
 
 ## Magnetaufnahmen
 

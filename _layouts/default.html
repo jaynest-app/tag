@@ -12,31 +12,31 @@
   <meta name="theme-color" content="#0f3647">
   <meta property="og:title" content="{{ page.title }}">
   <meta property="og:description" content="{{ page.description }}">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/jaytag-m.png">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/jaytag-m.png' | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   {%- for l in langs %}
   {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", l | first %}
   {%- if alt %}
-  <link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}{{ alt.url }}">
+  <link rel="alternate" hreflang="{{ l }}" href="{{ alt.url | absolute_url }}">
   {%- endif %}
   {%- endfor %}
   {%- assign xd = site.pages | where: "ref", page.ref | where: "lang", "en" | first %}
   {%- if xd %}
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ xd.url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ xd.url | absolute_url }}">
   {%- endif %}
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="{{ home.url }}"><img src="/assets/logo.svg" alt="" width="38" height="34">JayTag</a>
+      <a class="brand" href="{{ home.url | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="38" height="34">JayTag</a>
       <nav class="nav" aria-label="{{ t.menu }}">
         {%- for r in refs %}
         {%- assign p = site.pages | where: "ref", r | where: "lang", page.lang | first %}
         {%- if p %}
-        <a href="{{ p.url }}"{% if r == page.ref %} aria-current="page"{% endif %}>{{ t.nav[r] }}</a>
+        <a href="{{ p.url | relative_url }}"{% if r == page.ref %} aria-current="page"{% endif %}>{{ t.nav[r] }}</a>
         {%- endif %}
         {%- endfor %}
       </nav>
@@ -51,12 +51,12 @@
   </main>
   <footer class="foot">
     <div class="wrap">
-      <p><a href="{{ home.url }}#autorka">{{ t.by }}</a></p>
+      <p><a href="{{ home.url | relative_url }}#autorka">{{ t.by }}</a></p>
       <nav class="langs" aria-label="Language">
         {%- for l in langs %}
         {%- assign alt = site.pages | where: "ref", page.ref | where: "lang", l | first %}
         {%- if alt %}
-        <a href="{{ alt.url }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == page.lang %} aria-current="true"{% endif %}>{{ site.data.ui[l].language }}</a>
+        <a href="{{ alt.url | relative_url }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == page.lang %} aria-current="true"{% endif %}>{{ site.data.ui[l].language }}</a>
         {%- endif %}
         {%- endfor %}
       </nav>

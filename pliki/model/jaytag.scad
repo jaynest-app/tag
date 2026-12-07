@@ -1,5 +1,5 @@
 // JayTag, otwarty standard plakietek QR: model parametryczny v0.4 (wersja robocza), kwadrat i prostokąt 5:4
-// https://tag.jaynest.app · CC BY 4.0 · autorka: Marta Taszmowicz
+// https://jaynest-app.github.io/tag/ · CC BY 4.0 · autorka: Marta Taszmowicz
 //
 // Działa w OpenSCAD 2021 i w konfiguratorze MakerWorld (Parametric Model Maker).
 // Wymiary są te same co w specyfikacji i w narzedzia/params.py; z = 0 to tył korpusu,

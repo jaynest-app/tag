@@ -32,7 +32,7 @@ Jeśli model spełnia specyfikację, napisz w tytule albo w opisie „pasuje do 
 
 Specyfikacja, rysunki i modele wzorcowe są na licencji [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl): możesz je zmieniać, publikować i sprzedawać wydruki. Podaj źródło, np.:
 
-> Na podstawie JayTag (tag.jaynest.app), CC BY 4.0.
+> Na podstawie JayTag (jaynest-app.github.io/tag), CC BY 4.0.
 
 Swój własny projekt możesz opublikować na dowolnej licencji. Skrypty z folderu `narzedzia` są na licencji MIT.
 
