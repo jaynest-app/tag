@@ -11,9 +11,26 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 {: .lead}
 
 <figure>
-  <img src="{{ '/assets/jaytag-m-en.svg' | relative_url }}" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the flat back" width="844" height="422">
-  <figcaption>The M body from the front and the back. Dimensions in millimetres.</figcaption>
+  <picture>
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-rozstrzelony-en.svg' | relative_url }}" alt="A JayTag tag taken apart, from the top: Frame, Window, Insert with a QR code, Ribbon ear, Body, Nail ear, Screw ear, Double-sided tape, Magnets 8 × 2 mm, Backing plate magnets, Backing plate" width="1680" height="1821">
+  </picture>
+  <figcaption>JayTag M taken apart. Magnets, ears, tape and the backing plate are optional.</figcaption>
 </figure>
+
+<ol class="parts">
+  <li>Frame</li>
+  <li>Window</li>
+  <li>Insert with a QR code</li>
+  <li>Ribbon ear</li>
+  <li>Body</li>
+  <li>Nail ear</li>
+  <li>Screw ear</li>
+  <li>Double-sided tape</li>
+  <li>Magnets 8 × 2 mm</li>
+  <li>Backing plate magnets</li>
+  <li>Backing plate</li>
+</ol>
 
 ## Three sizes
 
@@ -24,6 +41,11 @@ An open standard for tags on boxes, drawers and shelves. A tag has a swappable i
 | **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
 The insert has a round-number size, so it comes out the same on A4 and Letter. Every size also comes as a 5:4 rectangle (e.g. M 60 × 75) with a strip for the code under the QR. Ears, magnets and tape are the same in every size and shape.
+
+<figure>
+  <img src="{{ '/assets/jaytag-m-en.svg' | relative_url }}" alt="JayTag M body from the front and the back: insert pocket, three magnet sockets, four ear sockets and the flat back" width="844" height="422">
+  <figcaption>The M body from the front and the back. Dimensions in millimetres.</figcaption>
+</figure>
 
 ## How it works
 

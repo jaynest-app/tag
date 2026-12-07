@@ -2,6 +2,8 @@
 
 **An open standard for 3D-printed QR tags on boxes, drawers and shelves.** A tag has a swappable paper insert with a QR code, a snap-on frame and sockets for every mount: 8 × 2 mm magnets, ears for a screw, a nail or a ribbon, and 19 mm double-sided tape. Every part of a given size fits every other, whoever designed or printed it.
 
+![JayTag M taken apart: frame, window, insert, body, ears, tape, magnets and backing plate](assets/jaytag-rozstrzelony-en.png)
+
 **Website:** [jaynest-app.github.io/tag](https://jaynest-app.github.io/tag/) · [Polski](https://jaynest-app.github.io/tag/) · [English](https://jaynest-app.github.io/tag/en/) · [日本語](https://jaynest-app.github.io/tag/ja/) · [Deutsch](https://jaynest-app.github.io/tag/de/)
 
 > Draft 0.4. Dimensions may still change; version 1.0 follows the load tests.

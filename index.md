@@ -11,9 +11,26 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 {: .lead}
 
 <figure>
-  <img src="{{ '/assets/jaytag-m-pl.svg' | relative_url }}" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu oraz płaski tył" width="844" height="422">
-  <figcaption>Korpus M od przodu i od tyłu. Wymiary w milimetrach.</figcaption>
+  <picture>
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-rozstrzelony-pl.svg' | relative_url }}" alt="Plakietka JayTag rozłożona na części, od góry: Ramka, Okienko, Wkładka z kodem QR, Ucho na wstążkę, Korpus, Ucho na gwoździk, Ucho na wkręt, Taśma dwustronna, Magnesy 8 × 2 mm, Magnesy kontry, Kontra" width="1680" height="1821">
+  </picture>
+  <figcaption>JayTag M rozłożony na części. Magnesy, uszy, taśma i kontra są do wyboru.</figcaption>
 </figure>
+
+<ol class="parts">
+  <li>Ramka</li>
+  <li>Okienko</li>
+  <li>Wkładka z kodem QR</li>
+  <li>Ucho na wstążkę</li>
+  <li>Korpus</li>
+  <li>Ucho na gwoździk</li>
+  <li>Ucho na wkręt</li>
+  <li>Taśma dwustronna</li>
+  <li>Magnesy 8 × 2 mm</li>
+  <li>Magnesy kontry</li>
+  <li>Kontra</li>
+</ol>
 
 ## Trzy rozmiary
 
@@ -24,6 +41,11 @@ Otwarty standard plakietek do pudeł, szuflad i szaf. Plakietka ma wymienną wk�
 | **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
 Wkładka ma okrągły wymiar, więc wychodzi tak samo na A4 i na Letter. Każdy rozmiar jest też jako prostokąt 5:4 (np. M 60 × 75) z pasem na kod pod QR. Uszy, magnesy i taśma są takie same we wszystkich rozmiarach i kształtach.
+
+<figure>
+  <img src="{{ '/assets/jaytag-m-pl.svg' | relative_url }}" alt="Plakietka JayTag M od przodu i od tyłu: kieszeń na wkładkę, trzy gniazda magnesów, cztery gniazda uszu oraz płaski tył" width="844" height="422">
+  <figcaption>Korpus M od przodu i od tyłu. Wymiary w milimetrach.</figcaption>
+</figure>
 
 ## Jak to działa
 

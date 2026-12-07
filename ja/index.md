@@ -11,9 +11,26 @@ description: QR コードのインサートを差し替えられる 3D プリン
 {: .lead}
 
 <figure>
-  <img src="{{ '/assets/jaytag-m-ja.svg' | relative_url }}" alt="JayTag M の本体の前面と背面：インサートのポケット、3 つの磁石穴、4 つのタブ穴、平らな背面" width="844" height="422">
-  <figcaption>M サイズの本体の前面と背面。寸法はミリメートルです。</figcaption>
+  <picture>
+    <source media="(max-width: 640px)" srcset="{{ '/assets/jaytag-rozstrzelony-numery.svg' | relative_url }}" width="980" height="1801">
+    <img src="{{ '/assets/jaytag-rozstrzelony-ja.svg' | relative_url }}" alt="部品に分解した JayTag、上から順に：フレーム、窓、QR コードのインサート、リボン用タブ、本体、釘用タブ、ネジ用タブ、両面テープ、磁石 8 × 2 mm、裏当ての磁石、裏当て" width="1680" height="1821">
+  </picture>
+  <figcaption>部品に分解した JayTag M。磁石、タブ、テープ、裏当ては必要なものを選べます。</figcaption>
 </figure>
+
+<ol class="parts">
+  <li>フレーム</li>
+  <li>窓</li>
+  <li>QR コードのインサート</li>
+  <li>リボン用タブ</li>
+  <li>本体</li>
+  <li>釘用タブ</li>
+  <li>ネジ用タブ</li>
+  <li>両面テープ</li>
+  <li>磁石 8 × 2 mm</li>
+  <li>裏当ての磁石</li>
+  <li>裏当て</li>
+</ol>
 
 ## 3 つのサイズ
 
@@ -24,6 +41,11 @@ description: QR コードのインサートを差し替えられる 3D プリン
 | **L** | 80 × 80 | 85 × 85 × 5 | 76 × 76 | 6 |
 
 インサートは切りのよい寸法なので、A4 でもレター用紙でも同じ大きさで印刷できます。各サイズには QR の下にコード用の帯がある 5:4 の長方形もあります（例：M 60 × 75）。タブ、磁石、テープはすべてのサイズと形で共通です。
+
+<figure>
+  <img src="{{ '/assets/jaytag-m-ja.svg' | relative_url }}" alt="JayTag M の本体の前面と背面：インサートのポケット、3 つの磁石穴、4 つのタブ穴、平らな背面" width="844" height="422">
+  <figcaption>M サイズの本体の前面と背面。寸法はミリメートルです。</figcaption>
+</figure>
 
 ## 使い方
 
