@@ -20,6 +20,8 @@ Im Ordner [`files`](https://github.com/jaynest-app/tag/tree/main/files) hat jede
 | `JayTag-M-2-frame-PLA.stl` | PLA | Rahmen, Platte nach unten |
 | `ears/JayTag-3-ears-PLA.stl` | PLA | drei Laschen: Schraube, Nagel, Band |
 | `ears/JayTag-3-supports-PETG.stl` | PETG | Stützen unter den Laschenzungen |
+| `ears/JayTag-3-ear-…-PLA.stl` | PLA | eine einzelne Lasche: Schraube (`screw`), Nagel (`nail`) oder Band (`ribbon`) |
+| `ears/JayTag-3-ear-support-PETG.stl` | PETG | Stütze unter der Zunge, für jede einzelne Lasche gleich |
 | `JayTag-M-4-backing-plate-PLA.stl` | PLA | Gegenplatte zur Befestigung durch Material, Magnetaufnahmen nach oben |
 
 Lade Dateien mit derselben Nummer zusammen als ein Objekt aus mehreren Teilen (in Orca: beide gleichzeitig importieren und „ein Objekt“ bestätigen) und weise den PETG-Teilen das zweite Material zu. So landen die Stützen genau unter den Laschenzungen. Die Laschen sind in allen Größen und Formen gleich. Dateien für das Rechteck haben `rectangle` im Namen, z. B. `JayTag-M-rectangle-1-body-PLA.stl`.

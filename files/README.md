@@ -18,6 +18,8 @@ files/
   ears/
     JayTag-3-ears-PLA.stl                           uszy: wkręt, gwoździk, wstążka / ears: screw, nail, ribbon
     JayTag-3-supports-PETG.stl                      podpory pod językami uszu / supports under the ear tongues
+    JayTag-3-ear-<screw|nail|ribbon>-PLA.stl        pojedyncze ucho / a single ear
+    JayTag-3-ear-support-PETG.stl                   podpora do pojedynczego ucha / support for a single ear
   templates/                                        szablony zadruku SVG i PDF / print templates
   model/
     jaytag.scad                                     model parametryczny OpenSCAD: rozmiar, kształt, część, rodzaj ucha,

@@ -20,6 +20,8 @@ In the [`files`](https://github.com/jaynest-app/tag/tree/main/files) folder each
 | `JayTag-M-2-frame-PLA.stl` | PLA | frame, plate down on the bed |
 | `ears/JayTag-3-ears-PLA.stl` | PLA | three ears: screw, nail, ribbon |
 | `ears/JayTag-3-supports-PETG.stl` | PETG | supports under the ear tongues |
+| `ears/JayTag-3-ear-…-PLA.stl` | PLA | a single ear: `screw`, `nail` or `ribbon` |
+| `ears/JayTag-3-ear-support-PETG.stl` | PETG | support under the tongue, the same for every single ear |
 | `JayTag-M-4-backing-plate-PLA.stl` | PLA | backing plate for mounting through material, magnet sockets facing up |
 
 Load files with the same number together as one object made of several parts (in Orca: import both at once and confirm "one object"), then give the PETG parts the second material. That way the supports land exactly under the ear tongues. The ears are the same in every size and shape. Rectangle files have `rectangle` in the name, e.g. `JayTag-M-rectangle-1-body-PLA.stl`.
