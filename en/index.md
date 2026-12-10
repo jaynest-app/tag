@@ -65,6 +65,7 @@ Every compatible body has all the sockets, and you only put in what you use. An 
 - [Specification with dimensions](specification/)
 - [Print templates](templates/) for designers (SVG for A4 and Letter)
 - Print files (STL for S, M and L, square and rectangle, PLA and PETG parts separately) and the parametric model are in the [`files`](https://github.com/jaynest-app/tag/tree/main/files) folder of the repository.
+- The same files are also on [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) and [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
 - The technical drawing (PDF and DXF) and the scripts that draw it are in the [`tools`](https://github.com/jaynest-app/tag/tree/main/tools) folder.
 
 ## Licence

@@ -8,7 +8,7 @@
   url: ""
   hint: { pl: "co miesiąc", en: "monthly, in złoty", ja: "毎月（ズウォティ）", de: "monatlich, in Złoty" }
 - name: Ko-fi
-  url: ""
+  url: "https://ko-fi.com/jaytag"
   hint: { pl: "kartą lub PayPal, z zagranicy", en: "card or PayPal", ja: "カードまたは PayPal", de: "Karte oder PayPal" }
 - name: GitHub Sponsors
   url: ""

@@ -11,6 +11,8 @@ description: JayTag を PLA と PETG で印刷する方法、スライサーの�
 
 ## ファイル
 
+ファイルはリポジトリのほか、[Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) と [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes) にもあります。
+
 [`files`](https://github.com/jaynest-app/tag/tree/main/files) フォルダはサイズごとに分かれています。全サイズ共通のタブは `ears` にあります：
 
 | ファイル | 材料 | 内容 |

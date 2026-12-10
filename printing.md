@@ -11,6 +11,8 @@ Ten przepis sprawdziliśmy na drukarce Snapmaker U1 w Snapmaker Orca, z białym 
 
 ## Pliki
 
+Pliki są w repozytorium, a także na [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) i [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
+
 W folderze [`files`](https://github.com/jaynest-app/tag/tree/main/files) każdy rozmiar ma osobny folder, a uszy, wspólne dla wszystkich, leżą w `ears`:
 
 | Plik | Materiał | Co to jest |

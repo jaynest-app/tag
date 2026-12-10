@@ -65,6 +65,7 @@ Jeder kompatible Grundkörper hat alle Aufnahmen, und du setzt nur ein, was du b
 - [Spezifikation mit Maßen](specification/)
 - [Druckvorlagen](templates/) für Grafiker (SVG für A4 und Letter)
 - Druckdateien (STL für S, M und L, Quadrat und Rechteck, PLA- und PETG-Teile getrennt) und das parametrische Modell liegen im Ordner [`files`](https://github.com/jaynest-app/tag/tree/main/files) im Repository.
+- Dieselben Dateien gibt es auch auf [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) und [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
 - Die technische Zeichnung (PDF und DXF) und die Skripte, die sie zeichnen, liegen im Ordner [`tools`](https://github.com/jaynest-app/tag/tree/main/tools).
 
 ## Lizenz

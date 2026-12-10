@@ -31,7 +31,7 @@ Two front types: a pocket for a paper insert, or a flat front for UV printing, a
 | Folder | Contents |
 |---|---|
 | `/` (`*.md`) | The website in Polish; `en/`, `ja/` and `de/` are the translations. Polish is the reference version. |
-| `files/` | Print files for S, M and L (STL), print templates for designers (SVG and PDF, A4 and Letter) and the parametric model. |
+| `files/` | Print files for S, M and L (STL), print templates for designers (SVG and PDF, A4 and Letter) and the parametric model. The same files are on [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) and [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes). |
 | `tools/` | `params.py` with every dimension, and the scripts that draw the figures. |
 | `assets/` | Styles, logo and figures for the website. |
 
@@ -47,4 +47,4 @@ The specification, drawings and models are licensed under [CC BY 4.0](https://cr
 
 ## Author and support
 
-JayTag was created by [Marta Taszmowicz](https://www.linkedin.com/in/marta-taszmowicz/). The standard is free and will stay free; it works with any QR code and doesn't require any particular app. If it has been useful to you, you can show your appreciation through the links on [jaynest-app.github.io/tag](https://jaynest-app.github.io/tag/en/#support) or the Sponsor button of this repository.
+JayTag was created by [Marta Taszmowicz](https://www.linkedin.com/in/marta-taszmowicz/). The standard is free and will stay free; it works with any QR code and doesn't require any particular app. If it has been useful to you, you can show your appreciation through the links on [jaynest-app.github.io/tag](https://jaynest-app.github.io/tag/en/#support) or the Sponsor button of this repository, for example on [Ko-fi](https://ko-fi.com/jaytag).

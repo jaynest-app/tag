@@ -11,6 +11,8 @@ We tested this recipe on a Snapmaker U1 in Snapmaker Orca, with white PLA and PE
 
 ## Files
 
+The files are in the repository, and also on [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) and [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
+
 In the [`files`](https://github.com/jaynest-app/tag/tree/main/files) folder each size has its own folder, and the ears, shared by all sizes, are in `ears`:
 
 | File | Material | What it is |

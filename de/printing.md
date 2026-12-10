@@ -11,6 +11,8 @@ Diese Anleitung haben wir auf einem Snapmaker U1 in Snapmaker Orca getestet, mit
 
 ## Dateien
 
+Die Dateien liegen im Repository und auch auf [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) und [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
+
 Im Ordner [`files`](https://github.com/jaynest-app/tag/tree/main/files) hat jede Größe einen eigenen Ordner; die Laschen, für alle Größen gleich, liegen in `ears`:
 
 | Datei | Material | Was es ist |

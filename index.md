@@ -65,6 +65,7 @@ Każdy zgodny korpus ma wszystkie gniazda, a Ty wkładasz tylko to, czego używa
 - [Specyfikacja z wymiarami](specification/)
 - [Szablony zadruku](templates/) dla grafików (SVG na A4 i Letter)
 - Pliki do druku (STL dla S, M i L, kwadrat i prostokąt, osobno PLA i PETG) i model parametryczny są w folderze [`files`](https://github.com/jaynest-app/tag/tree/main/files) w repozytorium.
+- Te same pliki są też na [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) i [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes).
 - Rysunek techniczny (PDF i DXF) i skrypty, które go rysują, są w folderze [`tools`](https://github.com/jaynest-app/tag/tree/main/tools).
 
 ## Licencja

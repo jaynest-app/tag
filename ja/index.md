@@ -65,6 +65,7 @@ description: QR コードのインサートを差し替えられる 3D プリン
 - [寸法付きの仕様](specification/)
 - デザイナー向けの[印刷テンプレート](templates/)（A4 とレター用紙の SVG）
 - 印刷用ファイル（S・M・L の正方形と長方形の STL、PLA と PETG の部品は別ファイル）とパラメトリックモデルは、リポジトリの [`files`](https://github.com/jaynest-app/tag/tree/main/files) フォルダにあります。
+- 同じファイルは [Printables](https://www.printables.com/model/1949585-jaytag-open-qr-tag-for-boxes-drawers-and-wardrobes) と [MakerWorld](https://makerworld.com/en/models/3790371-jaytag-open-qr-tag-for-boxes-drawers-wardrobes) にもあります。
 - 技術図面（PDF と DXF）と、それを描くスクリプトは [`tools`](https://github.com/jaynest-app/tag/tree/main/tools) フォルダにあります。
 
 ## ライセンス
